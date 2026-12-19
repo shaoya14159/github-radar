@@ -1,0 +1,206 @@
+#!/usr/bin/env python3
+"""AI 中文摘要：为 data/latest.json 里的项目生成 category / one_liner / who_needs_it。
+
+兼容 OpenAI 格式的接口（OpenAI、DeepSeek、通义千问、Kimi、智谱、硅基流动等都可以）。
+环境变量：
+  LLM_API_KEY        必填才会调用 AI；不配时用规则兜底（不写缓存，之后配了 Key 会重新生成）
+  LLM_BASE_URL       默认 https://api.openai.com/v1
+  LLM_MODEL          默认 gpt-4o-mini
+  MAX_NEW_SUMMARIES  单次最多新摘要多少个项目，默认 80（控制花费）
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+from pathlib import Path
+
+import requests
+
+ROOT = Path(__file__).resolve().parent
+DATA_DIR = ROOT / "data"
+LATEST_FILE = DATA_DIR / "latest.json"
+CACHE_FILE = DATA_DIR / "summary_cache.json"
+
+API_KEY = os.getenv("LLM_API_KEY", "").strip()
+BASE_URL = (os.getenv("LLM_BASE_URL", "").strip() or "https://api.openai.com/v1").rstrip("/")
+MODEL = os.getenv("LLM_MODEL", "").strip() or "gpt-4o-mini"
+MAX_NEW = int(os.getenv("MAX_NEW_SUMMARIES", "80"))
+BATCH_SIZE = 8
+
+CATEGORIES = ["命令行工具", "自托管", "AI效率", "开发工具", "网络调试", "文档转换",
+              "数据处理", "安全", "前端UI", "运维部署", "学习资源", "其他"]
+
+SYSTEM_PROMPT = f"""你是开源项目编辑，用简体中文为 GitHub 项目写极简导读。
+对每个项目输出：
+- category：只能从这些里选一个：{"、".join(CATEGORIES)}
+- one_liner：一句话说清它解决什么痛点，30 字以内，不要以「这是」「一个」开头，不要写项目名
+- who_needs_it：适合人群，1~3 个短标签，每个 8 字以内，如「后端开发」「NAS 玩家」「运维」
+只输出 JSON：{{"items":[{{"full_name":"...","category":"...","one_liner":"...","who_needs_it":["..."]}}]}}"""
+
+
+def log(msg: str) -> None:
+    print(f"[summarizer] {msg}", flush=True)
+
+
+def load_json(path: Path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return default
+    except (OSError, ValueError) as e:
+        log(f"读取 {path.name} 失败：{e}")
+        return default
+
+
+def fingerprint(it: dict) -> str:
+    return hashlib.sha1((it.get("description") or "").encode("utf-8")).hexdigest()[:10]
+
+
+# ---------------------------------------------------------------- 规则兜底
+RULES = [
+    ("AI效率", r"\b(llm|gpt|ai|agent|rag|mcp|copilot|chatbot|openai|claude|diffusion|ollama)\b"),
+    ("自托管", r"self[- ]?hosted|homelab|nas\b|docker-compose"),
+    ("命令行工具", r"\b(cli|terminal|command[- ]line|tui|shell)\b"),
+    ("网络调试", r"\b(proxy|http|network|dns|vpn|packet|curl|api client|websocket)\b"),
+    ("文档转换", r"\b(pdf|markdown|docx|epub|convert|ocr|document)\b"),
+    ("安全", r"\b(security|pentest|vulnerab|ctf|exploit|password|encrypt)\b"),
+    ("运维部署", r"\b(kubernetes|k8s|devops|deploy|monitor|observability|ci/cd|infra)\b"),
+    ("数据处理", r"\b(data|database|sql|etl|analytics|scrap|crawler|vector)\b"),
+    ("前端UI", r"\b(react|vue|css|ui|component|frontend|svelte|tailwind)\b"),
+    ("学习资源", r"awesome|tutorial|course|roadmap|interview|book"),
+    ("开发工具", r"\b(sdk|framework|library|editor|ide|lint|compiler|debug|git)\b"),
+]
+WHO = {
+    "AI效率": ["AI 爱好者", "效率党"], "自托管": ["NAS 玩家", "自建服务"], "命令行工具": ["终端用户", "开发者"],
+    "网络调试": ["后端开发", "网络排障"], "文档转换": ["办公人群", "内容创作者"], "安全": ["安全研究", "运维"],
+    "运维部署": ["运维", "后端开发"], "数据处理": ["数据分析", "后端开发"], "前端UI": ["前端开发"],
+    "学习资源": ["学生", "转行入门"], "开发工具": ["开发者"], "其他": ["开发者"],
+}
+
+
+def rule_summary(it: dict) -> dict:
+    text = f"{it.get('name', '')} {it.get('description') or ''} {' '.join(it.get('topics') or [])}"
+    cat = next((c for c, p in RULES if re.search(p, text, re.I)), "其他")
+    desc = (it.get("description") or "").strip()
+    return {"category": cat, "one_liner": (desc[:80] + "…") if len(desc) > 80 else (desc or "暂无简介"),
+            "who_needs_it": WHO[cat], "ai_summary": False}
+
+
+# ---------------------------------------------------------------- LLM 调用
+def parse_json_text(text: str) -> dict:
+    text = re.sub(r"<think>.*?</think>", "", text, flags=re.S).strip()  # 去掉推理模型的思考内容
+    m = re.search(r"\{.*\}", text, re.S)
+    if not m:
+        raise ValueError("回复里没有 JSON")
+    return json.loads(m.group(0))
+
+
+def call_llm(batch: list[dict]) -> list[dict]:
+    repos = [{
+        "full_name": it["full_name"],
+        "description": (it.get("description") or "")[:300],
+        "language": it.get("language"),
+        "topics": (it.get("topics") or [])[:8],
+        "stars": it.get("stars"),
+    } for it in batch]
+    payload = {
+        "model": MODEL,
+        "temperature": 0.3,
+        "messages": [
+            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "user", "content": json.dumps(repos, ensure_ascii=False)},
+        ],
+        "response_format": {"type": "json_object"},
+    }
+    headers = {"Authorization": f"Bearer {API_KEY}", "Content-Type": "application/json"}
+    last_err = ""
+    for attempt in range(1, 4):
+        try:
+            r = requests.post(f"{BASE_URL}/chat/completions", json=payload, headers=headers, timeout=90)
+        except requests.RequestException as e:
+            last_err = str(e)
+        else:
+            if r.status_code == 400 and "response_format" in payload:
+                payload.pop("response_format")  # 部分接口不支持 JSON 模式，去掉再试
+                continue
+            if r.status_code in (401, 403):
+                raise RuntimeError(f"LLM 接口鉴权失败（HTTP {r.status_code}），请检查 LLM_API_KEY / LLM_BASE_URL")
+            if r.status_code == 200:
+                try:
+                    content = r.json()["choices"][0]["message"]["content"]
+                    return parse_json_text(content).get("items", [])
+                except (KeyError, IndexError, ValueError) as e:
+                    last_err = f"解析回复失败：{e}"
+            else:
+                last_err = f"HTTP {r.status_code}: {r.text[:200]}"
+        log(f"LLM 调用失败（第 {attempt}/3 次）：{last_err}")
+        time.sleep(3 * attempt)
+    raise RuntimeError(last_err)
+
+
+def clean(result: dict, it: dict) -> dict:
+    cat = str(result.get("category") or "").strip()
+    who = result.get("who_needs_it") or []
+    if isinstance(who, str):
+        who = re.split(r"[、,，/；;\s]+", who)
+    who = [str(w).strip()[:10] for w in who if str(w).strip()][:3]
+    one = str(result.get("one_liner") or "").strip() or rule_summary(it)["one_liner"]
+    return {"category": cat if cat in CATEGORIES else "其他", "one_liner": one[:60],
+            "who_needs_it": who or ["开发者"]}
+
+
+# ---------------------------------------------------------------- 主流程
+def main() -> int:
+    latest = load_json(LATEST_FILE, None)
+    if not latest:
+        log("找不到 data/latest.json，请先运行 scorer.py")
+        return 1
+    cache: dict = load_json(CACHE_FILE, {})
+
+    items = latest.get("trending", []) + latest.get("practical", [])
+    unique = {it["full_name"]: it for it in items}
+    todo = [it for name, it in unique.items()
+            if name not in cache or cache[name].get("fp") != fingerprint(it)]
+    log(f"共 {len(unique)} 个项目，缓存命中 {len(unique) - len(todo)} 个，待摘要 {len(todo)} 个")
+
+    if todo and not API_KEY:
+        log("没有配置 LLM_API_KEY，未缓存的项目改用规则生成简介（不写入缓存）")
+    elif todo:
+        todo = todo[:MAX_NEW]
+        log(f"调用 {MODEL} @ {BASE_URL}，本次处理 {len(todo)} 个")
+        for i in range(0, len(todo), BATCH_SIZE):
+            batch = todo[i:i + BATCH_SIZE]
+            try:
+                results = {r.get("full_name"): r for r in call_llm(batch) if isinstance(r, dict)}
+            except RuntimeError as e:
+                log(f"本批失败，改用规则兜底：{e}")
+                if "鉴权失败" in str(e):
+                    break
+                continue
+            for it in batch:
+                if it["full_name"] in results:
+                    cache[it["full_name"]] = {**clean(results[it["full_name"]], it), "fp": fingerprint(it)}
+            CACHE_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+
+    ai_count = 0
+    for it in items:
+        c = cache.get(it["full_name"])
+        if c:
+            it.update(category=c["category"], one_liner=c["one_liner"], who_needs_it=c["who_needs_it"], ai_summary=True)
+            ai_count += 1
+        else:
+            it.update(rule_summary(it))
+
+    LATEST_FILE.write_text(json.dumps(latest, ensure_ascii=False, indent=1), encoding="utf-8")
+    if cache:
+        CACHE_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    log(f"完成：AI 摘要 {ai_count} 条，规则兜底 {len(items) - ai_count} 条")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

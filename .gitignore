@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+# 中间文件，每次运行都会重新生成，不提交
+data/raw.json
+.claude/

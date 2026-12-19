@@ -1,0 +1,221 @@
+#!/usr/bin/env python3
+"""高实用打分与噪音过滤：读取 data/raw.json，输出 data/latest.json。
+
+utility_score（0-100）= 维护活跃度 25 + 开源协议 10 + 实用信号 30 + 增速潜力 25 + 人气底分 10
+环境变量（可选）：PRACTICAL_LIMIT（精选条数，默认 60）、PRACTICAL_MIN_SCORE（入选最低分，默认 40）
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import math
+import os
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+DATA_DIR = ROOT / "data"
+RAW_FILE = DATA_DIR / "raw.json"
+LATEST_FILE = DATA_DIR / "latest.json"
+CACHE_FILE = DATA_DIR / "summary_cache.json"
+
+PRACTICAL_LIMIT = int(os.getenv("PRACTICAL_LIMIT", "60"))
+PRACTICAL_MIN_SCORE = int(os.getenv("PRACTICAL_MIN_SCORE", "40"))
+
+# 合集 / 教程类关键词
+NOISE_PATTERNS = re.compile(
+    r"awesome|roadmap|interview|prompts?\b|tutorial|cheat-?sheet|leetcode|"
+    r"free-programming-books|books?\b|course|learning-path|study-notes|面试|教程|学习路线",
+    re.I,
+)
+# 不算「实际代码」的主语言
+NON_CODE_LANGS = {None, "", "Markdown", "TeX", "HTML", "Jupyter Notebook"}
+
+CLI_RE = re.compile(r"\b(cli|command[- ]line|terminal|tui|shell)\b", re.I)
+DOCKER_RE = re.compile(r"\b(docker|self[- ]hosted|selfhosted|docker-compose|kubernetes|helm)\b", re.I)
+INSTALL_RE = re.compile(r"\b(brew install|pip install|npm i|cargo install|go install|binary|executable)\b", re.I)
+
+
+def log(msg: str) -> None:
+    print(f"[scorer] {msg}", flush=True)
+
+
+def load_json(path: Path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return default
+    except (OSError, ValueError) as e:
+        log(f"读取 {path.name} 失败：{e}")
+        return default
+
+
+def days_since(iso: str | None) -> float | None:
+    if not iso:
+        return None
+    try:
+        t = dt.datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return max(0.0, (dt.datetime.now(dt.timezone.utc) - t).total_seconds() / 86400)
+
+
+def text_of(it: dict) -> str:
+    return " ".join([it.get("name", ""), it.get("description") or "", " ".join(it.get("topics") or [])])
+
+
+# ---------------------------------------------------------------- 噪音过滤
+def noise_reason(it: dict) -> str | None:
+    if it.get("archived"):
+        return "已归档"
+    if it.get("fork"):
+        return "Fork 仓库"
+    has_code = it.get("language") not in NON_CODE_LANGS
+    has_release = bool(it.get("has_releases"))
+    if NOISE_PATTERNS.search(it.get("name", "")) and not has_release:
+        return "合集/教程类仓库名"
+    desc = (it.get("description") or "") + " " + " ".join(it.get("topics") or [])
+    if NOISE_PATTERNS.search(desc) and not has_release and not has_code:
+        return "合集/教程类且无代码或 Release"
+    return None
+
+
+# ---------------------------------------------------------------- 打分
+def daily_growth(it: dict) -> float:
+    """估算每天新增 Star：Trending 数据 > 与上次快照对比 > 新项目平均值。"""
+    if it.get("stars_period"):
+        return it["stars_period"] / max(1, it.get("period_days") or 1)
+    prev = it.get("stars_prev")
+    if isinstance(prev, int) and it.get("stars", 0) > prev:
+        return it["stars"] - prev
+    age = days_since(it.get("created_at"))
+    if age is not None and age <= 90:
+        return it.get("stars", 0) / max(age, 1)
+    return 0.0
+
+
+def score(it: dict) -> tuple[int, dict]:
+    detail: dict[str, float] = {}
+
+    # 维护活跃度 25
+    d = days_since(it.get("pushed_at"))
+    if d is None:
+        detail["activity"] = 8  # 未知时给保守分
+    else:
+        detail["activity"] = 25 if d <= 7 else 18 if d <= 30 else 10 if d <= 90 else 4 if d <= 365 else 0
+
+    # 开源协议 10
+    lic = it.get("license")
+    detail["license"] = 0 if not lic else (5 if lic in ("NOASSERTION", "Other") else 10)
+
+    # 实用信号 30：Release 12 + Docker/自托管 9 + CLI/易安装 9
+    t = text_of(it) + " " + (it.get("homepage") or "")
+    detail["release"] = 12 if it.get("has_releases") else 0
+    detail["docker"] = 9 if DOCKER_RE.search(t) else 0
+    detail["cli"] = 9 if CLI_RE.search(t) else (5 if INSTALL_RE.search(t) else 0)
+
+    # 增速潜力 25：绝对增速 15 + 相对总 Star 的增速 10
+    stars = max(1, it.get("stars", 0))
+    g = daily_growth(it)
+    absolute = 15 * min(1.0, math.log10(1 + g) / math.log10(1001))
+    relative = 10 * min(1.0, (g / stars) / 0.02)  # 一天涨 2% 即满分
+    detail["growth"] = round(absolute + relative, 1)
+
+    # 人气底分 10：10 万 Star 满分
+    detail["popularity"] = round(10 * min(1.0, math.log10(stars) / 5), 1)
+
+    total = int(round(min(100, sum(detail.values()))))
+    return total, detail
+
+
+# ---------------------------------------------------------------- 输出
+PUBLIC_KEYS = [
+    "rank", "rank_change", "rank_delta", "full_name", "owner", "name", "html_url", "description",
+    "stars", "stars_period", "forks", "language", "topics", "license", "archived", "pushed_at",
+    "created_at", "has_releases", "utility_score", "score_detail", "sources", "stale",
+    "category", "one_liner", "who_needs_it", "ai_summary",
+]
+
+
+def public(it: dict) -> dict:
+    return {k: it[k] for k in PUBLIC_KEYS if k in it}
+
+
+def attach_cached_summary(it: dict, cache: dict) -> None:
+    c = cache.get(it["full_name"])
+    if c:
+        it.update(category=c.get("category"), one_liner=c.get("one_liner"),
+                  who_needs_it=c.get("who_needs_it") or [], ai_summary=True)
+
+
+def main() -> int:
+    raw = load_json(RAW_FILE, None)
+    if not raw:
+        log("找不到 data/raw.json，请先运行 scraper.py")
+        return 1
+    prev = load_json(LATEST_FILE, {})
+    cache = load_json(CACHE_FILE, {})
+
+    pool: dict[str, dict] = {it["full_name"]: it for it in raw.get("candidates", [])}
+    for it in pool.values():
+        it["utility_score"], it["score_detail"] = score(it)
+        it["noise"] = noise_reason(it)
+
+    # 今日热榜：保持 Trending 原始顺序，只剔除已归档
+    trending = []
+    for t in raw.get("trending", []):
+        it = pool.get(t["full_name"], t)
+        if "utility_score" not in it:
+            it["utility_score"], it["score_detail"] = score(it)
+        for k in ("rank", "rank_change", "rank_delta", "stale"):
+            if k in t:
+                it[k] = t[k]
+        if not it.get("archived"):
+            trending.append(it)
+
+    # 高实用精选
+    filtered = [it for it in pool.values() if not it["noise"]]
+    dropped = len(pool) - len(filtered)
+    filtered.sort(key=lambda x: (x["utility_score"], x.get("stars", 0)), reverse=True)
+    practical = [dict(it) for it in filtered if it["utility_score"] >= PRACTICAL_MIN_SCORE][:PRACTICAL_LIMIT]
+    for i, it in enumerate(practical, 1):
+        it["rank"] = i
+        it.pop("stale", None)
+
+    # 排名变化（复用 scraper 里的对比逻辑）
+    from scraper import rank_changes
+    baseline = raw.get("baseline") or {}
+    rank_changes(practical, baseline.get("practical"))
+
+    for it in trending + practical:
+        attach_cached_summary(it, cache)
+
+    notice = None
+    if not raw.get("trending_ok"):
+        notice = "今天 Trending 页面抓取失败，热榜显示的是上一次的数据。"
+    elif raw.get("rate_limited"):
+        notice = "GitHub API 额度不足，部分项目信息可能不完整。"
+
+    latest = {
+        "updated_at": raw.get("generated_at"),
+        "trending_since": raw.get("trending_since", "daily"),
+        "trending_stale": not raw.get("trending_ok", True),
+        "notice": notice,
+        "baseline": baseline,
+        "stats": {
+            "candidates": len(pool),
+            "filtered_noise": dropped,
+            "trending": len(trending),
+            "practical": len(practical),
+        },
+        "trending": [public(it) for it in trending],
+        "practical": [public(it) for it in practical],
+    }
+    LATEST_FILE.write_text(json.dumps(latest, ensure_ascii=False, indent=1), encoding="utf-8")
+    log(f"完成：候选 {len(pool)} 个，过滤噪音 {dropped} 个，热榜 {len(trending)} 个，精选 {len(practical)} 个")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

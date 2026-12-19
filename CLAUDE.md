@@ -1,0 +1,26 @@
+# GitHub 雷达（项目说明）
+
+每天抓取 GitHub Trending + 按主题搜索，打「实用分」，AI 生成中文简介，静态页面展示。
+零服务器：GitHub Actions 定时跑 → 提交 data/latest.json → GitHub Pages 托管 index.html。
+
+## 常用命令（PowerShell）
+- Python 虚拟环境：`D:\开发工具\github-radar-venv`（用户要求工具都放 D 盘）
+- 依次运行：`scraper.py` → `scorer.py` → `summarizer.py`（用上面虚拟环境里的 python.exe）
+- 本地看页面：`.claude/launch.json` 里的「看板」（http.server 8000），或 `python -m http.server 8000`
+
+## 结构
+- `scraper.py`：Trending 页面解析 + Search API + REST 补全 + Release 检查 → `data/raw.json`（不提交）；`rank_changes()` 排名对比函数也在这里，scorer 复用
+- `scorer.py`：噪音过滤 + 实用分（活跃25/协议10/实用信号30/增速25/人气10）→ `data/latest.json`
+- `summarizer.py`：OpenAI 兼容接口，缓存 `data/summary_cache.json`（按 description 指纹失效）；无 Key 时规则兜底且不写缓存
+- `index.html`：单文件看板，CSS 类名统一 `gr-` 前缀，主题用 `data-theme` 属性
+- `.github/workflows/daily_fetch.yml`：每天 UTC 01:00，提交 data/
+
+## 容易踩的坑
+- 不配 GITHUB_TOKEN 时只有 60 次/小时：补全到额度用完为止，Release 检查全部跳过（has_releases=null）
+- Trending 抓取失败时沿用上次热榜并标 stale，脚本仍返回 0，让后续步骤继续
+- 直接双击 index.html 会因 file:// 读不到 json，必须用本地服务器
+- Pages 的 Source 必须是「GitHub Actions」：机器人提交不会触发“从分支部署”
+- 排名对比基准存在 latest.json 的 `baseline` 字段，同一天重复运行不覆盖
+
+## 进行中 / 下一步
+- 2026-12-19 MVP 已完成并本地跑通（无 Token、无 LLM Key）。下一步：用户建 GitHub 仓库、配 Secrets、开 Pages（步骤见 README.md）

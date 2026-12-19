@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub 雷达 · 每日热门与实用开源项目</title>
+<meta name="description" content="每天自动抓取 GitHub 热榜，并挑出真正实用的开源项目，附中文一句话介绍。">
+<style>
+:root{
+  --gr-bg:#f4f5fb; --gr-bg2:#eef0fa; --gr-text:#1c1f2e; --gr-sub:#5d6380; --gr-faint:#8b90a8;
+  --gr-card:rgba(255,255,255,.72); --gr-card-solid:#fff; --gr-line:rgba(28,31,46,.08);
+  --gr-shadow:0 10px 30px rgba(60,70,140,.10); --gr-shadow-h:0 18px 44px rgba(79,99,224,.20);
+  --gr-chip:rgba(79,99,224,.09); --gr-chip-text:#4251c4;
+  --gr-blue:#4a7fd4; --gr-red:#e5484d; --gr-teal:#12a594; --gr-orange:#f08a24;
+  --gr-grad:linear-gradient(120deg,#4f63e0 0%,#7a52ee 52%,#c15ff0 100%);
+}
+[data-theme="dark"]{
+  --gr-bg:#0f1120; --gr-bg2:#151830; --gr-text:#e9eaf5; --gr-sub:#a4a9c6; --gr-faint:#7b80a0;
+  --gr-card:rgba(30,34,62,.62); --gr-card-solid:#1b1f3a; --gr-line:rgba(255,255,255,.08);
+  --gr-shadow:0 10px 30px rgba(0,0,0,.35); --gr-shadow-h:0 18px 44px rgba(122,82,238,.35);
+  --gr-chip:rgba(140,150,255,.14); --gr-chip-text:#b7bfff;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--gr-text); background:var(--gr-bg); line-height:1.55; -webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(900px 500px at 90% -10%,rgba(193,95,240,.13),transparent 60%),
+                   radial-gradient(800px 500px at -10% 30%,rgba(79,99,224,.10),transparent 60%);
+  background-attachment:fixed; min-height:100vh;
+}
+a{color:inherit}
+.gr-wrap{max-width:1320px;margin:0 auto;padding:28px 28px 60px}
+
+/* ---------- 顶部横幅 ---------- */
+.gr-hero{position:relative;overflow:hidden;border-radius:22px;padding:34px 36px 30px;color:#fff;
+  background:var(--gr-grad);box-shadow:0 20px 50px rgba(108,82,238,.30)}
+.gr-hero::before,.gr-hero::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.12)}
+.gr-hero::before{width:360px;height:360px;right:-90px;top:-170px}
+.gr-hero::after{width:220px;height:220px;right:180px;bottom:-140px;background:rgba(255,255,255,.08)}
+.gr-hero-top{position:relative;display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}
+.gr-title{margin:0;font-size:34px;font-weight:800;letter-spacing:.5px;display:flex;align-items:center;gap:12px}
+.gr-logo{width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.2);display:grid;place-items:center;
+  backdrop-filter:blur(6px)}
+.gr-subtitle{margin:8px 0 0;opacity:.88;font-size:15px}
+.gr-hero-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.gr-pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;font-size:13px;
+  background:rgba(255,255,255,.18);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22);white-space:nowrap}
+.gr-dot{width:8px;height:8px;border-radius:50%;background:#5df2c8;box-shadow:0 0 0 0 rgba(93,242,200,.7);
+  animation:gr-breathe 2.2s infinite}
+.gr-dot.gr-warn{background:#ffc069;box-shadow:0 0 0 0 rgba(255,192,105,.7)}
+@keyframes gr-breathe{0%{box-shadow:0 0 0 0 rgba(93,242,200,.55)}70%{box-shadow:0 0 0 9px rgba(93,242,200,0)}100%{box-shadow:0 0 0 0 rgba(93,242,200,0)}}
+.gr-theme-btn{cursor:pointer;color:#fff;font:inherit;font-size:13px}
+.gr-theme-btn:hover{background:rgba(255,255,255,.28)}
+
+.gr-stats{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
+.gr-stat{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;
+  background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px)}
+.gr-stat-ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.22);flex:none}
+.gr-stat-num{font-size:26px;font-weight:800;line-height:1.1}
+.gr-stat-label{font-size:12.5px;opacity:.85}
+
+/* ---------- 提示条 ---------- */
+.gr-notice{margin-top:20px;padding:12px 18px;border-radius:14px;font-size:14px;
+  background:rgba(240,138,36,.12);color:var(--gr-orange);border:1px solid rgba(240,138,36,.25)}
+
+/* ---------- 工具栏 ---------- */
+.gr-toolbar{position:sticky;top:12px;z-index:5;margin-top:24px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;
+  padding:12px;border-radius:18px;background:var(--gr-card);backdrop-filter:blur(16px) saturate(140%);
+  -webkit-backdrop-filter:blur(16px) saturate(140%);box-shadow:var(--gr-shadow);border:1px solid var(--gr-line)}
+.gr-tabs{display:flex;gap:4px;padding:4px;border-radius:14px;background:var(--gr-bg2)}
+.gr-tab{border:0;cursor:pointer;font:inherit;font-size:14.5px;font-weight:600;padding:9px 18px;border-radius:11px;
+  background:transparent;color:var(--gr-sub);transition:all .2s}
+.gr-tab:hover{color:var(--gr-text)}
+.gr-tab.gr-on{background:var(--gr-grad);color:#fff;box-shadow:0 6px 16px rgba(108,82,238,.35)}
+.gr-tab-count{font-size:12px;opacity:.75;margin-left:4px}
+.gr-search{flex:1 1 220px;min-width:180px;position:relative}
+.gr-search input{width:100%;padding:11px 14px 11px 40px;border-radius:12px;border:1px solid var(--gr-line);
+  background:var(--gr-card-solid);color:var(--gr-text);font:inherit;font-size:14px;outline:none;transition:border .2s,box-shadow .2s}
+.gr-search input:focus{border-color:#7a52ee;box-shadow:0 0 0 4px rgba(122,82,238,.15)}
+.gr-search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--gr-faint)}
+.gr-select{padding:10px 34px 10px 14px;border-radius:12px;border:1px solid var(--gr-line);background:var(--gr-card-solid);
+  color:var(--gr-text);font:inherit;font-size:14px;outline:none;cursor:pointer;appearance:none;-webkit-appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%238b90a8' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 12px center}
+
+/* ---------- 卡片网格 ---------- */
+.gr-meta{margin:22px 4px 14px;color:var(--gr-sub);font-size:13.5px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.gr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.gr-item{display:flex;flex-direction:column;gap:12px;padding:20px 20px 18px;border-radius:20px;background:var(--gr-card);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--gr-line);box-shadow:var(--gr-shadow);
+  transition:transform .25s,box-shadow .25s}
+.gr-item:hover{transform:translateY(-4px);box-shadow:var(--gr-shadow-h)}
+.gr-anim .gr-item{animation:gr-in .5s both}
+@keyframes gr-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.gr-item-head{display:flex;gap:12px;align-items:flex-start}
+.gr-ava{width:42px;height:42px;flex:none;border-radius:13px;display:grid;place-items:center;font-weight:800;font-size:18px;color:#fff}
+.gr-name{min-width:0;flex:1}
+.gr-name a{text-decoration:none;font-weight:700;font-size:16px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gr-name a:hover{color:#7a52ee}
+.gr-owner{font-size:12.5px;color:var(--gr-faint);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gr-rank{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.gr-rank-no{font-size:12px;color:var(--gr-faint);font-weight:600}
+.gr-badge{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.gr-b-new{background:rgba(18,165,148,.14);color:var(--gr-teal)}
+.gr-b-up{background:rgba(74,127,212,.14);color:var(--gr-blue)}
+.gr-b-down{background:rgba(229,72,77,.12);color:var(--gr-red)}
+.gr-b-same{background:var(--gr-bg2);color:var(--gr-faint)}
+.gr-one{margin:0;font-size:14.5px;color:var(--gr-text);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:3.1em}
+.gr-tags{display:flex;gap:6px;flex-wrap:wrap}
+.gr-tag{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--gr-chip);color:var(--gr-chip-text)}
+.gr-tag.gr-cat{background:var(--gr-grad);color:#fff}
+.gr-foot{margin-top:auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--gr-sub);
+  padding-top:12px;border-top:1px dashed var(--gr-line)}
+.gr-foot span{display:inline-flex;align-items:center;gap:5px}
+.gr-today{color:var(--gr-orange);font-weight:600}
+.gr-lang-dot{width:9px;height:9px;border-radius:50%}
+.gr-score{margin-left:auto;display:flex;align-items:center;gap:8px;font-weight:700}
+.gr-bar{width:64px;height:7px;border-radius:99px;background:var(--gr-bg2);overflow:hidden}
+.gr-bar i{display:block;height:100%;border-radius:99px}
+
+.gr-more{display:block;margin:30px auto 0;padding:12px 30px;border-radius:14px;border:1px solid var(--gr-line);cursor:pointer;
+  background:var(--gr-card);color:var(--gr-text);font:inherit;font-weight:600;box-shadow:var(--gr-shadow);backdrop-filter:blur(10px)}
+.gr-more:hover{box-shadow:var(--gr-shadow-h)}
+.gr-empty{grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--gr-sub);border-radius:20px;background:var(--gr-card);border:1px dashed var(--gr-line)}
+.gr-empty b{display:block;font-size:18px;color:var(--gr-text);margin-bottom:6px}
+.gr-empty code{background:var(--gr-bg2);padding:2px 8px;border-radius:6px}
+.gr-footer{text-align:center;color:var(--gr-faint);font-size:12.5px;margin-top:44px}
+
+@media (max-width:1100px){.gr-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:860px){.gr-stats{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){
+  .gr-wrap{padding:14px 14px 40px}
+  .gr-hero{padding:24px 20px 20px;border-radius:18px}
+  .gr-title{font-size:25px}
+  .gr-stats{gap:10px}.gr-stat{padding:12px}.gr-stat-num{font-size:21px}.gr-stat-ico{width:34px;height:34px}
+  .gr-grid{grid-template-columns:1fr;gap:16px}
+  .gr-toolbar{position:static}
+  .gr-tabs{width:100%}.gr-tab{flex:1}
+  .gr-select{flex:1}
+}
+</style>
+</head>
+<body>
+<div class="gr-wrap">
+  <header class="gr-hero">
+    <div class="gr-hero-top">
+      <div>
+        <h1 class="gr-title"><span class="gr-logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg>
+        </span>GitHub 雷达</h1>
+        <p class="gr-subtitle">每天自动抓取热门开源项目，并挑出真正值得用的那一批</p>
+      </div>
+      <div class="gr-hero-actions">
+        <span class="gr-pill"><i class="gr-dot" id="grDot"></i><span id="grUpdated">正在加载…</span></span>
+        <button class="gr-pill gr-theme-btn" id="grTheme" type="button">主题：跟随系统</button>
+      </div>
+    </div>
+    <div class="gr-stats" id="grStats"></div>
+  </header>
+
+  <div class="gr-notice" id="grNotice" hidden></div>
+
+  <nav class="gr-toolbar">
+    <div class="gr-tabs" role="tablist">
+      <button class="gr-tab gr-on" data-tab="trending" role="tab">今日热榜<span class="gr-tab-count" id="grCntT"></span></button>
+      <button class="gr-tab" data-tab="practical" role="tab">高实用精选<span class="gr-tab-count" id="grCntP"></span></button>
+    </div>
+    <label class="gr-search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="grQ" type="search" placeholder="搜索项目名、简介、适合人群…" autocomplete="off">
+    </label>
+    <select class="gr-select" id="grLang" aria-label="按编程语言筛选"><option value="">全部语言</option></select>
+    <select class="gr-select" id="grCat" aria-label="按分类筛选"><option value="">全部分类</option></select>
+    <select class="gr-select" id="grSort" aria-label="排序方式">
+      <option value="rank">按榜单排名</option>
+      <option value="score">按实用分</option>
+      <option value="stars">按总 Star</option>
+    </select>
+  </nav>
+
+  <div class="gr-meta"><span id="grMeta"></span><span id="grHint"></span></div>
+  <main class="gr-grid gr-anim" id="grGrid"></main>
+  <button class="gr-more" id="grMore" type="button" hidden>显示更多</button>
+
+  <footer class="gr-footer">数据来自 GitHub Trending 与 GitHub API · 由 GitHub Actions 每天自动更新 · 中文介绍由 AI 生成，仅供参考</footer>
+</div>
+
+<script>
+(() => {
+  "use strict";
+  const PAGE = 24;
+  const PALETTE = ["#4f63e0", "#7a52ee", "#c15ff0", "#4a7fd4", "#12a594", "#f08a24", "#e5484d", "#2b9fd9"];
+  const LANG_COLORS = { Python:"#3572A5", TypeScript:"#3178c6", JavaScript:"#f1e05a", Go:"#00ADD8", Rust:"#dea584",
+    Java:"#b07219", "C++":"#f34b7d", C:"#555555", "C#":"#178600", Swift:"#F05138", Kotlin:"#A97BFF", Ruby:"#701516",
+    PHP:"#4F5D95", Shell:"#89e051", Vue:"#41b883", Dart:"#00B4AB", Zig:"#ec915c", Lua:"#000080", HTML:"#e34c26" };
+  const $ = (id) => document.getElementById(id);
+  const state = { data: null, tab: "trending", q: "", lang: "", cat: "", sort: "rank", shown: PAGE, firstPaint: true };
+
+  // ---------- 主题 ----------
+  const THEMES = ["auto", "light", "dark"], THEME_NAME = { auto: "跟随系统", light: "浅色", dark: "深色" };
+  let theme = localStorage.getItem("gr-theme") || "auto";
+  const mq = matchMedia("(prefers-color-scheme: dark)");
+  function applyTheme() {
+    const dark = theme === "dark" || (theme === "auto" && mq.matches);
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+    $("grTheme").textContent = "主题：" + THEME_NAME[theme];
+  }
+  $("grTheme").onclick = () => {
+    theme = THEMES[(THEMES.indexOf(theme) + 1) % 3];
+    localStorage.setItem("gr-theme", theme);
+    applyTheme();
+  };
+  mq.addEventListener("change", applyTheme);
+  applyTheme();
+
+  // ---------- 工具函数 ----------
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  const fmt = (n) => n >= 1e4 ? (n / 1e4).toFixed(n >= 1e5 ? 0 : 1) + " 万" : n >= 1e3 ? (n / 1e3).toFixed(1) + "k" : String(n ?? 0);
+  const hash = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+  const safeUrl = (u, name) => /^https:\/\/github\.com\//.test(u || "") ? u : "https://github.com/" + encodeURI(name);
+  function timeText(iso) {
+    if (!iso) return "未知";
+    const d = new Date(iso), diff = (Date.now() - d) / 36e5;
+    const abs = d.toLocaleString("zh-CN", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
+    const rel = diff < 1 ? "刚刚" : diff < 24 ? Math.floor(diff) + " 小时前" : Math.floor(diff / 24) + " 天前";
+    return `${abs}（${rel}）`;
+  }
+  function badge(change) {
+    if (!change) return "";
+    if (change === "NEW") return '<span class="gr-badge gr-b-new">新上榜</span>';
+    if (change.startsWith("↑")) return `<span class="gr-badge gr-b-up">${esc(change)}</span>`;
+    if (change.startsWith("↓")) return `<span class="gr-badge gr-b-down">${esc(change)}</span>`;
+    return '<span class="gr-badge gr-b-same">持平</span>';
+  }
+  const scoreColor = (s) => s >= 75 ? "var(--gr-teal)" : s >= 55 ? "var(--gr-blue)" : "var(--gr-orange)";
+  const periodText = { daily: "今日", weekly: "本周", monthly: "本月" };
+
+  // ---------- 渲染 ----------
+  function list() {
+    const d = state.data; if (!d) return [];
+    const q = state.q.trim().toLowerCase();
+    let arr = (d[state.tab] || []).filter((it) => {
+      if (state.lang && it.language !== state.lang) return false;
+      if (state.cat && it.category !== state.cat) return false;
+      if (!q) return true;
+      const hay = [it.full_name, it.description, it.one_liner, it.category, it.language,
+        ...(it.who_needs_it || []), ...(it.topics || [])].join(" ").toLowerCase();
+      return hay.includes(q);
+    });
+    if (state.sort === "score") arr = [...arr].sort((a, b) => (b.utility_score || 0) - (a.utility_score || 0));
+    if (state.sort === "stars") arr = [...arr].sort((a, b) => (b.stars || 0) - (a.stars || 0));
+    return arr;
+  }
+
+  function card(it, i) {
+    const color = PALETTE[hash(it.owner || it.full_name) % PALETTE.length];
+    const letter = esc((it.name || it.full_name.split("/")[1] || "?")[0].toUpperCase());
+    const score = it.utility_score ?? 0;
+    const who = (it.who_needs_it || []).map((w) => `<span class="gr-tag">${esc(w)}</span>`).join("");
+    const today = it.stars_period ? `<span class="gr-today" title="${periodText[state.data.trending_since] || "今日"}新增 Star">▲ ${fmt(it.stars_period)}</span>` : "";
+    const lang = it.language ? `<span><i class="gr-lang-dot" style="background:${LANG_COLORS[it.language] || "#8b90a8"}"></i>${esc(it.language)}</span>` : "";
+    return `<article class="gr-item" style="animation-delay:${Math.min(i, 12) * 40}ms">
+      <div class="gr-item-head">
+        <div class="gr-ava" style="background:linear-gradient(135deg,${color},${color}bb)">${letter}</div>
+        <div class="gr-name">
+          <a href="${esc(safeUrl(it.html_url, it.full_name))}" target="_blank" rel="noopener noreferrer" title="${esc(it.full_name)}">${esc(it.name || it.full_name)}</a>
+          <div class="gr-owner">${esc(it.owner || it.full_name.split("/")[0])}</div>
+        </div>
+        <div class="gr-rank"><span class="gr-rank-no">#${it.rank ?? "-"}</span>${badge(it.rank_change)}</div>
+      </div>
+      <p class="gr-one" title="${esc(it.description)}">${esc(it.one_liner || it.description || "暂无简介")}</p>
+      <div class="gr-tags">${it.category ? `<span class="gr-tag gr-cat">${esc(it.category)}</span>` : ""}${who}</div>
+      <div class="gr-foot">
+        <span title="总 Star">★ ${fmt(it.stars)}</span>${today}${lang}
+        <span class="gr-score" title="实用分（0-100）">实用分
+          <span class="gr-bar"><i style="width:${score}%;background:${scoreColor(score)}"></i></span>
+          <b style="color:${scoreColor(score)}">${score}</b></span>
+      </div>
+    </article>`;
+  }
+
+  function render() {
+    const arr = list(), grid = $("grGrid");
+    const total = (state.data?.[state.tab] || []).length;
+    if (!arr.length) {
+      grid.innerHTML = `<div class="gr-empty"><b>没有符合条件的项目</b>换个关键词，或清空筛选条件试试</div>`;
+    } else {
+      grid.innerHTML = arr.slice(0, state.shown).map(card).join("");
+    }
+    $("grMore").hidden = arr.length <= state.shown;
+    $("grMore").textContent = `显示更多（还有 ${arr.length - state.shown} 个）`;
+    $("grMeta").textContent = arr.length === total ? `共 ${total} 个项目` : `筛选出 ${arr.length} / ${total} 个项目`;
+    $("grHint").textContent = state.tab === "practical" ? "按实用分挑选：维护活跃、有协议、有发布版本、增长快" : "GitHub Trending 原始排名，已剔除归档项目";
+    if (state.firstPaint) { state.firstPaint = false; setTimeout(() => grid.classList.remove("gr-anim"), 1200); }
+  }
+
+  function fillSelect(el, values, allText) {
+    const cur = el.value;
+    el.innerHTML = `<option value="">${allText}</option>` + values.map((v) => `<option>${esc(v)}</option>`).join("");
+    if (values.includes(cur)) el.value = cur;
+  }
+
+  function refreshFilters() {
+    const arr = state.data[state.tab] || [];
+    const count = (key) => {
+      const m = new Map(); arr.forEach((x) => x[key] && m.set(x[key], (m.get(x[key]) || 0) + 1));
+      return [...m.entries()].sort((a, b) => b[1] - a[1]).map((e) => e[0]);
+    };
+    fillSelect($("grLang"), count("language"), "全部语言");
+    fillSelect($("grCat"), count("category"), "全部分类");
+    state.lang = $("grLang").value; state.cat = $("grCat").value;
+  }
+
+  function renderHeader(d) {
+    $("grUpdated").textContent = "数据更新：" + timeText(d.updated_at);
+    const stale = d.trending_stale || (Date.now() - new Date(d.updated_at)) > 48 * 36e5;
+    $("grDot").classList.toggle("gr-warn", !!stale);
+    if (d.notice) { $("grNotice").hidden = false; $("grNotice").textContent = d.notice; }
+    const t = d.trending || [], p = d.practical || [];
+    const avg = p.length ? Math.round(p.reduce((s, x) => s + (x.utility_score || 0), 0) / p.length) : 0;
+    const fresh = t.filter((x) => x.rank_change === "NEW").length;
+    const ico = (path) => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${path}</svg>`;
+    const stats = [
+      [ico('<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>'), t.length, "今日热榜"],
+      [ico('<path d="M12 2l3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5L7 14.5l-5-5 7-1z"/>'), p.length, "高实用精选"],
+      [ico('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'), avg, "精选平均实用分"],
+      [ico('<path d="M12 5v14M5 12h14"/>'), fresh, "今日新上榜"],
+    ];
+    $("grStats").innerHTML = stats.map(([i, n, l]) =>
+      `<div class="gr-stat"><div class="gr-stat-ico">${i}</div><div><div class="gr-stat-num">${n}</div><div class="gr-stat-label">${l}</div></div></div>`).join("");
+    $("grCntT").textContent = t.length; $("grCntP").textContent = p.length;
+  }
+
+  // ---------- 事件 ----------
+  document.querySelectorAll(".gr-tab").forEach((b) => b.onclick = () => {
+    document.querySelectorAll(".gr-tab").forEach((x) => x.classList.toggle("gr-on", x === b));
+    state.tab = b.dataset.tab; state.shown = PAGE;
+    state.sort = state.tab === "practical" ? "rank" : state.sort;
+    $("grSort").value = state.sort;
+    refreshFilters(); render();
+  });
+  let timer;
+  $("grQ").oninput = (e) => { clearTimeout(timer); timer = setTimeout(() => { state.q = e.target.value; state.shown = PAGE; render(); }, 150); };
+  $("grLang").onchange = (e) => { state.lang = e.target.value; state.shown = PAGE; render(); };
+  $("grCat").onchange = (e) => { state.cat = e.target.value; state.shown = PAGE; render(); };
+  $("grSort").onchange = (e) => { state.sort = e.target.value; render(); };
+  $("grMore").onclick = () => { state.shown += PAGE; render(); };
+
+  // ---------- 加载数据 ----------
+  fetch("data/latest.json?t=" + Date.now(), { cache: "no-store" })
+    .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then((d) => { state.data = d; renderHeader(d); refreshFilters(); render(); })
+    .catch((err) => {
+      $("grUpdated").textContent = "数据加载失败";
+      $("grDot").classList.add("gr-warn");
+      const local = location.protocol === "file:";
+      $("grGrid").innerHTML = `<div class="gr-empty"><b>暂时读不到数据</b>${local
+        ? "直接双击打开网页时浏览器会拦截读取，请在项目目录运行 <code>python -m http.server 8000</code> 后访问 <code>http://localhost:8000</code>"
+        : "可能还没有运行过抓取任务：请到仓库的 Actions 页面手动运行一次「每日抓取」。"}<br><small>${esc(err.message)}</small></div>`;
+    });
+})();
+</script>
+</body>
+</html>
