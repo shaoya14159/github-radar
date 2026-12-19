@@ -11,7 +11,7 @@
 ## 结构
 - `scraper.py`：Trending 页面解析 + Search API + REST 补全 + Release 检查 → `data/raw.json`（不提交）；`rank_changes()` 排名对比函数也在这里，scorer 复用
 - `scorer.py`：噪音过滤 + 实用分（活跃25/协议10/实用信号30/增速25/人气10；30天内且无 Release 扣15并标 `unverified`；连续9个里同类最多4个）→ `data/latest.json`；`data/history.json` 按天记热榜（留 14 天），用于连续上榜和 `weekly` 本周榜
-- `summarizer.py`：OpenAI 兼容接口，缓存 `data/summary_cache.json`（按 description 指纹失效）；无 Key 时规则兜底且不写缓存
+- `summarizer.py`：OpenAI 兼容接口，缓存 `data/summary_cache.json`（按 description 指纹失效）；无 Key 时规则兜底且不写缓存；输出 one_liner/intro/uses（卡片的“是什么、能干嘛”）。2026-12-19 的 66 条由 Claude 手写进缓存；GitHub Models 已停用，新项目要中文须配 LLM_API_KEY
 - `index.html`：单文件看板，CSS 类名统一 `gr-` 前缀，主题用 `data-theme` 属性；收藏/隐藏存 localStorage（`gr-fav`/`gr-hidden`）
 - `.github/workflows/daily_fetch.yml`：每天 UTC 01:00，提交 data/
 

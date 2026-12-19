@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AI 中文摘要：为 data/latest.json 里的项目生成 category / one_liner / who_needs_it。
+"""AI 中文摘要：为 data/latest.json 里的项目生成 category / one_liner / intro / uses / who_needs_it。
 
 兼容 OpenAI 格式的接口（OpenAI、DeepSeek、通义千问、Kimi、智谱、硅基流动等都可以）。
 环境变量：
@@ -29,17 +29,19 @@ API_KEY = os.getenv("LLM_API_KEY", "").strip()
 BASE_URL = (os.getenv("LLM_BASE_URL", "").strip() or "https://api.openai.com/v1").rstrip("/")
 MODEL = os.getenv("LLM_MODEL", "").strip() or "gpt-4o-mini"
 MAX_NEW = int(os.getenv("MAX_NEW_SUMMARIES", "80"))
-BATCH_SIZE = 8
+BATCH_SIZE = 5
 
 CATEGORIES = ["命令行工具", "自托管", "AI效率", "开发工具", "网络调试", "文档转换",
               "数据处理", "安全", "前端UI", "运维部署", "学习资源", "其他"]
 
-SYSTEM_PROMPT = f"""你是开源项目编辑，用简体中文为 GitHub 项目写极简导读。
+SYSTEM_PROMPT = f"""你是开源项目编辑，用简体中文为 GitHub 项目写让普通人看得懂的导读，只根据给出的资料写，不要编造。
 对每个项目输出：
 - category：只能从这些里选一个：{"、".join(CATEGORIES)}
 - one_liner：一句话说清它解决什么痛点，30 字以内，不要以「这是」「一个」开头，不要写项目名
+- intro：这是什么、解决什么问题，2~3 句、120 字以内，少用术语，英文术语后用括号写中文意思
+- uses：能拿它干嘛，2~3 条具体使用场景，每条 30 字以内
 - who_needs_it：适合人群，1~3 个短标签，每个 8 字以内，如「后端开发」「NAS 玩家」「运维」
-只输出 JSON：{{"items":[{{"full_name":"...","category":"...","one_liner":"...","who_needs_it":["..."]}}]}}"""
+只输出 JSON：{{"items":[{{"full_name":"...","category":"...","one_liner":"...","intro":"...","uses":["..."],"who_needs_it":["..."]}}]}}"""
 
 
 def log(msg: str) -> None:
@@ -106,6 +108,19 @@ def rule_summary(it: dict) -> dict:
 
 
 # ---------------------------------------------------------------- LLM 调用
+def readme_excerpt(full_name: str) -> str:
+    """取 README 开头给 AI 当资料；拿不到就返回空串。"""
+    try:
+        r = requests.get(f"https://cdn.jsdelivr.net/gh/{full_name}/README.md", timeout=20)
+    except requests.RequestException:
+        return ""
+    if r.status_code != 200:
+        return ""
+    text = r.content.decode("utf-8", "replace")
+    text = re.sub(r"```.*?```|<!--.*?-->|<[^>]+>|!\[[^\]]*\]\([^)]*\)", " ", text, flags=re.S)
+    return re.sub(r"\s+", " ", text)[:1500]
+
+
 def parse_json_text(text: str) -> dict:
     text = re.sub(r"<think>.*?</think>", "", text, flags=re.S).strip()  # 去掉推理模型的思考内容
     m = re.search(r"\{.*\}", text, re.S)
@@ -121,6 +136,7 @@ def call_llm(batch: list[dict]) -> list[dict]:
         "language": it.get("language"),
         "topics": (it.get("topics") or [])[:8],
         "stars": it.get("stars"),
+        "readme": readme_excerpt(it["full_name"]),
     } for it in batch]
     payload = {
         "model": MODEL,
@@ -164,7 +180,12 @@ def clean(result: dict, it: dict) -> dict:
         who = re.split(r"[、,，/；;\s]+", who)
     who = [str(w).strip()[:10] for w in who if str(w).strip()][:3]
     one = str(result.get("one_liner") or "").strip() or rule_summary(it)["one_liner"]
+    uses = result.get("uses") or []
+    if isinstance(uses, str):
+        uses = [uses]
     return {"category": cat if cat in CATEGORIES else "其他", "one_liner": one[:60],
+            "intro": str(result.get("intro") or "").strip()[:200],
+            "uses": [str(u).strip()[:50] for u in uses if str(u).strip()][:3],
             "who_needs_it": who or ["开发者"]}
 
 
@@ -179,7 +200,7 @@ def main() -> int:
     items = latest.get("trending", []) + latest.get("practical", []) + latest.get("weekly", [])
     unique = {it["full_name"]: it for it in items}
     todo = [it for name, it in unique.items()
-            if name not in cache or cache[name].get("fp") != fingerprint(it)]
+            if name not in cache or cache[name].get("fp") != fingerprint(it) or not cache[name].get("intro")]
     log(f"共 {len(unique)} 个项目，缓存命中 {len(unique) - len(todo)} 个，待摘要 {len(todo)} 个")
 
     if todo and not API_KEY:
@@ -205,7 +226,8 @@ def main() -> int:
     for it in items:
         c = cache.get(it["full_name"])
         if c:
-            it.update(category=c["category"], one_liner=c["one_liner"], who_needs_it=c["who_needs_it"], ai_summary=True)
+            it.update(category=c["category"], one_liner=c["one_liner"], who_needs_it=c["who_needs_it"], ai_summary=True,
+                      intro=c.get("intro", ""), uses=c.get("uses", []))
             ai_count += 1
         else:
             it.update(rule_summary(it))

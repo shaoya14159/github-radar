@@ -1,0 +1,951 @@
+{
+ "51bodila/all-uncensored-ai": {
+  "category": "AI效率",
+  "fp": "59e03a7755",
+  "intro": "一条命令检测设备、挑选合适模型并用 Ollama（本地模型运行工具）装好，离线免费、内容不上传。所选模型去掉了安全限制，回答可能错误或有害，需自行负责。",
+  "one_liner": "在自己电脑手机上跑不设限的本地 AI",
+  "uses": [
+   "离线使用聊天 AI",
+   "按电脑配置选模型"
+  ],
+  "who_needs_it": [
+   "本地AI爱好者"
+  ]
+ },
+ "Aenvo/MuseLink": {
+  "category": "AI效率",
+  "fp": "d729315c56",
+  "intro": "一个扩展工具：让 Muse（一款 AI 助手）给你电脑上的 Claude Code、Codex 等派任务，经你批准后在隔离副本里执行，再用改动记录验收，还能管理多台电脑。",
+  "one_liner": "让 Muse 指挥本机的编程助手",
+  "uses": [
+   "用 Muse 远程派编程任务",
+   "高风险操作人工审批",
+   "统一调度多台电脑"
+  ],
+  "who_needs_it": [
+   "Muse 用户",
+   "开发者"
+  ]
+ },
+ "AlexxIT/go2rtc": {
+  "category": "自托管",
+  "fp": "c6ef4c5b8f",
+  "intro": "万能摄像头“翻译器”：接收几十种格式的视频源，转成浏览器、手机、智能家居能播放的格式，一个小程序即可运行。",
+  "one_liner": "几乎零延迟转发各种摄像头画面",
+  "uses": [
+   "在网页里实时看家里摄像头",
+   "把监控接入 Home Assistant",
+   "把画面推到直播平台"
+  ],
+  "who_needs_it": [
+   "智能家居玩家",
+   "监控"
+  ]
+ },
+ "CybeDefend/cybedefend": {
+  "category": "安全",
+  "fp": "37106cc8d6",
+  "intro": "开源的应用安全平台，让编程 AI 运行扫描器审查代码，并尝试用实际攻击样例证明漏洞确实存在，可自己部署。定位为 Snyk（收费安全扫描服务）替代品。",
+  "one_liner": "一条命令给代码做全套安全体检",
+  "uses": [
+   "上线前审计自己的项目",
+   "验证漏洞是否真能被利用",
+   "按结果让 AI 修复"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "安全团队"
+  ]
+ },
+ "EL4CTEO/fast-anything": {
+  "category": "开发工具",
+  "fp": "cd2b3e6014",
+  "intro": "给它一条跑得慢的命令，它分析耗时，在项目副本里试改，再给你看改动内容、节省的时间和内存代价，不直接动原文件。",
+  "one_liner": "找出程序哪里慢并证明改快了",
+  "uses": [
+   "优化慢的构建、测试或脚本",
+   "让 AI 助手做性能优化并拿数据验证"
+  ],
+  "who_needs_it": [
+   "开发者"
+  ]
+ },
+ "Graphify-Labs/graphify": {
+  "category": "开发工具",
+  "fp": "8e48530c1c",
+  "intro": "一个编程 AI 技能：读取代码、文档、数据库结构、PDF 等，画出它们之间的关系图，之后 AI 查图就行，不用每次通读，省用量。",
+  "one_liner": "把整个项目变成可查询的知识图谱",
+  "uses": [
+   "快速看懂陌生项目结构",
+   "找出模块之间的关联",
+   "让 AI 回答更省额度"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "研究者"
+  ]
+ },
+ "Henglie/Evihcra": {
+  "category": "文档转换",
+  "fp": "9f4ab0b5a6",
+  "intro": "“不压缩包”工具：生成比原文件更大的标准格式压缩包，普通解压软件仍能还原出原文件，有图形界面和命令行，纯本地运行。",
+  "one_liner": "故意把压缩包变大且能正常解压",
+  "uses": [
+   "按指定倍数放大压缩包体积",
+   "测试上传限速、存储和解压软件的表现"
+  ],
+  "who_needs_it": [
+   "测试人员",
+   "好奇尝鲜"
+  ]
+ },
+ "INK-Q/agy-fast": {
+  "category": "AI效率",
+  "fp": "5bfc322001",
+  "intro": "一个本地插件，把零碎操作合并，让谷歌的 Antigravity（AI 编程工具）少来回几次。作者称能减少约三成用量和四成上传流量（数据为作者自测）。",
+  "one_liner": "给谷歌 Antigravity 编程工具提速省额度",
+  "uses": [
+   "让 AI 写代码响应更快",
+   "节省模型额度和网络流量"
+  ],
+  "who_needs_it": [
+   "Antigravity 用户"
+  ]
+ },
+ "Kilo-Org/kilocode": {
+  "category": "开发工具",
+  "fp": "ad53f4726f",
+  "intro": "集成在编辑器和命令行里的 AI 编程工具，帮你生成、修改、调试代码，可选多种模型。",
+  "one_liner": "流行的开源 AI 编程代理",
+  "uses": [
+   "在编辑器里让 AI 写功能",
+   "自动排查报错"
+  ],
+  "who_needs_it": [
+   "开发者"
+  ]
+ },
+ "Leonxlnx/cinetic": {
+  "category": "AI效率",
+  "fp": "034a0e88e0",
+  "intro": "一个给 AI 编程助手用的动画制作技能。你描述想要的片子，它帮忙写脚本、做动画、配音乐卡点，最后给你成片和可修改的源代码。",
+  "one_liner": "让 AI 用代码给你做宣传短片",
+  "uses": [
+   "做产品发布宣传片",
+   "做功能演示、讲解动画",
+   "改代码就能重新出片，不用学剪辑软件"
+  ],
+  "who_needs_it": [
+   "独立开发者",
+   "产品运营"
+  ]
+ },
+ "LewisOrton/tailremote": {
+  "category": "网络调试",
+  "fp": "171999a18f",
+  "intro": "远程控制 Mac、Windows 电脑的工具，被控端仅约 0.5MB，通过 Tailscale（私有组网工具）或局域网连接，用浏览器就能看，主打低延迟。",
+  "one_liner": "很小很快的远程桌面",
+  "uses": [
+   "在外用平板或手机操作家里电脑",
+   "低延迟远程办公"
+  ],
+  "who_needs_it": [
+   "远程办公",
+   "个人用户"
+  ]
+ },
+ "NVIDIA/physicsnemo": {
+  "category": "AI效率",
+  "fp": "dbff7487ee",
+  "intro": "英伟达开源的框架，用深度学习来学习流体、气象、结构等物理规律，训练好后算得比传统仿真快很多。",
+  "one_liner": "用 AI 做物理和工程仿真",
+  "uses": [
+   "用 AI 模型代替耗时的流体/空气动力学计算",
+   "做天气气候类研究",
+   "科研中训练带物理约束的模型"
+  ],
+  "who_needs_it": [
+   "科研人员",
+   "仿真工程师"
+  ]
+ },
+ "Project-HAMi/HAMi": {
+  "category": "运维部署",
+  "fp": "1e2560ebb0",
+  "intro": "Kubernetes（容器集群）上的 GPU 虚拟化和调度工具，可把昂贵的 AI 加速卡按显存和算力切分共享，支持多种芯片。",
+  "one_liner": "让一张显卡分给多个任务用",
+  "uses": [
+   "多个小模型共用一张显卡",
+   "限制每个任务用多少显存",
+   "提高公司 GPU 利用率"
+  ],
+  "who_needs_it": [
+   "AI 运维",
+   "平台团队"
+  ]
+ },
+ "Rover1218/PixelPerch": {
+  "category": "其他",
+  "fp": "23bc7cbdc5",
+  "intro": "一个很小的桌面美化软件：屏幕顶部出现类似苹果“灵动岛”的浮岛，底部换成毛玻璃风格的程序坞代替任务栏，含音乐、日历、文件暂存、剪贴板等。",
+  "one_liner": "给 Windows 11 加灵动岛和玻璃程序坞",
+  "uses": [
+   "美化 Windows 桌面",
+   "在顶部快速控制音乐、看日程",
+   "临时存放文件和剪贴内容"
+  ],
+  "who_needs_it": [
+   "Windows 用户",
+   "桌面美化"
+  ]
+ },
+ "Tencent/LoopForge": {
+  "category": "开发工具",
+  "fp": "d32c7ff68b",
+  "intro": "自己部署的工作台：在聊天框说需求，主机器人在隔离环境里拉代码、分派角色、提交改动，关键步骤由人审批，好用的流程可存下来重复用。",
+  "one_liner": "腾讯的 AI 编程交付流水线",
+  "uses": [
+   "团队让 AI 按固定流程交付功能",
+   "串联多种编程 AI",
+   "关键节点人工把关"
+  ],
+  "who_needs_it": [
+   "开发团队",
+   "技术负责人"
+  ]
+ },
+ "Wangdev0/ebti": {
+  "category": "数据处理",
+  "fp": "f67b222de2",
+  "intro": "把区块链（Solana、Robinhood Chain）交易和表格导入的买卖记录，统一成“谁、做了什么、哪个资产、何时”的格式，并附可复算的校验证明。",
+  "one_liner": "把各种交易记录整理成统一流水",
+  "uses": [
+   "整理不同来源的交易记录",
+   "核对记录有没有被改过",
+   "做市场事件分析"
+  ],
+  "who_needs_it": [
+   "链上数据开发者"
+  ]
+ },
+ "Yottaflatrack/ExplorerPatcher": {
+  "category": "其他",
+  "fp": "f3e7a9cdfe",
+  "intro": "恢复 Windows 10 风格的任务栏、开始菜单、Alt+Tab 切换和资源管理器功能区。它改动系统外壳，系统大更新后可能出问题，请认准正规发布来源。",
+  "one_liner": "让 Windows 11 换回 Win10 任务栏",
+  "uses": [
+   "任务栏不合并图标、显示窗口名称",
+   "换回习惯的开始菜单"
+  ],
+  "who_needs_it": [
+   "不习惯 Win11 的人"
+  ]
+ },
+ "agnogad/ohmyrust": {
+  "category": "开发工具",
+  "fp": "41893ad8a2",
+  "intro": "给编程 AI 用的技能和命令行工具：编译前快速检查偷懒写法和冲突配置，管理编译缓存，避免磁盘暴涨。",
+  "one_liner": "帮 AI 写 Rust 时少踩坑、编译更快",
+  "uses": [
+   "加快 Rust 项目反复编译",
+   "阻止 AI 写出危险或敷衍代码"
+  ],
+  "who_needs_it": [
+   "Rust 开发者"
+  ]
+ },
+ "ankurmans/caldrin-search-oss": {
+  "category": "数据处理",
+  "fp": "b14900cdc9",
+  "intro": "部署在 Cloudflare 上的搜索优化工具：查关键词、跟踪排名、网站体检、外链分析，还监控 AI 回答里有没有提到你。需自备各数据接口密钥。",
+  "one_liner": "自己搭建的网站 SEO 分析平台",
+  "uses": [
+   "提升网站在搜索引擎的排名",
+   "跟踪关键词变化",
+   "省掉昂贵的 SEO 订阅"
+  ],
+  "who_needs_it": [
+   "站长",
+   "网络营销"
+  ]
+ },
+ "anomalyco/opencode": {
+  "category": "开发工具",
+  "fp": "afcd9384a6",
+  "intro": "在终端或桌面应用里让 AI 读代码、改代码、跑命令，可自由选择用哪家模型，是 Claude Code 类工具的开源替代。",
+  "one_liner": "开源免费的 AI 编程助手",
+  "uses": [
+   "让 AI 帮写功能、修问题",
+   "接入自己喜欢的模型"
+  ],
+  "who_needs_it": [
+   "开发者"
+  ]
+ },
+ "aquasecurity/trivy": {
+  "category": "安全",
+  "fp": "ba9b91d6b2",
+  "intro": "常用的安全扫描器，检查容器镜像、代码仓库、Kubernetes（容器集群）、云环境里的已知漏洞、错误配置和不小心写进去的密码。",
+  "one_liner": "一键扫出漏洞和泄露的密钥",
+  "uses": [
+   "上线前检查 Docker 镜像有没有漏洞",
+   "扫代码里泄露的密钥",
+   "在自动构建流程里拦截风险版本"
+  ],
+  "who_needs_it": [
+   "运维",
+   "后端开发",
+   "安全"
+  ]
+ },
+ "ardia-browser/ardia": {
+  "category": "其他",
+  "fp": "2a2b96ba71",
+  "intro": "基于 Chromium（谷歌浏览器同款内核）的开源浏览器，仿 Arc 侧边栏，内置 uBlock Origin 广告拦截，不内置 AI，可让你自己的 AI 助手用命令控制它。支持电脑和手机。",
+  "one_liner": "带侧边栏、自带广告拦截的免费浏览器",
+  "uses": [
+   "替代 Chrome 日常上网并拦广告",
+   "用侧边栏整理大量标签页",
+   "让 AI 助手帮你操作网页"
+  ],
+  "who_needs_it": [
+   "普通上网用户",
+   "效率党"
+  ]
+ },
+ "argoproj/argo-workflows": {
+  "category": "运维部署",
+  "fp": "23a348aa18",
+  "intro": "运行在 Kubernetes 上的工作流引擎，每一步是一个容器，可设定先后依赖和并行，适合数据处理、机器学习等批量任务。",
+  "one_liner": "在集群里按流程自动跑大批任务",
+  "uses": [
+   "定时跑数据处理流水线",
+   "并行训练或批量计算",
+   "做自动构建部署流程"
+  ],
+  "who_needs_it": [
+   "运维",
+   "数据工程师"
+  ]
+ },
+ "beautifulrem/tdl-next": {
+  "category": "命令行工具",
+  "fp": "b1271c02a1",
+  "intro": "用 Rust 写的 Telegram（电报）文件传输工具，支持断点续传，可下载、上传、转发、导出聊天内容，有全屏文字界面。",
+  "one_liner": "命令行里高速下载上传 Telegram 文件",
+  "uses": [
+   "批量下载频道里的视频和文件",
+   "中断后接着传",
+   "导出聊天记录备份"
+  ],
+  "who_needs_it": [
+   "Telegram 重度用户"
+  ]
+ },
+ "commaai/openpilot": {
+  "category": "其他",
+  "fp": "8371b9bb43",
+  "intro": "开源的辅助驾驶系统，配合专用硬件装到支持的车上，提升车道保持、跟车等能力。需要购买设备并确认车型受支持，使用前要考虑安全和当地法规。",
+  "one_liner": "给 300 多款汽车加装辅助驾驶",
+  "uses": [
+   "给支持的车型升级辅助驾驶",
+   "研究自动驾驶和机器人软件"
+  ],
+  "who_needs_it": [
+   "汽车改装爱好者",
+   "机器人开发者"
+  ]
+ },
+ "danieldaeschle/rusty-teams": {
+  "category": "其他",
+  "fp": "e122310b61",
+  "intro": "用 Rust 写的 Teams（微软办公聊天软件）聊天客户端，支持 Windows、Linux、macOS，用工作账号直接登录。非微软官方，接口变化可能导致失效。",
+  "one_liner": "更轻快的第三方微软 Teams 客户端",
+  "uses": [
+   "替代臃肿的官方 Teams 收发消息",
+   "在 Linux 上用 Teams"
+  ],
+  "who_needs_it": [
+   "用 Teams 办公的人"
+  ]
+ },
+ "davidondrej/cloudroom": {
+  "category": "AI效率",
+  "fp": "182e34ba31",
+  "intro": "让 Claude Code、Codex 等命令行编程助手各自在云端隔离环境里运行，电脑合上也不停，正在进行的会话可在电脑和云之间搬来搬去。",
+  "one_liner": "把 AI 编程助手搬到云端跑",
+  "uses": [
+   "长任务丢到云上继续跑",
+   "同时开多个助手互不干扰",
+   "合盖走人回来看结果"
+  ],
+  "who_needs_it": [
+   "重度AI编程用户"
+  ]
+ },
+ "digitalsamba/agent-video-toolkit": {
+  "category": "AI效率",
+  "fp": "42bf5a0fab",
+  "intro": "让编程 AI 完成写脚本、AI 配音、配乐、生成画面到渲染成片的全过程，使用开源模型，单条成本很低。",
+  "one_liner": "跟 AI 说一声就做出一段视频",
+  "uses": [
+   "做讲解视频、产品介绍",
+   "批量生成带配音的短片"
+  ],
+  "who_needs_it": [
+   "自媒体",
+   "开发者"
+  ]
+ },
+ "erkamyaman/sleepytoken": {
+  "category": "AI效率",
+  "fp": "76d5b2d717",
+  "intro": "它翻你的笔记和历史对话，挑出一直没动手的点子，趁你睡觉让编程 AI 自动做出来，避免订阅额度过期浪费。注意它会无人看管地运行 AI。",
+  "one_liner": "睡觉时用掉剩余 AI 额度做项目",
+  "uses": [
+   "夜里自动做原型",
+   "把积压的想法变成可看的成品",
+   "用完重置前的剩余额度"
+  ],
+  "who_needs_it": [
+   "AI订阅用户",
+   "独立开发者"
+  ]
+ },
+ "fastrepl/anarlog": {
+  "category": "AI效率",
+  "fp": "61482e9f2c",
+  "intro": "开源的 AI 会议记事本，数据存在自己电脑上，不需要机器人加入会议，AI 密钥自带。可当 Granola（收费会议笔记软件）的替代品。",
+  "one_liner": "本地运行的私密会议笔记本",
+  "uses": [
+   "开会时记录并让 AI 整理纪要",
+   "敏感会议内容不上传第三方",
+   "用自己的 AI 账号省订阅费"
+  ],
+  "who_needs_it": [
+   "常开会的人",
+   "重视隐私"
+  ]
+ },
+ "garrytan/gstack": {
+  "category": "开发工具",
+  "fp": "cc6bc274f6",
+  "intro": "给编程 AI 增加一组角色命令：代码审查、质量测试、拦截破坏性命令，并让提交的改动附带验证证据。",
+  "one_liner": "让 AI 写的代码更值得信任",
+  "uses": [
+   "合并前自动审查 AI 写的代码",
+   "防止 AI 误删文件",
+   "动手前先推敲产品想法"
+  ],
+  "who_needs_it": [
+   "AI编程用户",
+   "创业者"
+  ]
+ },
+ "getopenpost/openpost": {
+  "category": "自托管",
+  "fp": "f31d61a9ef",
+  "intro": "开源的社交媒体排期工具，内置图片和视频编辑器，可官方托管或自己部署。相当于把 Buffer、剪映类功能合在一起。",
+  "one_liner": "一个后台管理所有社交账号发帖",
+  "uses": [
+   "写一次内容分别适配各平台并预览",
+   "定时自动发布",
+   "查看发帖数据"
+  ],
+  "who_needs_it": [
+   "自媒体",
+   "运营人员"
+  ]
+ },
+ "gofiber/fiber": {
+  "category": "开发工具",
+  "fp": "1f6352ac41",
+  "intro": "仿照 Express（流行的 JavaScript 网站框架）风格的 Go 语言框架，上手简单、性能高，用来写网站接口。",
+  "one_liner": "Go 语言的高速网站后端框架",
+  "uses": [
+   "写网页或手机应用的后台接口",
+   "做高并发的小型服务"
+  ],
+  "who_needs_it": [
+   "Go 开发者",
+   "后端开发"
+  ]
+ },
+ "google-gemini/gemini-skills": {
+  "category": "AI效率",
+  "fp": "8e4a5959ff",
+  "intro": "谷歌提供的一组技能文件，补上 AI 模型训练时还不知道的新知识，让它写调用 Gemini（谷歌的 AI）的代码时不用过时写法。",
+  "one_liner": "让 AI 编程助手用对 Gemini 最新接口",
+  "uses": [
+   "装进编程助手，写 Gemini 调用代码更准",
+   "快速查最新用法和推荐做法"
+  ],
+  "who_needs_it": [
+   "用 Gemini 的开发者"
+  ]
+ },
+ "grapedjuice/ytm-rs": {
+  "category": "其他",
+  "fp": "1e8db10771",
+  "intro": "用 Rust 做的 YouTube Music 原生客户端，不靠内嵌浏览器，播放时约占 130MB 内存，有逐字同步歌词和 30 套主题。Windows、Mac、Linux 可用。",
+  "one_liner": "省内存的 YouTube Music 桌面播放器",
+  "uses": [
+   "电脑上轻量听 YouTube Music",
+   "跟唱同步歌词",
+   "换主题"
+  ],
+  "who_needs_it": [
+   "音乐爱好者"
+  ]
+ },
+ "guruswarupa/PearUI": {
+  "category": "其他",
+  "fp": "161cb8af82",
+  "intro": "在现有 Windows 上叠加 Mac 的顶部菜单栏、程序坞、搜索、控制中心，以及 Linux 的快捷键和窗口平铺。免费开源，可完全还原。",
+  "one_liner": "让 Windows 用起来像 Mac 和 Linux",
+  "uses": [
+   "换一套 Mac 风格桌面",
+   "用快捷键自动排列窗口"
+  ],
+  "who_needs_it": [
+   "Windows 用户",
+   "桌面美化"
+  ]
+ },
+ "hyscaler/HyScribe": {
+  "category": "自托管",
+  "fp": "c03d9a4657",
+  "intro": "用 Rust 重写的 WordPress（最常见的建站系统）运行程序，直接读现有数据库和内容文件夹，一个程序就能提供网站服务。项目较新，正式网站请先在副本上试。",
+  "one_liner": "不用 PHP 运行 WordPress 网站",
+  "uses": [
+   "给老 WordPress 站点提速、省内存",
+   "免装 PHP 环境部署博客"
+  ],
+  "who_needs_it": [
+   "站长",
+   "运维"
+  ]
+ },
+ "itsthecsguy/ratchet": {
+  "category": "开发工具",
+  "fp": "fa708f632e",
+  "intro": "检查 CLAUDE.md 等说明文件有没有写错、过时，并把其中的禁令变成确定性规则，在 AI 调用工具时直接拦截，支持多种编程助手。",
+  "one_liner": "把给 AI 的规矩变成强制执行的规则",
+  "uses": [
+   "检查技能文件格式和失效路径",
+   "阻止 AI 做你禁止的操作"
+  ],
+  "who_needs_it": [
+   "AI编程用户",
+   "团队"
+  ]
+ },
+ "langgenius/dify": {
+  "category": "AI效率",
+  "fp": "caea6695fb",
+  "intro": "开源的大模型应用平台：拖拽编排流程、接入自己的资料做知识库问答、管理多种模型，从试验到上线一站完成，可自己部署。",
+  "one_liner": "可视化搭建自己的 AI 应用",
+  "uses": [
+   "做公司内部知识问答机器人",
+   "搭客服或写作助手",
+   "给应用提供 AI 接口"
+  ],
+  "who_needs_it": [
+   "产品经理",
+   "开发者"
+  ]
+ },
+ "longbridge/nsh": {
+  "category": "前端UI",
+  "fp": "7c12ad858e",
+  "intro": "用 Rust 写的界面框架，同一套组件和逻辑可生成 iOS、安卓、苹果电脑、Windows、Linux 和网页版，并使用各系统自带的控件。",
+  "one_liner": "一套代码做出各平台原生界面",
+  "uses": [
+   "一次开发多端应用",
+   "做体积小、手感原生的软件"
+  ],
+  "who_needs_it": [
+   "Rust 开发者",
+   "客户端开发"
+  ]
+ },
+ "mattpocock/skills": {
+  "category": "开发工具",
+  "fp": "be3c361f31",
+  "intro": "一套给 AI 编程助手用的“技能包”（提前写好的做事规矩）。小巧、可自由组合和修改，避免 AI 凭感觉乱写、出了问题又查不到原因。",
+  "one_liner": "让 AI 写代码时更像正经工程师",
+  "uses": [
+   "让 AI 按工程流程开发正式软件",
+   "挑需要的几条规矩装进自己的项目",
+   "参考别人怎么给 AI 立规矩"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI编程用户"
+  ]
+ },
+ "mbillow/localthings": {
+  "category": "自托管",
+  "fp": "ba281b5a43",
+  "intro": "让 Home Assistant（家庭智能中枢软件）通过家里局域网直接连接三星洗衣机、冰箱、空调、烤箱等，不需要云账号。",
+  "one_liner": "不经云端控制三星家电",
+  "uses": [
+   "本地读取家电状态、远程控制",
+   "洗衣完成自动提醒",
+   "断外网也能用"
+  ],
+  "who_needs_it": [
+   "智能家居玩家"
+  ]
+ },
+ "mingzi206-gh/GemBridge": {
+  "category": "AI效率",
+  "fp": "e9af7223e1",
+  "intro": "在本机开一个桥梁服务，让网页版 Gemini、Claude 通过加密连接访问你电脑上的项目，并自动做存档点方便回退。开放本机给外网有风险，需谨慎设置权限。",
+  "one_liner": "让网页版 AI 直接读写本地代码",
+  "uses": [
+   "用网页版 AI 改本地项目",
+   "不另买接口额度",
+   "改坏了一键回到存档点"
+  ],
+  "who_needs_it": [
+   "开发者"
+  ]
+ },
+ "mirabase/mirabase": {
+  "category": "AI效率",
+  "fp": "561e954b5b",
+  "intro": "让团队和多个 AI 助手共用一份带版本的文件、知识和长期记忆，每次任务只挑相关内容喂给 AI，并标明出处。",
+  "one_liner": "给 AI 助手建共享资料库和记忆",
+  "uses": [
+   "让 AI 记住项目背景不用反复解释",
+   "多个助手共享资料",
+   "回答可追溯来源"
+  ],
+  "who_needs_it": [
+   "AI团队",
+   "开发者"
+  ]
+ },
+ "morluto/rea": {
+  "category": "安全",
+  "fp": "7df82db89d",
+  "intro": "逆向分析工具：问你的编程 AI 某个应用、游戏或网站的功能是怎么做的，它能分析到程序底层，给出证据，还能照着思路做一版。注意版权和使用条款。",
+  "one_liner": "让 AI 拆解软件看它怎么实现的",
+  "uses": [
+   "研究某个功能的实现原理",
+   "分析可疑程序",
+   "对比软件新旧版本改了什么"
+  ],
+  "who_needs_it": [
+   "逆向研究",
+   "开发者"
+  ]
+ },
+ "n8n-io/n8n": {
+  "category": "AI效率",
+  "fp": "5930308b3e",
+  "intro": "知名的工作流自动化平台，用画布把各种应用串起来，可接上千种服务和 AI，也能写代码，支持自己部署。许可为“公平代码”，商用转售有限制。",
+  "one_liner": "拖拽连线做自动化流程和 AI 代理",
+  "uses": [
+   "收到邮件自动整理并通知",
+   "定时抓数据生成报表",
+   "搭建能办事的 AI 助手"
+  ],
+  "who_needs_it": [
+   "运营",
+   "效率党",
+   "开发者"
+  ]
+ },
+ "nimbra-mail/desktop": {
+  "category": "其他",
+  "fp": "9fc5947118",
+  "intro": "用 Rust 写的桌面邮件软件，支持 Windows、Mac、Linux，几乎所有操作一个按键完成，邮件存在自己电脑上。",
+  "one_liner": "极速、无广告的本地邮件客户端",
+  "uses": [
+   "快速清理大量邮件",
+   "键盘完成回复、归档、稍后提醒",
+   "替代臃肿邮件客户端"
+  ],
+  "who_needs_it": [
+   "邮件多的人",
+   "键盘党"
+  ]
+ },
+ "obra/superpowers": {
+  "category": "开发工具",
+  "fp": "406416e89a",
+  "intro": "由一组技能组成的开发方法。AI 不会一上来就写代码，而是先问清你要做什么、出设计、定计划，再动手和测试。",
+  "one_liner": "给 AI 编程助手一套完整开发流程",
+  "uses": [
+   "让 AI 先确认需求再开发",
+   "按计划分步实现并自测",
+   "减少返工和跑偏"
+  ],
+  "who_needs_it": [
+   "AI编程用户",
+   "开发者"
+  ]
+ },
+ "openai/plugins": {
+  "category": "AI效率",
+  "fp": "f2fe637f60",
+  "intro": "收集了一批给 Codex（OpenAI 的编程 AI）用的插件样板，每个插件把技能说明、外部应用连接、命令等打包在一起。",
+  "one_liner": "OpenAI 官方的 Codex 插件示例库",
+  "uses": [
+   "直接装现成插件扩展 Codex 能力",
+   "照着样板写自己的插件",
+   "了解插件目录结构怎么组织"
+  ],
+  "who_needs_it": [
+   "Codex 用户",
+   "插件开发者"
+  ]
+ },
+ "pbakaus/impeccable": {
+  "category": "前端UI",
+  "fp": "ebcb3bf0b4",
+  "intro": "给编程 AI 的一套设计词汇和命令，让你能说“更精致”“更大胆”“挑毛病”，在上线前去掉一眼看出是 AI 做的痕迹。",
+  "one_liner": "让 AI 设计的界面不再千篇一律",
+  "uses": [
+   "让 AI 优化网页的排版配色",
+   "对界面做设计评审"
+  ],
+  "who_needs_it": [
+   "前端开发",
+   "独立开发者"
+  ]
+ },
+ "php/php-src": {
+  "category": "开发工具",
+  "fp": "c4f435e95a",
+  "intro": "PHP 是做网站最常用的后台语言之一（很多博客、商城都用它）。这个仓库是 PHP 解释器的官方源码，不是拿来直接安装使用的软件。",
+  "one_liner": "PHP 编程语言本身的源代码",
+  "uses": [
+   "研究 PHP 内部怎么实现",
+   "给 PHP 语言提交修复和功能",
+   "自行编译定制版 PHP"
+  ],
+  "who_needs_it": [
+   "PHP 进阶开发者"
+  ]
+ },
+ "pibotspace/PiBot": {
+  "category": "AI效率",
+  "fp": "8446a142ea",
+  "intro": "告诉它需求，一队 AI 机器人在你自己的电脑上规划并执行，有风险的步骤要你点同意（手机也能点）。支持 Windows、Mac、Linux，有安卓应用。",
+  "one_liner": "用手机指挥电脑上的 AI 团队干活",
+  "uses": [
+   "出门在外让家里电脑干活",
+   "多个 AI 分工处理任务",
+   "改动可审查和回滚"
+  ],
+  "who_needs_it": [
+   "想用AI代办的人"
+  ]
+ },
+ "seeARMS/keystone": {
+  "category": "自托管",
+  "fp": "a693d45189",
+  "intro": "给 UniFi Protect（Ubiquiti 的家用/商用监控系统）免费补上原本要买专用硬件才有的功能：用大白话搜录像、自动描述事件、第三方摄像头智能检测，模型在本地跑。",
+  "one_liner": "让普通摄像头监控也有 AI 识别",
+  "uses": [
+   "用一句话搜监控录像",
+   "让第三方摄像头也能识别人和车",
+   "省下几百美元硬件钱"
+  ],
+  "who_needs_it": [
+   "UniFi 用户",
+   "家庭监控"
+  ]
+ },
+ "shadcn-ui/ui": {
+  "category": "前端UI",
+  "fp": "92cdc1aead",
+  "intro": "一套设计精良、无障碍友好的按钮、表单、弹窗等网页组件。不是装个库，而是把源码放进你的项目，可随意改。",
+  "one_liner": "复制代码就能用的漂亮网页组件",
+  "uses": [
+   "快速搭出好看的网页界面",
+   "在它基础上做自己公司的组件库"
+  ],
+  "who_needs_it": [
+   "前端开发"
+  ]
+ },
+ "shanraisshan/claude-code-best-practice": {
+  "category": "学习资源",
+  "fp": "676b1ecaa5",
+  "intro": "整理 Claude Code（Anthropic 的 AI 编程工具）的实践技巧和配置思路，帮你从“随口让 AI 写代码”进阶到有章法地用。",
+  "one_liner": "Claude Code 用法经验大全",
+  "uses": [
+   "学习提示词和项目配置写法",
+   "查子代理、技能、钩子等功能怎么用",
+   "照搬现成做法提升效率"
+  ],
+  "who_needs_it": [
+   "Claude Code 用户"
+  ]
+ },
+ "sherwinvishesh/clara": {
+  "category": "开发工具",
+  "fp": "cd4a7cbb4b",
+  "intro": "给人和 AI 一起干活的团队用的项目管理工具。任务是仓库里的 Markdown（纯文本格式）文件，不需要服务器和账号，人用网页看板，AI 自己认领任务。",
+  "one_liner": "把任务看板直接放进代码仓库",
+  "uses": [
+   "用看板安排 AI 助手干活",
+   "任务记录随代码一起保存",
+   "替代 Jira 做小团队管理"
+  ],
+  "who_needs_it": [
+   "小开发团队"
+  ]
+ },
+ "stablyai/orca": {
+  "category": "AI效率",
+  "fp": "705ad49083",
+  "intro": "一个开发环境，可以用你自己的订阅账号（Claude Code、Codex 等）并行开多个机器人干活，有电脑版和手机版。",
+  "one_liner": "同时指挥一队 AI 编程机器人",
+  "uses": [
+   "多个任务分给多个机器人同时做",
+   "用手机或 Slack 派活、查进度",
+   "在 GitHub 里直接叫机器人修问题"
+  ],
+  "who_needs_it": [
+   "重度AI编程用户",
+   "开发团队"
+  ]
+ },
+ "tailscale/tailscale": {
+  "category": "网络调试",
+  "fp": "2981e711c5",
+  "intro": "基于 WireGuard（新一代加密隧道技术）的组网工具，不用公网 IP、不用改路由器，手机、电脑、服务器就像在同一个局域网里。",
+  "one_liner": "把多台设备组成安全的私人网络",
+  "uses": [
+   "在外访问家里的 NAS 和电脑",
+   "团队安全访问内部服务器"
+  ],
+  "who_needs_it": [
+   "普通用户",
+   "运维",
+   "NAS 玩家"
+  ]
+ },
+ "traefik/traefik": {
+  "category": "运维部署",
+  "fp": "5e8e7ca3cc",
+  "intro": "常用的反向代理和负载均衡器（网站的“前台接待”）。接上 Docker 或 Kubernetes 后能自动发现新服务并配置好访问规则和证书。",
+  "one_liner": "自动给多个服务分配网址和流量",
+  "uses": [
+   "一台服务器上用不同域名访问多个服务",
+   "自动申请 HTTPS 证书",
+   "把流量分摊到多个副本"
+  ],
+  "who_needs_it": [
+   "运维",
+   "自建服务"
+  ]
+ },
+ "trycua/cua": {
+  "category": "AI效率",
+  "fp": "04df916a40",
+  "intro": "给“AI 操控电脑”用的开源工具和沙箱环境：在隔离的虚拟机里让 AI 点鼠标、敲键盘，并提供评测和数据生成工具。",
+  "one_liner": "让 AI 在虚拟电脑里自己操作",
+  "uses": [
+   "安全地让 AI 代为操作软件",
+   "测试和训练电脑操控模型",
+   "在苹果电脑上快速开虚拟机"
+  ],
+  "who_needs_it": [
+   "AI 开发者",
+   "研究者"
+  ]
+ },
+ "unitycatalog/unitycatalog": {
+  "category": "数据处理",
+  "fp": "ac75d44e73",
+  "intro": "一个开放的数据目录服务：把表格、文件、AI 模型等登记在一处，统一管权限和查找，多种计算工具都能接入。",
+  "one_liner": "统一管理数据和 AI 资产的“目录”",
+  "uses": [
+   "公司内部集中管理数据表和模型",
+   "控制谁能访问哪些数据",
+   "让不同分析工具共用同一份数据清单"
+  ],
+  "who_needs_it": [
+   "数据工程师",
+   "企业数据团队"
+  ]
+ },
+ "vllm-project/vllm-ascend": {
+  "category": "AI效率",
+  "fp": "12e9173fc0",
+  "intro": "社区维护的插件，让 vLLM（常用的大模型推理引擎）能在华为昇腾 AI 芯片上运行，不必依赖英伟达显卡。",
+  "one_liner": "在华为昇腾芯片上跑大模型",
+  "uses": [
+   "在昇腾服务器上部署大模型服务",
+   "把现有 vLLM 应用迁到国产芯片"
+  ],
+  "who_needs_it": [
+   "AI 运维",
+   "模型部署"
+  ]
+ },
+ "wagoodman/dive": {
+  "category": "运维部署",
+  "fp": "3e45d9424c",
+  "intro": "逐层查看 Docker（容器软件）镜像里加了哪些文件，找出浪费的空间。",
+  "one_liner": "看清 Docker 镜像为什么这么大",
+  "uses": [
+   "给镜像瘦身",
+   "排查某个文件是哪一步加进去的",
+   "在自动构建里检查镜像浪费率"
+  ],
+  "who_needs_it": [
+   "运维",
+   "后端开发"
+  ]
+ },
+ "yetone/magpie": {
+  "category": "AI效率",
+  "fp": "392e4406f6",
+  "intro": "把你付费的 Claude、ChatGPT、Copilot、Kimi 等套餐集中起来，任意编程工具都能调用，一个用完自动换下一个。注意各家服务条款可能限制这种用法。",
+  "one_liner": "把多个 AI 订阅合成一个池子用",
+  "uses": [
+   "在 Claude Code 里用 ChatGPT 套餐等混搭",
+   "额度用完自动接力"
+  ],
+  "who_needs_it": [
+   "多订阅用户"
+  ]
+ },
+ "yikart/AiToEarn": {
+  "category": "AI效率",
+  "fp": "faafe7676a",
+  "intro": "帮个人创作者和企业用 AI 生成内容、一键分发到抖音、小红书、B站、TikTok、YouTube 等平台，并做互动和变现管理。能否赚钱取决于内容本身。",
+  "one_liner": "用 AI 做内容、多平台发布赚钱",
+  "uses": [
+   "一条内容发到多个平台",
+   "让 AI 辅助选题和创作",
+   "用 Docker 自己部署一套"
+  ],
+  "who_needs_it": [
+   "自媒体",
+   "一人公司"
+  ]
+ },
+ "yt-dlp/yt-dlp": {
+  "category": "命令行工具",
+  "fp": "a9812cc8cb",
+  "intro": "非常知名的命令行下载工具，支持 YouTube、B站等上千个网站，可选清晰度、提取音频、下载字幕。下载内容请遵守版权和网站规定。",
+  "one_liner": "下载上千个网站的视频和音频",
+  "uses": [
+   "保存视频离线看",
+   "只提取音频做播客或音乐",
+   "批量下载整个播放列表"
+  ],
+  "who_needs_it": [
+   "普通用户",
+   "收藏党"
+  ]
+ }
+}

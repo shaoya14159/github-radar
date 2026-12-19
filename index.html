@@ -107,6 +107,10 @@ a{color:inherit}
 .gr-b-down{background:rgba(229,72,77,.12);color:var(--gr-red)}
 .gr-b-same{background:var(--gr-bg2);color:var(--gr-faint)}
 .gr-one{margin:0;font-size:14.5px;color:var(--gr-text);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:3.1em}
+.gr-intro{margin:0;font-size:13.5px;line-height:1.75;color:var(--gr-sub)}
+.gr-uses{font-size:13.5px;line-height:1.7;padding:12px 14px;border-radius:14px;background:rgba(122,82,238,.08)}
+.gr-uses b{display:block;font-size:12.5px;color:#7a52ee;margin-bottom:4px}
+.gr-uses ul{margin:0;padding-left:18px}
 .gr-tags{display:flex;gap:6px;flex-wrap:wrap}
 .gr-tag{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--gr-chip);color:var(--gr-chip-text)}
 .gr-tag.gr-cat{background:var(--gr-grad);color:#fff}
@@ -275,7 +279,7 @@ a{color:inherit}
       if (state.lang && it.language !== state.lang) return false;
       if (state.cat && it.category !== state.cat) return false;
       if (!q) return true;
-      const hay = [it.full_name, it.description, it.one_liner, it.category, it.language,
+      const hay = [it.full_name, it.description, it.one_liner, it.intro, ...(it.uses || []), it.category, it.language,
         ...(it.who_needs_it || []), ...(it.topics || [])].join(" ").toLowerCase();
       return hay.includes(q);
     });
@@ -301,6 +305,8 @@ a{color:inherit}
         <div class="gr-rank">${it.rank ? `<span class="gr-rank-no">#${it.rank}</span>` : ""}${badge(it.rank_change)}</div>
       </div>
       <p class="gr-one" title="${esc(it.description)}">${esc(it.one_liner || it.description || "暂无简介")}</p>
+      ${it.intro ? `<p class="gr-intro">${esc(it.intro)}</p>` : ""}
+      ${(it.uses || []).length ? `<div class="gr-uses"><b>能干嘛</b><ul>${it.uses.map((u) => `<li>${esc(u)}</li>`).join("")}</ul></div>` : ""}
       <div class="gr-tags">${it.unverified ? '<span class="gr-tag gr-watch" title="创建不到 30 天且还没发布过版本，已扣分，建议观察一段时间">新项目·待观察</span>' : ""}${state.tab === "weekly" ? `<span class="gr-tag gr-streak">本周上榜 ${it.days_on_board} 天</span>` : it.streak > 1 ? `<span class="gr-tag gr-streak">连续上榜 ${it.streak} 天</span>` : ""}${it.category ? `<span class="gr-tag gr-cat">${esc(it.category)}</span>` : ""}${who}</div>
       <div class="gr-actions" data-name="${esc(it.full_name)}">
         <button type="button" class="gr-act ${favs[it.full_name] ? "gr-faved" : ""}" data-act="fav" aria-pressed="${!!favs[it.full_name]}">${favs[it.full_name] ? "★ 已收藏" : "☆ 收藏"}</button>
