@@ -70,6 +70,22 @@
    "开发者"
   ]
  },
+ "Ebony-Vinyl/dsh-our-free-model": {
+  "category": "AI效率",
+  "fp": "e31b6d1819",
+  "intro": "Our Free Model (OFM) 是一个本地AI模型网关，可以接入DeepSeek、Kimi、GLM、Qwen等免费或自有账号的AI模型，提供插件、独立服务、桌面端和扩展市场，支持OpenAI兼容接口、多账号管理、智能路由、用量统计和自更新。",
+  "one_liner": "本地接入多种AI模型，统一管理使用",
+  "uses": [
+   "统一管理多个AI账号",
+   "本地运行AI模型，保护隐私",
+   "扩展市场选择更多工具"
+  ],
+  "who_needs_it": [
+   "AI爱好者",
+   "开发者",
+   "研究人员"
+  ]
+ },
  "Graphify-Labs/graphify": {
   "category": "开发工具",
   "fp": "8e48530c1c",
@@ -540,6 +556,22 @@
    "团队"
   ]
  },
+ "kedacore/keda": {
+  "category": "运维部署",
+  "fp": "1f7cc96828",
+  "intro": "KEDA 是一个基于Kubernetes的事件驱动自动扩展组件，为事件驱动的Kubernetes工作负载提供细粒度的自动扩展（包括从零到零的扩展）。",
+  "one_liner": "基于Kubernetes的事件驱动自动扩展",
+  "uses": [
+   "自动化扩展Kubernetes工作负载",
+   "支持多种事件源",
+   "与Kubernetes原生组件集成"
+  ],
+  "who_needs_it": [
+   "Kubernetes",
+   "运维工程师",
+   "云原生开发者"
+  ]
+ },
  "langgenius/dify": {
   "category": "AI效率",
   "fp": "caea6695fb",
@@ -785,6 +817,22 @@
   ],
   "who_needs_it": [
    "Claude Code 用户"
+  ]
+ },
+ "sherwinvishesh/Intelligent-Model-Router": {
+  "category": "AI效率",
+  "fp": "ee9d2b942b",
+  "intro": "Intelligent Model Router 是一个免费开源的AI模型路由工具，根据提示内容自动选择最合适的AI模型，帮助用户节省成本，提高效率。",
+  "one_liner": "智能路由AI模型，节省使用成本",
+  "uses": [
+   "自动选择最经济的AI模型",
+   "优化AI使用成本",
+   "提高AI任务处理效率"
+  ],
+  "who_needs_it": [
+   "AI开发者",
+   "企业用户",
+   "科研人员"
   ]
  },
  "sherwinvishesh/clara": {
