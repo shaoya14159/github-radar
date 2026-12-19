@@ -111,6 +111,13 @@ a{color:inherit}
 .gr-tag{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--gr-chip);color:var(--gr-chip-text)}
 .gr-tag.gr-cat{background:var(--gr-grad);color:#fff}
 .gr-tag.gr-watch{background:rgba(240,138,36,.15);color:var(--gr-orange);font-weight:600}
+.gr-actions{display:flex;gap:8px;justify-content:flex-end}
+.gr-act{border:1px solid var(--gr-line);background:var(--gr-card-solid);color:var(--gr-sub);font:inherit;font-size:12.5px;
+  padding:5px 12px;border-radius:999px;cursor:pointer;transition:all .2s}
+.gr-act:hover{color:var(--gr-text);border-color:#7a52ee}
+.gr-act.gr-faved{background:rgba(240,138,36,.14);color:var(--gr-orange);border-color:rgba(240,138,36,.35);font-weight:600}
+.gr-link{border:0;background:none;padding:0;font:inherit;color:#7a52ee;cursor:pointer;text-decoration:underline}
+.gr-tag.gr-streak{background:rgba(229,72,77,.12);color:var(--gr-red);font-weight:600}
 .gr-foot{margin-top:auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--gr-sub);
   padding-top:12px;border-top:1px dashed var(--gr-line)}
 .gr-foot span{display:inline-flex;align-items:center;gap:5px}
@@ -137,7 +144,7 @@ a{color:inherit}
   .gr-stats{gap:10px}.gr-stat{padding:12px}.gr-stat-num{font-size:21px}.gr-stat-ico{width:34px;height:34px}
   .gr-grid{grid-template-columns:1fr;gap:16px}
   .gr-toolbar{position:static}
-  .gr-tabs{width:100%}.gr-tab{flex:1}
+  .gr-tabs{width:100%}.gr-tab{flex:1;padding:9px 4px;font-size:13px;white-space:nowrap}.gr-tab-count{display:none}
   .gr-select{flex:1}
 }
 </style>
@@ -166,6 +173,8 @@ a{color:inherit}
     <div class="gr-tabs" role="tablist">
       <button class="gr-tab gr-on" data-tab="trending" role="tab">今日热榜<span class="gr-tab-count" id="grCntT"></span></button>
       <button class="gr-tab" data-tab="practical" role="tab">高实用精选<span class="gr-tab-count" id="grCntP"></span></button>
+      <button class="gr-tab" data-tab="weekly" role="tab">本周榜<span class="gr-tab-count" id="grCntW"></span></button>
+      <button class="gr-tab" data-tab="fav" role="tab">我的收藏<span class="gr-tab-count" id="grCntF"></span></button>
     </div>
     <label class="gr-search">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
@@ -180,7 +189,7 @@ a{color:inherit}
     </select>
   </nav>
 
-  <div class="gr-meta"><span id="grMeta"></span><span id="grHint"></span></div>
+  <div class="gr-meta"><span><span id="grMeta"></span> <button class="gr-link" id="grHidden" type="button" hidden></button></span><span id="grHint"></span></div>
   <main class="gr-grid gr-anim" id="grGrid"></main>
   <button class="gr-more" id="grMore" type="button" hidden>显示更多</button>
 
@@ -196,7 +205,16 @@ a{color:inherit}
     Java:"#b07219", "C++":"#f34b7d", C:"#555555", "C#":"#178600", Swift:"#F05138", Kotlin:"#A97BFF", Ruby:"#701516",
     PHP:"#4F5D95", Shell:"#89e051", Vue:"#41b883", Dart:"#00B4AB", Zig:"#ec915c", Lua:"#000080", HTML:"#e34c26" };
   const $ = (id) => document.getElementById(id);
-  const state = { data: null, tab: "trending", q: "", lang: "", cat: "", sort: "rank", shown: PAGE, firstPaint: true };
+  const state = { data: null, tab: "trending", q: "", lang: "", cat: "", sort: "rank", showHidden: false, shown: PAGE, firstPaint: true };
+
+  // ---------- 收藏与隐藏（只存在当前浏览器里） ----------
+  function load(key) {
+    try { return JSON.parse(localStorage.getItem(key)) || {}; } catch { return {}; }
+  }
+  function save(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* 浏览器禁用存储时仅本次有效 */ }
+  }
+  const favs = load("gr-fav"), hidden = load("gr-hidden");
 
   // ---------- 主题 ----------
   const THEMES = ["auto", "light", "dark"], THEME_NAME = { auto: "跟随系统", light: "浅色", dark: "深色" };
@@ -238,10 +256,21 @@ a{color:inherit}
   const periodText = { daily: "今日", weekly: "本周", monthly: "本月" };
 
   // ---------- 渲染 ----------
+  function source() {
+    if (state.tab === "fav") {
+      // 优先用最新数据；项目掉出榜单后用收藏时保存的那份
+      const now = new Map(["weekly", "practical", "trending"].flatMap((k) => state.data[k] || []).map((x) => [x.full_name, x]));
+      return Object.values(favs).reverse().map((x) => ({ ...(now.get(x.full_name) || x), rank: null, rank_change: null }));
+    }
+    const all = state.data[state.tab] || [];
+    if (state.showHidden) return all.filter((x) => hidden[x.full_name]);
+    return all.filter((x) => !hidden[x.full_name]);
+  }
+
   function list() {
     const d = state.data; if (!d) return [];
     const q = state.q.trim().toLowerCase();
-    let arr = (d[state.tab] || []).filter((it) => {
+    let arr = source().filter((it) => {
       if (state.lang && it.language !== state.lang) return false;
       if (state.cat && it.category !== state.cat) return false;
       if (!q) return true;
@@ -268,10 +297,14 @@ a{color:inherit}
           <a href="${esc(safeUrl(it.html_url, it.full_name))}" target="_blank" rel="noopener noreferrer" title="${esc(it.full_name)}">${esc(it.name || it.full_name)}</a>
           <div class="gr-owner">${esc(it.owner || it.full_name.split("/")[0])}</div>
         </div>
-        <div class="gr-rank"><span class="gr-rank-no">#${it.rank ?? "-"}</span>${badge(it.rank_change)}</div>
+        <div class="gr-rank">${it.rank ? `<span class="gr-rank-no">#${it.rank}</span>` : ""}${badge(it.rank_change)}</div>
       </div>
       <p class="gr-one" title="${esc(it.description)}">${esc(it.one_liner || it.description || "暂无简介")}</p>
-      <div class="gr-tags">${it.unverified ? '<span class="gr-tag gr-watch" title="创建不到 30 天且还没发布过版本，已扣分，建议观察一段时间">新项目·待观察</span>' : ""}${it.category ? `<span class="gr-tag gr-cat">${esc(it.category)}</span>` : ""}${who}</div>
+      <div class="gr-tags">${it.unverified ? '<span class="gr-tag gr-watch" title="创建不到 30 天且还没发布过版本，已扣分，建议观察一段时间">新项目·待观察</span>' : ""}${state.tab === "weekly" ? `<span class="gr-tag gr-streak">本周上榜 ${it.days_on_board} 天</span>` : it.streak > 1 ? `<span class="gr-tag gr-streak">连续上榜 ${it.streak} 天</span>` : ""}${it.category ? `<span class="gr-tag gr-cat">${esc(it.category)}</span>` : ""}${who}</div>
+      <div class="gr-actions" data-name="${esc(it.full_name)}">
+        <button type="button" class="gr-act ${favs[it.full_name] ? "gr-faved" : ""}" data-act="fav" aria-pressed="${!!favs[it.full_name]}">${favs[it.full_name] ? "★ 已收藏" : "☆ 收藏"}</button>
+        ${state.tab === "fav" ? "" : `<button type="button" class="gr-act" data-act="hide">${hidden[it.full_name] ? "恢复显示" : "不感兴趣"}</button>`}
+      </div>
       <div class="gr-foot">
         <span title="总 Star">★ ${fmt(it.stars)}</span>${today}${lang}
         <span class="gr-score" title="实用分（0-100）">实用分
@@ -283,16 +316,28 @@ a{color:inherit}
 
   function render() {
     const arr = list(), grid = $("grGrid");
-    const total = (state.data?.[state.tab] || []).length;
+    const total = state.data ? source().length : 0;
+    const hiddenCount = state.tab === "fav" ? 0 : (state.data?.[state.tab] || []).filter((x) => hidden[x.full_name]).length;
+    if (state.showHidden && !hiddenCount) { state.showHidden = false; return render(); }
+    $("grHidden").hidden = !hiddenCount;
+    $("grHidden").textContent = state.showHidden ? "返回榜单" : `已隐藏 ${hiddenCount} 个（查看）`;
+    $("grCntF").textContent = Object.keys(favs).length;
     if (!arr.length) {
-      grid.innerHTML = `<div class="gr-empty"><b>没有符合条件的项目</b>换个关键词，或清空筛选条件试试</div>`;
+      grid.innerHTML = state.tab === "fav" && !total
+        ? `<div class="gr-empty"><b>还没有收藏</b>在任意卡片上点「收藏」，就会出现在这里（只保存在这台设备的浏览器里）</div>`
+        : `<div class="gr-empty"><b>没有符合条件的项目</b>换个关键词，或清空筛选条件试试</div>`;
     } else {
       grid.innerHTML = arr.slice(0, state.shown).map(card).join("");
     }
     $("grMore").hidden = arr.length <= state.shown;
     $("grMore").textContent = `显示更多（还有 ${arr.length - state.shown} 个）`;
     $("grMeta").textContent = arr.length === total ? `共 ${total} 个项目` : `筛选出 ${arr.length} / ${total} 个项目`;
-    $("grHint").textContent = state.tab === "practical" ? "按实用分挑选：维护活跃、有协议、有发布版本、增长快" : "GitHub Trending 原始排名，已剔除归档项目";
+    $("grHint").textContent = {
+      trending: "GitHub Trending 原始排名，已剔除归档项目",
+      practical: "按实用分挑选：维护活跃、有协议、有发布版本、增长快",
+      weekly: `最近 7 天上过热榜的项目，按上榜天数排序（目前积累了 ${Math.min(state.data?.history_days || 0, 7)} 天）`,
+      fav: "收藏只保存在当前浏览器，换设备或清除浏览数据后会丢失",
+    }[state.tab];
     if (state.firstPaint) { state.firstPaint = false; setTimeout(() => grid.classList.remove("gr-anim"), 1200); }
   }
 
@@ -303,7 +348,7 @@ a{color:inherit}
   }
 
   function refreshFilters() {
-    const arr = state.data[state.tab] || [];
+    const arr = source();
     const count = (key) => {
       const m = new Map(); arr.forEach((x) => x[key] && m.set(x[key], (m.get(x[key]) || 0) + 1));
       return [...m.entries()].sort((a, b) => b[1] - a[1]).map((e) => e[0]);
@@ -331,13 +376,14 @@ a{color:inherit}
     $("grStats").innerHTML = stats.map(([i, n, l]) =>
       `<div class="gr-stat"><div class="gr-stat-ico">${i}</div><div><div class="gr-stat-num">${n}</div><div class="gr-stat-label">${l}</div></div></div>`).join("");
     $("grCntT").textContent = t.length; $("grCntP").textContent = p.length;
+    $("grCntW").textContent = (d.weekly || []).length;
   }
 
   // ---------- 事件 ----------
   document.querySelectorAll(".gr-tab").forEach((b) => b.onclick = () => {
     document.querySelectorAll(".gr-tab").forEach((x) => x.classList.toggle("gr-on", x === b));
-    state.tab = b.dataset.tab; state.shown = PAGE;
-    state.sort = state.tab === "practical" ? "rank" : state.sort;
+    state.tab = b.dataset.tab; state.shown = PAGE; state.showHidden = false;
+    state.sort = "rank";
     $("grSort").value = state.sort;
     refreshFilters(); render();
   });
@@ -346,6 +392,20 @@ a{color:inherit}
   $("grLang").onchange = (e) => { state.lang = e.target.value; state.shown = PAGE; render(); };
   $("grCat").onchange = (e) => { state.cat = e.target.value; state.shown = PAGE; render(); };
   $("grSort").onchange = (e) => { state.sort = e.target.value; render(); };
+  $("grHidden").onclick = () => { state.showHidden = !state.showHidden; state.shown = PAGE; refreshFilters(); render(); };
+  $("grGrid").onclick = (e) => {
+    const btn = e.target.closest("[data-act]"); if (!btn) return;
+    const name = btn.parentElement.dataset.name;
+    if (btn.dataset.act === "fav") {
+      if (favs[name]) delete favs[name];
+      else favs[name] = source().find((x) => x.full_name === name);
+      save("gr-fav", favs);
+    } else {
+      if (hidden[name]) delete hidden[name]; else hidden[name] = 1;
+      save("gr-hidden", hidden);
+    }
+    refreshFilters(); render();
+  };
   $("grMore").onclick = () => { state.shown += PAGE; render(); };
 
   // ---------- 加载数据 ----------

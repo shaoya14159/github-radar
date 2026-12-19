@@ -13,7 +13,7 @@
 ├── requirements.txt
 ├── .nojekyll                    让 GitHub Pages 原样发布，不走 Jekyll
 ├── .github/workflows/daily_fetch.yml   每日定时任务
-└── data/                        latest.json、summary_cache.json（自动生成并提交）
+└── data/                        latest.json、history.json、summary_cache.json（自动生成并提交）
 ```
 
 ## GitHub Secrets / Variables 清单

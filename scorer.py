@@ -21,6 +21,8 @@ DATA_DIR = ROOT / "data"
 RAW_FILE = DATA_DIR / "raw.json"
 LATEST_FILE = DATA_DIR / "latest.json"
 CACHE_FILE = DATA_DIR / "summary_cache.json"
+HISTORY_FILE = DATA_DIR / "history.json"
+HISTORY_DAYS = 14
 
 PRACTICAL_LIMIT = int(os.getenv("PRACTICAL_LIMIT", "60"))
 PRACTICAL_MIN_SCORE = int(os.getenv("PRACTICAL_MIN_SCORE", "40"))
@@ -162,11 +164,53 @@ def diversify(items: list[dict], cache: dict) -> list[dict]:
     return out
 
 
+# ---------------------------------------------------------------- 历史：连续上榜与本周榜
+HISTORY_KEYS = ["rank", "full_name", "owner", "name", "html_url", "description", "stars", "stars_period",
+                "forks", "language", "topics", "license", "utility_score", "unverified"]
+
+
+def update_history(history: dict, date: str, trending: list[dict], stale: bool) -> dict:
+    """按天记录热榜；抓取失败（stale）的那天不记，避免把旧榜单当成新的一天。"""
+    if not stale and trending:
+        history[date] = {it["full_name"]: {k: it[k] for k in HISTORY_KEYS if k in it} for it in trending}
+    return {d: history[d] for d in sorted(history)[-HISTORY_DAYS:]}
+
+
+def streak(history: dict, name: str, date: str) -> int:
+    """到 date 为止连续上榜的天数。中间缺一天记录不算断，缺两天以上算断。"""
+    count, prev = 0, dt.date.fromisoformat(date)
+    for d in sorted((x for x in history if x <= date), reverse=True):
+        day = dt.date.fromisoformat(d)
+        if (prev - day).days > 2 or name not in history[d]:
+            break
+        count, prev = count + 1, day
+    return count
+
+
+def weekly_board(history: dict, date: str) -> list[dict]:
+    """最近 7 天上过热榜的项目：先按上榜天数，再按期间新增 Star 排。"""
+    start = (dt.date.fromisoformat(date) - dt.timedelta(days=6)).isoformat()
+    board: dict[str, dict] = {}
+    for d in sorted(x for x in history if start <= x <= date):
+        for name, it in history[d].items():
+            old = board.get(name, {})
+            board[name] = {
+                **it,
+                "days_on_board": old.get("days_on_board", 0) + 1,
+                "best_rank": min(old.get("best_rank", 999), it.get("rank") or 999),
+                "stars_period": old.get("stars_period", 0) + (it.get("stars_period") or 0),
+            }
+    out = sorted(board.values(), key=lambda x: (x["days_on_board"], x["stars_period"]), reverse=True)
+    for i, it in enumerate(out, 1):
+        it["rank"] = i
+    return out
+
+
 # ---------------------------------------------------------------- 输出
 PUBLIC_KEYS = [
     "rank", "rank_change", "rank_delta", "full_name", "owner", "name", "html_url", "description",
     "stars", "stars_period", "forks", "language", "topics", "license", "archived", "pushed_at",
-    "created_at", "has_releases", "utility_score", "score_detail", "unverified", "sources", "stale",
+    "created_at", "has_releases", "utility_score", "score_detail", "unverified", "streak", "days_on_board", "best_rank", "sources", "stale",
     "category", "one_liner", "who_needs_it", "ai_summary",
 ]
 
@@ -218,11 +262,19 @@ def main() -> int:
         it.pop("stale", None)
 
     # 排名变化（复用 scraper 里的对比逻辑）
-    from scraper import rank_changes
+    from scraper import rank_changes, today_cn
     baseline = raw.get("baseline") or {}
     rank_changes(practical, baseline.get("practical"))
 
+    stale = not raw.get("trending_ok", True)
+    date = today_cn(raw.get("generated_at"))
+    history = update_history(load_json(HISTORY_FILE, {}), date, trending, stale)
+    HISTORY_FILE.write_text(json.dumps(history, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     for it in trending + practical:
+        it["streak"] = streak(history, it["full_name"], date)
+    weekly = weekly_board(history, date)
+
+    for it in trending + practical + weekly:
         attach_cached_summary(it, cache)
 
     notice = None
@@ -245,6 +297,8 @@ def main() -> int:
         },
         "trending": [public(it) for it in trending],
         "practical": [public(it) for it in practical],
+        "weekly": [public(it) for it in weekly],
+        "history_days": len(history),
     }
     LATEST_FILE.write_text(json.dumps(latest, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"完成：候选 {len(pool)} 个，过滤噪音 {dropped} 个，热榜 {len(trending)} 个，精选 {len(practical)} 个")
