@@ -61,19 +61,35 @@ def fingerprint(it: dict) -> str:
 
 
 # ---------------------------------------------------------------- 规则兜底
+# 按「命中的不同关键词数」打分，名称和主题标签加倍；AI 权重调低，避免沾个 AI 字样就归为 AI
 RULES = [
-    ("AI效率", r"\b(llm|gpt|ai|agent|rag|mcp|copilot|chatbot|openai|claude|diffusion|ollama)\b"),
-    ("自托管", r"self[- ]?hosted|homelab|nas\b|docker-compose"),
-    ("命令行工具", r"\b(cli|terminal|command[- ]line|tui|shell)\b"),
-    ("网络调试", r"\b(proxy|http|network|dns|vpn|packet|curl|api client|websocket)\b"),
-    ("文档转换", r"\b(pdf|markdown|docx|epub|convert|ocr|document)\b"),
-    ("安全", r"\b(security|pentest|vulnerab|ctf|exploit|password|encrypt)\b"),
-    ("运维部署", r"\b(kubernetes|k8s|devops|deploy|monitor|observability|ci/cd|infra)\b"),
-    ("数据处理", r"\b(data|database|sql|etl|analytics|scrap|crawler|vector)\b"),
-    ("前端UI", r"\b(react|vue|css|ui|component|frontend|svelte|tailwind)\b"),
-    ("学习资源", r"awesome|tutorial|course|roadmap|interview|book"),
-    ("开发工具", r"\b(sdk|framework|library|editor|ide|lint|compiler|debug|git)\b"),
+    ("自托管", r"self[- ]?hosted|selfhosted|homelab|\bnas\b|docker-compose"),
+    ("命令行工具", r"\bcli\b|terminal|command[- ]line|\btui\b|\bshell\b"),
+    ("网络调试", r"\bproxy\b|\bhttp\b|network|\bdns\b|\bvpn\b|\bpacket|\bcurl\b|api client|websocket|remote desktop|\bssh\b|tunnel"),
+    ("文档转换", r"\bpdf\b|markdown|docx|\bepub\b|converter|\bocr\b|\bdocuments?\b"),
+    ("安全", r"security|pentest|vulnerab|\bctf\b|exploit|password|encrypt|malware|privacy"),
+    ("运维部署", r"kubernetes|\bk8s\b|devops|\bdeploy|monitoring|observability|ci/cd|infrastructure|\bcontainers?\b"),
+    ("数据处理", r"database|\bsql\b|\betl\b|analytics|scraper|scraping|crawler|dataset"),
+    ("前端UI", r"\breact\b|\bvue\b|\bcss\b|\bui\b|components?\b|frontend|svelte|tailwind"),
+    ("学习资源", r"awesome|tutorial|\bcourse\b|roadmap|interview|\bbooks?\b"),
+    ("开发工具", r"\bsdk\b|framework|library|\beditor\b|\bide\b|linter|compiler|debugger|\bgit\b|programming language"),
+    ("AI效率", r"\bllms?\b|\bgpt\b|\bai\b|\bagents?\b|\brag\b|\bmcp\b|copilot|chatbot|openai|claude|diffusion|ollama"),
 ]
+RULE_WEIGHT = {"AI效率": 0.6}
+
+
+def rule_category(it: dict) -> str:
+    strong = f"{it.get('name', '')} {' '.join(it.get('topics') or [])}".lower()
+    desc = (it.get("description") or "").lower()
+    best, best_score = "其他", 0.0
+    for cat, pattern in RULES:
+        hits = 2 * len(set(re.findall(pattern, strong))) + len(set(re.findall(pattern, desc)))
+        hits *= RULE_WEIGHT.get(cat, 1.0)
+        if hits > best_score:
+            best, best_score = cat, hits
+    return best
+
+
 WHO = {
     "AI效率": ["AI 爱好者", "效率党"], "自托管": ["NAS 玩家", "自建服务"], "命令行工具": ["终端用户", "开发者"],
     "网络调试": ["后端开发", "网络排障"], "文档转换": ["办公人群", "内容创作者"], "安全": ["安全研究", "运维"],
@@ -83,8 +99,7 @@ WHO = {
 
 
 def rule_summary(it: dict) -> dict:
-    text = f"{it.get('name', '')} {it.get('description') or ''} {' '.join(it.get('topics') or [])}"
-    cat = next((c for c, p in RULES if re.search(p, text, re.I)), "其他")
+    cat = rule_category(it)
     desc = (it.get("description") or "").strip()
     return {"category": cat, "one_liner": (desc[:80] + "…") if len(desc) > 80 else (desc or "暂无简介"),
             "who_needs_it": WHO[cat], "ai_summary": False}

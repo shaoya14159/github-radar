@@ -110,6 +110,7 @@ a{color:inherit}
 .gr-tags{display:flex;gap:6px;flex-wrap:wrap}
 .gr-tag{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--gr-chip);color:var(--gr-chip-text)}
 .gr-tag.gr-cat{background:var(--gr-grad);color:#fff}
+.gr-tag.gr-watch{background:rgba(240,138,36,.15);color:var(--gr-orange);font-weight:600}
 .gr-foot{margin-top:auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--gr-sub);
   padding-top:12px;border-top:1px dashed var(--gr-line)}
 .gr-foot span{display:inline-flex;align-items:center;gap:5px}
@@ -270,7 +271,7 @@ a{color:inherit}
         <div class="gr-rank"><span class="gr-rank-no">#${it.rank ?? "-"}</span>${badge(it.rank_change)}</div>
       </div>
       <p class="gr-one" title="${esc(it.description)}">${esc(it.one_liner || it.description || "暂无简介")}</p>
-      <div class="gr-tags">${it.category ? `<span class="gr-tag gr-cat">${esc(it.category)}</span>` : ""}${who}</div>
+      <div class="gr-tags">${it.unverified ? '<span class="gr-tag gr-watch" title="创建不到 30 天且还没发布过版本，已扣分，建议观察一段时间">新项目·待观察</span>' : ""}${it.category ? `<span class="gr-tag gr-cat">${esc(it.category)}</span>` : ""}${who}</div>
       <div class="gr-foot">
         <span title="总 Star">★ ${fmt(it.stars)}</span>${today}${lang}
         <span class="gr-score" title="实用分（0-100）">实用分

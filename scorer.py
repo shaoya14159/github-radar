@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """高实用打分与噪音过滤：读取 data/raw.json，输出 data/latest.json。
 
-utility_score（0-100）= 维护活跃度 25 + 开源协议 10 + 实用信号 30 + 增速潜力 25 + 人气底分 10
+utility_score（0-100）= 维护活跃度 25 + 开源协议 10 + 实用信号 30 + 增速潜力 25 + 人气底分 10；新项目且无发布版本扣 15
 环境变量（可选）：PRACTICAL_LIMIT（精选条数，默认 60）、PRACTICAL_MIN_SCORE（入选最低分，默认 40）
 """
 from __future__ import annotations
@@ -14,6 +14,8 @@ import re
 import sys
 from pathlib import Path
 
+from summarizer import rule_summary
+
 ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data"
 RAW_FILE = DATA_DIR / "raw.json"
@@ -22,6 +24,8 @@ CACHE_FILE = DATA_DIR / "summary_cache.json"
 
 PRACTICAL_LIMIT = int(os.getenv("PRACTICAL_LIMIT", "60"))
 PRACTICAL_MIN_SCORE = int(os.getenv("PRACTICAL_MIN_SCORE", "40"))
+NEW_PROJECT_DAYS, NEW_PROJECT_PENALTY = 30, 15
+WINDOW, MAX_SAME = 9, 4
 
 # 合集 / 教程类关键词
 NOISE_PATTERNS = re.compile(
@@ -125,15 +129,44 @@ def score(it: dict) -> tuple[int, dict]:
     # 人气底分 10：10 万 Star 满分
     detail["popularity"] = round(10 * min(1.0, math.log10(stars) / 5), 1)
 
-    total = int(round(min(100, sum(detail.values()))))
+    # 新项目观察期：创建不足 30 天又没发布过版本，扣分并标记（has_releases 为 None 表示未知，不扣）
+    it["unverified"] = is_unverified(it)
+    if it["unverified"]:
+        detail["unverified"] = -NEW_PROJECT_PENALTY
+
+    total = int(round(max(0, min(100, sum(detail.values())))))
     return total, detail
+
+
+def is_unverified(it: dict) -> bool:
+    age = days_since(it.get("created_at"))
+    return age is not None and age < NEW_PROJECT_DAYS and it.get("has_releases") is False
+
+
+# ---------------------------------------------------------------- 同类限量
+def category_of(it: dict, cache: dict) -> str:
+    c = cache.get(it["full_name"])
+    return (c or {}).get("category") or rule_summary(it)["category"]
+
+
+def diversify(items: list[dict], cache: dict) -> list[dict]:
+    """按分数从高到低排，但任意连续 9 个（约 3 行卡片）里同一分类最多 4 个；超出的往后顺延。"""
+    rest = [(category_of(it, cache), it) for it in items]
+    out, recent = [], []
+    while rest:
+        window = recent[-(WINDOW - 1):]
+        i = next((i for i, (c, _) in enumerate(rest) if window.count(c) < MAX_SAME), 0)
+        cat, it = rest.pop(i)
+        out.append(it)
+        recent.append(cat)
+    return out
 
 
 # ---------------------------------------------------------------- 输出
 PUBLIC_KEYS = [
     "rank", "rank_change", "rank_delta", "full_name", "owner", "name", "html_url", "description",
     "stars", "stars_period", "forks", "language", "topics", "license", "archived", "pushed_at",
-    "created_at", "has_releases", "utility_score", "score_detail", "sources", "stale",
+    "created_at", "has_releases", "utility_score", "score_detail", "unverified", "sources", "stale",
     "category", "one_liner", "who_needs_it", "ai_summary",
 ]
 
@@ -179,6 +212,7 @@ def main() -> int:
     dropped = len(pool) - len(filtered)
     filtered.sort(key=lambda x: (x["utility_score"], x.get("stars", 0)), reverse=True)
     practical = [dict(it) for it in filtered if it["utility_score"] >= PRACTICAL_MIN_SCORE][:PRACTICAL_LIMIT]
+    practical = diversify(practical, cache)
     for i, it in enumerate(practical, 1):
         it["rank"] = i
         it.pop("stale", None)
