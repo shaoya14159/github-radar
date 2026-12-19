@@ -18,7 +18,7 @@
 ## 容易踩的坑
 - 不配 GITHUB_TOKEN 时只有 60 次/小时：补全到额度用完为止，Release 检查全部跳过（has_releases=null）
 - Trending 抓取失败时沿用上次热榜并标 stale，脚本仍返回 0，让后续步骤继续
-- 直接双击 index.html 会因 file:// 读不到 json，必须用本地服务器
+- 双击打开 index.html（file://）时读的是线上数据；要看本地数据须用本地服务器
 - Pages 的 Source 必须是「GitHub Actions」：机器人提交不会触发“从分支部署”
 - 排名对比基准存在 latest.json 的 `baseline` 字段，同一天重复运行不覆盖
 

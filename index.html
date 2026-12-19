@@ -129,6 +129,7 @@ a{color:inherit}
 
 .gr-more{display:block;margin:30px auto 0;padding:12px 30px;border-radius:14px;border:1px solid var(--gr-line);cursor:pointer;
   background:var(--gr-card);color:var(--gr-text);font:inherit;font-weight:600;box-shadow:var(--gr-shadow);backdrop-filter:blur(10px)}
+.gr-more[hidden]{display:none}
 .gr-more:hover{box-shadow:var(--gr-shadow-h)}
 .gr-empty{grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--gr-sub);border-radius:20px;background:var(--gr-card);border:1px dashed var(--gr-line)}
 .gr-empty b{display:block;font-size:18px;color:var(--gr-text);margin-bottom:6px}
@@ -409,15 +410,16 @@ a{color:inherit}
   $("grMore").onclick = () => { state.shown += PAGE; render(); };
 
   // ---------- 加载数据 ----------
-  fetch("data/latest.json?t=" + Date.now(), { cache: "no-store" })
+  // 双击打开本地文件时浏览器不让读本地数据，改读线上的最新数据
+  const ONLINE = "https://shaoya14159.github.io/github-radar/";
+  fetch((location.protocol === "file:" ? ONLINE : "") + "data/latest.json?t=" + Date.now(), { cache: "no-store" })
     .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then((d) => { state.data = d; renderHeader(d); refreshFilters(); render(); })
     .catch((err) => {
       $("grUpdated").textContent = "数据加载失败";
       $("grDot").classList.add("gr-warn");
-      const local = location.protocol === "file:";
-      $("grGrid").innerHTML = `<div class="gr-empty"><b>暂时读不到数据</b>${local
-        ? "直接双击打开网页时浏览器会拦截读取，请在项目目录运行 <code>python -m http.server 8000</code> 后访问 <code>http://localhost:8000</code>"
+      $("grGrid").innerHTML = `<div class="gr-empty"><b>暂时读不到数据</b>${location.protocol === "file:"
+        ? "本地打开时需要联网读取线上数据，请检查网络后刷新"
         : "可能还没有运行过抓取任务：请到仓库的 Actions 页面手动运行一次「每日抓取」。"}<br><small>${esc(err.message)}</small></div>`;
     });
 })();
