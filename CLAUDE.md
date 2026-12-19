@@ -23,5 +23,5 @@
 - 排名对比基准存在 latest.json 的 `baseline` 字段，同一天重复运行不覆盖
 
 ## 进行中 / 下一步
-- 2026-12-19 已上线：https://shaoya14159.github.io/github-radar/ （仓库 shaoya14159/github-radar，公开）。下一步：用户在仓库配 `LLM_API_KEY` 等开启 AI 中文摘要
+- 2026-12-19 已上线：https://shaoya14159.github.io/github-radar/ （仓库 shaoya14159/github-radar，公开）。LLM_API_KEY 已配（DeepSeek，deepseek-flash）；2026-12-19 运行报 402 余额不足，待用户充值后 https://github.com/shaoya14159/github-radar/actions/runs/50464521671 重跑验证
 - 机器人每天提交 data/，本地改代码前先 `git pull --rebase`
