@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T07:42:44+00:00",
+ "updated_at": "2026-12-19T07:50:02+00:00",
  "trending_since": "daily",
  "trending_stale": false,
  "notice": null,
@@ -24,7 +24,7 @@
    "name": "skills",
    "html_url": "https://github.com/mattpocock/skills",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-   "stars": 352338,
+   "stars": 352344,
    "stars_period": 1243,
    "forks": 29882,
    "language": "Shell",
@@ -45,6 +45,7 @@
     "popularity": 10.0
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending"
    ],
@@ -65,7 +66,7 @@
    "name": "cinetic",
    "html_url": "https://github.com/Leonxlnx/cinetic",
    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-   "stars": 4356,
+   "stars": 4362,
    "stars_period": 677,
    "forks": 292,
    "language": "TypeScript",
@@ -93,6 +94,7 @@
     "popularity": 7.3
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending",
     "trending:typescript"
@@ -114,7 +116,7 @@
    "name": "plugins",
    "html_url": "https://github.com/openai/plugins",
    "description": "OpenAI Plugins",
-   "stars": 12121,
+   "stars": 12122,
    "stars_period": 1136,
    "forks": 1422,
    "language": "JavaScript",
@@ -135,6 +137,7 @@
     "popularity": 8.2
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending"
    ],
@@ -176,6 +179,7 @@
     "popularity": 9.2
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending"
    ],
@@ -195,7 +199,7 @@
    "name": "gemini-skills",
    "html_url": "https://github.com/google-gemini/gemini-skills",
    "description": "Skills for the Gemini API, SDK and model/agent interactions",
-   "stars": 6704,
+   "stars": 6708,
    "stars_period": 718,
    "forks": 685,
    "language": "Python",
@@ -220,6 +224,7 @@
     "popularity": 7.7
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending",
     "trending:python"
@@ -265,6 +270,7 @@
     "popularity": 9.6
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending",
     "trending:python"
@@ -285,7 +291,7 @@
    "name": "claude-code-best-practice",
    "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-   "stars": 73791,
+   "stars": 73795,
    "stars_period": 1184,
    "forks": 7156,
    "language": "HTML",
@@ -327,6 +333,7 @@
     "popularity": 9.7
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending"
    ],
@@ -347,7 +354,7 @@
    "name": "superpowers",
    "html_url": "https://github.com/obra/superpowers",
    "description": "An agentic skills framework & software development methodology that works.",
-   "stars": 340566,
+   "stars": 340569,
    "stars_period": 712,
    "forks": 30313,
    "language": "Shell",
@@ -377,6 +384,7 @@
     "popularity": 10.0
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending"
    ],
@@ -397,7 +405,7 @@
    "name": "unitycatalog",
    "html_url": "https://github.com/unitycatalog/unitycatalog",
    "description": "Open, Multi-modal Catalog for Data & AI",
-   "stars": 4124,
+   "stars": 4125,
    "stars_period": 68,
    "forks": 762,
    "language": "Java",
@@ -425,6 +433,7 @@
     "popularity": 7.2
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending"
    ],
@@ -445,7 +454,7 @@
    "name": "anarlog",
    "html_url": "https://github.com/fastrepl/anarlog",
    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-   "stars": 10712,
+   "stars": 10715,
    "stars_period": 24,
    "forks": 890,
    "language": "Rust",
@@ -466,7 +475,7 @@
    ],
    "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-19T07:34:51Z",
+   "pushed_at": "2026-12-19T07:44:04Z",
    "created_at": "2024-12-09T02:51:21Z",
    "has_releases": true,
    "utility_score": 63,
@@ -480,6 +489,7 @@
     "popularity": 8.1
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending",
     "trending:rust"
@@ -501,7 +511,7 @@
    "name": "trivy",
    "html_url": "https://github.com/aquasecurity/trivy",
    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-   "stars": 41164,
+   "stars": 41166,
    "stars_period": 323,
    "forks": 1093,
    "language": "Go",
@@ -538,6 +548,7 @@
     "popularity": 9.2
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending",
     "trending:go"
@@ -575,7 +586,7 @@
    ],
    "license": "Apache-2.0",
    "archived": false,
-   "pushed_at": "2026-12-19T07:30:40Z",
+   "pushed_at": "2026-12-19T07:43:23Z",
    "created_at": "2025-01-29T10:44:12Z",
    "has_releases": true,
    "utility_score": 64,
@@ -589,6 +600,7 @@
     "popularity": 7.1
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending",
     "trending:python"
@@ -610,7 +622,7 @@
    "name": "physicsnemo",
    "html_url": "https://github.com/NVIDIA/physicsnemo",
    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-   "stars": 3892,
+   "stars": 3893,
    "stars_period": 38,
    "forks": 896,
    "language": "Python",
@@ -645,6 +657,7 @@
     "popularity": 7.2
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending",
     "trending:python"
@@ -707,6 +720,7 @@
     "popularity": 6.9
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:typescript"
    ],
@@ -727,7 +741,7 @@
    "name": "orca",
    "html_url": "https://github.com/stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "stars": 195126,
+   "stars": 195136,
    "stars_period": 2729,
    "forks": 12622,
    "language": "TypeScript",
@@ -755,7 +769,7 @@
    ],
    "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-19T07:40:11Z",
+   "pushed_at": "2026-12-19T07:47:54Z",
    "created_at": "2026-03-17T03:28:57Z",
    "has_releases": true,
    "utility_score": 88,
@@ -769,6 +783,7 @@
     "popularity": 10.0
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:typescript"
    ],
@@ -782,60 +797,6 @@
   },
   {
    "rank": 3,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "LewisOrton/tailremote",
-   "owner": "LewisOrton",
-   "name": "tailremote",
-   "html_url": "https://github.com/LewisOrton/tailremote",
-   "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-   "stars": 11299,
-   "forks": 976,
-   "language": "C",
-   "topics": [
-    "hevc",
-    "hyprland",
-    "linux",
-    "low-latency",
-    "macos",
-    "omarchy",
-    "remote-desktop",
-    "screen-sharing",
-    "self-hosted",
-    "tailscale",
-    "virtual-display",
-    "webrtc",
-    "windows"
-   ],
-   "license": "AGPL-3.0",
-   "archived": false,
-   "pushed_at": "2026-12-19T05:47:02Z",
-   "created_at": "2026-12-02T11:33:28Z",
-   "has_releases": true,
-   "utility_score": 88,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 9,
-    "cli": 0,
-    "growth": 24.1,
-    "popularity": 8.1
-   },
-   "unverified": false,
-   "sources": [
-    "topic:self-hosted"
-   ],
-   "category": "自托管",
-   "one_liner": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultr…",
-   "who_needs_it": [
-    "NAS 玩家",
-    "自建服务"
-   ],
-   "ai_summary": false
-  },
-  {
-   "rank": 4,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "EL4CTEO/fast-anything",
@@ -884,6 +845,7 @@
     "popularity": 7.8
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "topic:cli",
     "topic:developer-tools"
@@ -897,36 +859,43 @@
    "ai_summary": false
   },
   {
-   "rank": 5,
+   "rank": 4,
    "rank_change": "NEW",
    "rank_delta": null,
-   "full_name": "ardia-browser/ardia",
-   "owner": "ardia-browser",
-   "name": "ardia",
-   "html_url": "https://github.com/ardia-browser/ardia",
-   "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-   "stars": 4813,
-   "stars_period": 185,
-   "forks": 631,
-   "language": "Rust",
+   "full_name": "INK-Q/agy-fast",
+   "owner": "INK-Q",
+   "name": "agy-fast",
+   "html_url": "https://github.com/INK-Q/agy-fast",
+   "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+   "stars": 5968,
+   "forks": 296,
+   "language": "TypeScript",
    "topics": [
-    "arc-alternative",
-    "browser",
-    "browser-automation",
-    "chromium",
-    "claude-code",
-    "codex",
-    "linux",
-    "macos",
-    "open-source",
-    "sidebar",
-    "ublock-origin",
-    "windows"
+    "ai-agent",
+    "ai-coding",
+    "antigravity",
+    "antigravity-cli",
+    "antigravity-ide",
+    "antigravity-plugins",
+    "coding-agent",
+    "context-optimization",
+    "developer-productivity",
+    "developer-tools",
+    "gemini",
+    "google-antigravity",
+    "latency-optimization",
+    "mcp",
+    "mcp-plugin",
+    "mcp-server",
+    "model-context-protocol",
+    "performance",
+    "plugin",
+    "token-optimization"
    ],
-   "license": "GPL-3.0",
+   "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-19T07:37:21Z",
-   "created_at": "2026-06-19T19:56:08Z",
+   "pushed_at": "2026-12-18T05:08:51Z",
+   "created_at": "2026-11-19T04:58:46Z",
    "has_releases": true,
    "utility_score": 85,
    "score_detail": {
@@ -935,15 +904,16 @@
     "release": 12,
     "docker": 0,
     "cli": 9,
-    "growth": 21.3,
-    "popularity": 7.4
+    "growth": 21.5,
+    "popularity": 7.6
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
-    "trending:rust"
+    "topic:developer-tools"
    ],
    "category": "AI效率",
-   "one_liner": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Orig…",
+   "one_liner": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cu…",
    "who_needs_it": [
     "AI 爱好者",
     "效率党"
@@ -951,7 +921,7 @@
    "ai_summary": false
   },
   {
-   "rank": 6,
+   "rank": 5,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "beautifulrem/tdl-next",
@@ -994,6 +964,7 @@
     "popularity": 7.0
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "topic:cli"
    ],
@@ -1006,7 +977,7 @@
    "ai_summary": false
   },
   {
-   "rank": 7,
+   "rank": 6,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "aquasecurity/trivy",
@@ -1014,7 +985,7 @@
    "name": "trivy",
    "html_url": "https://github.com/aquasecurity/trivy",
    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-   "stars": 41164,
+   "stars": 41166,
    "stars_period": 323,
    "forks": 1093,
    "language": "Go",
@@ -1051,6 +1022,7 @@
     "popularity": 9.2
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending",
     "trending:go"
@@ -1064,7 +1036,7 @@
    "ai_summary": false
   },
   {
-   "rank": 8,
+   "rank": 7,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "seeARMS/keystone",
@@ -1113,6 +1085,7 @@
     "popularity": 6.4
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "topic:self-hosted"
    ],
@@ -1125,7 +1098,7 @@
    "ai_summary": false
   },
   {
-   "rank": 9,
+   "rank": 8,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "Henglie/Evihcra",
@@ -1169,6 +1142,7 @@
     "popularity": 6.1
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "topic:cli"
    ],
@@ -1181,131 +1155,7 @@
    "ai_summary": false
   },
   {
-   "rank": 10,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "morluto/rea",
-   "owner": "morluto",
-   "name": "rea",
-   "html_url": "https://github.com/morluto/rea",
-   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "stars": 504210,
-   "stars_period": 1163,
-   "forks": 120584,
-   "language": "TypeScript",
-   "topics": [
-    "agent-skills",
-    "ai",
-    "android",
-    "claude-code",
-    "cli",
-    "cpp",
-    "dsh-plugin",
-    "html",
-    "java",
-    "javascript",
-    "linux",
-    "mcp",
-    "nodejs",
-    "python",
-    "rea",
-    "react",
-    "rust",
-    "security",
-    "touhou",
-    "typescript"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-19T07:38:40Z",
-   "created_at": "2026-04-14T00:51:32Z",
-   "has_releases": true,
-   "utility_score": 82,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 16.2,
-    "popularity": 10.0
-   },
-   "unverified": false,
-   "sources": [
-    "trending:typescript",
-    "topic:cli"
-   ],
-   "category": "AI效率",
-   "one_liner": "Reverse engineer anything, Reimagine everything. RE anything from app behavior d…",
-   "who_needs_it": [
-    "AI 爱好者",
-    "效率党"
-   ],
-   "ai_summary": false
-  },
-  {
-   "rank": 11,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "Ebony-Vinyl/dsh-our-free-model",
-   "owner": "Ebony-Vinyl",
-   "name": "dsh-our-free-model",
-   "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-   "description": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务、Windows/macOS 桌面端、扩展市场与本地工坊，统一 OpenAI 兼容接口、多账号池、智能路由、用量统计和自更新。Local AI gateway for DeepSeek Harness, standalone service, desktop app and extension marketplace.",
-   "stars": 99761,
-   "forks": 2898,
-   "language": "JavaScript",
-   "topics": [
-    "ai-agents",
-    "ai-gateway",
-    "deepseek",
-    "deepseek-harness",
-    "desktop-app",
-    "dsh",
-    "dsh-plugin",
-    "extension-marketplace",
-    "llm",
-    "llm-gateway",
-    "local-ai",
-    "local-studio",
-    "macos",
-    "model-provider",
-    "model-router",
-    "openai-compatible",
-    "self-hosted",
-    "self-update",
-    "trae",
-    "windows-desktop"
-   ],
-   "license": "NOASSERTION",
-   "archived": false,
-   "pushed_at": "2026-12-19T07:22:58Z",
-   "created_at": "2026-09-24T16:17:19Z",
-   "has_releases": true,
-   "utility_score": 82,
-   "score_detail": {
-    "activity": 25,
-    "license": 5,
-    "release": 12,
-    "docker": 9,
-    "cli": 0,
-    "growth": 20.8,
-    "popularity": 10.0
-   },
-   "unverified": false,
-   "sources": [
-    "topic:self-hosted"
-   ],
-   "category": "AI效率",
-   "one_liner": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独…",
-   "who_needs_it": [
-    "AI 爱好者",
-    "效率党"
-   ],
-   "ai_summary": false
-  },
-  {
-   "rank": 12,
+   "rank": 9,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "hyscaler/HyScribe",
@@ -1351,6 +1201,7 @@
     "popularity": 6.0
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "topic:self-hosted"
    ],
@@ -1363,6 +1214,182 @@
    "ai_summary": false
   },
   {
+   "rank": 10,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "ardia-browser/ardia",
+   "owner": "ardia-browser",
+   "name": "ardia",
+   "html_url": "https://github.com/ardia-browser/ardia",
+   "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+   "stars": 4812,
+   "stars_period": 185,
+   "forks": 631,
+   "language": "Rust",
+   "topics": [
+    "arc-alternative",
+    "browser",
+    "browser-automation",
+    "chromium",
+    "claude-code",
+    "codex",
+    "linux",
+    "macos",
+    "open-source",
+    "sidebar",
+    "ublock-origin",
+    "windows"
+   ],
+   "license": "GPL-3.0",
+   "archived": false,
+   "pushed_at": "2026-12-19T07:46:50Z",
+   "created_at": "2026-06-19T19:56:08Z",
+   "has_releases": true,
+   "utility_score": 85,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 21.3,
+    "popularity": 7.4
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:rust"
+   ],
+   "category": "AI效率",
+   "one_liner": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Orig…",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 11,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "erkamyaman/sleepytoken",
+   "owner": "erkamyaman",
+   "name": "sleepytoken",
+   "html_url": "https://github.com/erkamyaman/sleepytoken",
+   "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+   "stars": 2238,
+   "forks": 216,
+   "language": "Rust",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "automation",
+    "claude-code",
+    "cli",
+    "codex",
+    "coding-agents",
+    "gemini-cli",
+    "grok",
+    "llm",
+    "overnight",
+    "productivity",
+    "rust",
+    "tokens"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-18T19:29:11Z",
+   "created_at": "2026-12-08T11:07:44Z",
+   "has_releases": true,
+   "utility_score": 84,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 21.6,
+    "popularity": 6.7
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:cli",
+    "topic:productivity"
+   ],
+   "category": "AI效率",
+   "one_liner": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes …",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 12,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "morluto/rea",
+   "owner": "morluto",
+   "name": "rea",
+   "html_url": "https://github.com/morluto/rea",
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "stars": 504216,
+   "stars_period": 1163,
+   "forks": 120586,
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "android",
+    "claude-code",
+    "cli",
+    "cpp",
+    "dsh-plugin",
+    "html",
+    "java",
+    "javascript",
+    "linux",
+    "mcp",
+    "nodejs",
+    "python",
+    "rea",
+    "react",
+    "rust",
+    "security",
+    "touhou",
+    "typescript"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-19T07:48:58Z",
+   "created_at": "2026-04-14T00:51:32Z",
+   "has_releases": true,
+   "utility_score": 82,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 16.2,
+    "popularity": 10.0
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:typescript",
+    "topic:cli"
+   ],
+   "category": "AI效率",
+   "one_liner": "Reverse engineer anything, Reimagine everything. RE anything from app behavior d…",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
    "rank": 13,
    "rank_change": "NEW",
    "rank_delta": null,
@@ -1371,7 +1398,7 @@
    "name": "magpie",
    "html_url": "https://github.com/yetone/magpie",
    "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-   "stars": 50313,
+   "stars": 50315,
    "stars_period": 332,
    "forks": 4756,
    "language": "Go",
@@ -1394,7 +1421,7 @@
    ],
    "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-19T07:35:13Z",
+   "pushed_at": "2026-12-19T07:47:05Z",
    "created_at": "2026-09-23T16:22:35Z",
    "has_releases": true,
    "utility_score": 81,
@@ -1408,6 +1435,7 @@
     "popularity": 9.4
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:go"
    ],
@@ -1421,6 +1449,252 @@
   },
   {
    "rank": 14,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "longbridge/nsh",
+   "owner": "longbridge",
+   "name": "nsh",
+   "html_url": "https://github.com/longbridge/nsh",
+   "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+   "stars": 5132,
+   "stars_period": 155,
+   "forks": 442,
+   "language": "Rust",
+   "topics": [
+    "cross-platform",
+    "gui",
+    "native",
+    "nsh"
+   ],
+   "license": "NOASSERTION",
+   "archived": false,
+   "pushed_at": "2026-12-19T07:38:51Z",
+   "created_at": "2026-10-14T14:59:36Z",
+   "has_releases": true,
+   "utility_score": 79,
+   "score_detail": {
+    "activity": 25,
+    "license": 5,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 21.0,
+    "popularity": 7.4
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:rust"
+   ],
+   "category": "命令行工具",
+   "one_liner": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux an…",
+   "who_needs_it": [
+    "终端用户",
+    "开发者"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 15,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "getopenpost/openpost",
+   "owner": "getopenpost",
+   "name": "openpost",
+   "html_url": "https://github.com/getopenpost/openpost",
+   "description": "Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted.",
+   "stars": 1174,
+   "stars_period": 23,
+   "forks": 172,
+   "language": "Go",
+   "topics": [
+    "automation",
+    "content-creation",
+    "golang",
+    "mcp-server",
+    "self-hosted",
+    "social-media-scheduler",
+    "svelte"
+   ],
+   "license": "AGPL-3.0",
+   "archived": false,
+   "pushed_at": "2026-12-18T13:00:52Z",
+   "created_at": "2026-03-21T11:12:13Z",
+   "has_releases": true,
+   "utility_score": 79,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 9,
+    "cli": 0,
+    "growth": 16.7,
+    "popularity": 6.1
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:go"
+   ],
+   "category": "自托管",
+   "one_liner": "Create, adapt, schedule, and track social posts. Open-source, hosted or self-hos…",
+   "who_needs_it": [
+    "NAS 玩家",
+    "自建服务"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 16,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "commaai/openpilot",
+   "owner": "commaai",
+   "name": "openpilot",
+   "html_url": "https://github.com/commaai/openpilot",
+   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "stars": 65934,
+   "stars_period": 719,
+   "forks": 11627,
+   "language": "Python",
+   "topics": [
+    "advanced-driver-assistance-systems",
+    "driver-assistance-systems",
+    "robotics"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-19T05:23:42Z",
+   "created_at": "2016-11-24T01:33:30Z",
+   "has_releases": true,
+   "utility_score": 76,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 19.7,
+    "popularity": 9.6
+   },
+   "unverified": false,
+   "streak": 1,
+   "sources": [
+    "trending",
+    "trending:python"
+   ],
+   "category": "其他",
+   "one_liner": "openpilot is an operating system for robotics. Currently, it upgrades the driver…",
+   "who_needs_it": [
+    "开发者"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 17,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "danieldaeschle/rusty-teams",
+   "owner": "danieldaeschle",
+   "name": "rusty-teams",
+   "html_url": "https://github.com/danieldaeschle/rusty-teams",
+   "description": "A fast, native Microsoft Teams chat client.",
+   "stars": 3267,
+   "stars_period": 283,
+   "forks": 349,
+   "language": "Rust",
+   "topics": [
+    "artcraft",
+    "gpui",
+    "ms-teams",
+    "rust"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-19T04:18:08Z",
+   "created_at": "2026-10-07T16:00:48Z",
+   "has_releases": true,
+   "utility_score": 76,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 22.3,
+    "popularity": 7.0
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:rust"
+   ],
+   "category": "其他",
+   "one_liner": "A fast, native Microsoft Teams chat client.",
+   "who_needs_it": [
+    "开发者"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 18,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "Rover1218/PixelPerch",
+   "owner": "Rover1218",
+   "name": "PixelPerch",
+   "html_url": "https://github.com/Rover1218/PixelPerch",
+   "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+   "stars": 1609,
+   "forks": 147,
+   "language": "Rust",
+   "topics": [
+    "customization",
+    "desktop-app",
+    "direct2d",
+    "dock",
+    "dynamic-island",
+    "notch",
+    "notch-app",
+    "open-source",
+    "productivity",
+    "ricing",
+    "rust",
+    "taskbar",
+    "taskbar-replacement",
+    "windows",
+    "windows-11",
+    "windows-customization"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-19T05:47:10Z",
+   "created_at": "2026-12-07T09:36:26Z",
+   "has_releases": true,
+   "utility_score": 74,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 20.7,
+    "popularity": 6.4
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:productivity"
+   ],
+   "category": "其他",
+   "one_liner": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, c…",
+   "who_needs_it": [
+    "开发者"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 19,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "mirabase/mirabase",
@@ -1469,6 +1743,7 @@
     "popularity": 5.8
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "topic:self-hosted"
    ],
@@ -1481,192 +1756,7 @@
    "ai_summary": false
   },
   {
-   "rank": 15,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "longbridge/nsh",
-   "owner": "longbridge",
-   "name": "nsh",
-   "html_url": "https://github.com/longbridge/nsh",
-   "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
-   "stars": 5132,
-   "stars_period": 155,
-   "forks": 442,
-   "language": "Rust",
-   "topics": [
-    "cross-platform",
-    "gui",
-    "native",
-    "nsh"
-   ],
-   "license": "NOASSERTION",
-   "archived": false,
-   "pushed_at": "2026-12-19T07:38:51Z",
-   "created_at": "2026-10-14T14:59:36Z",
-   "has_releases": true,
-   "utility_score": 79,
-   "score_detail": {
-    "activity": 25,
-    "license": 5,
-    "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 21.0,
-    "popularity": 7.4
-   },
-   "unverified": false,
-   "sources": [
-    "trending:rust"
-   ],
-   "category": "命令行工具",
-   "one_liner": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux an…",
-   "who_needs_it": [
-    "终端用户",
-    "开发者"
-   ],
-   "ai_summary": false
-  },
-  {
-   "rank": 16,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "getopenpost/openpost",
-   "owner": "getopenpost",
-   "name": "openpost",
-   "html_url": "https://github.com/getopenpost/openpost",
-   "description": "Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted.",
-   "stars": 1173,
-   "stars_period": 23,
-   "forks": 172,
-   "language": "Go",
-   "topics": [
-    "automation",
-    "content-creation",
-    "golang",
-    "mcp-server",
-    "self-hosted",
-    "social-media-scheduler",
-    "svelte"
-   ],
-   "license": "AGPL-3.0",
-   "archived": false,
-   "pushed_at": "2026-12-18T13:00:52Z",
-   "created_at": "2026-03-21T11:12:13Z",
-   "has_releases": true,
-   "utility_score": 79,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 9,
-    "cli": 0,
-    "growth": 16.7,
-    "popularity": 6.1
-   },
-   "unverified": false,
-   "sources": [
-    "trending:go"
-   ],
-   "category": "自托管",
-   "one_liner": "Create, adapt, schedule, and track social posts. Open-source, hosted or self-hos…",
-   "who_needs_it": [
-    "NAS 玩家",
-    "自建服务"
-   ],
-   "ai_summary": false
-  },
-  {
-   "rank": 17,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "commaai/openpilot",
-   "owner": "commaai",
-   "name": "openpilot",
-   "html_url": "https://github.com/commaai/openpilot",
-   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-   "stars": 65934,
-   "stars_period": 719,
-   "forks": 11627,
-   "language": "Python",
-   "topics": [
-    "advanced-driver-assistance-systems",
-    "driver-assistance-systems",
-    "robotics"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-19T05:23:42Z",
-   "created_at": "2016-11-24T01:33:30Z",
-   "has_releases": true,
-   "utility_score": 76,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 19.7,
-    "popularity": 9.6
-   },
-   "unverified": false,
-   "sources": [
-    "trending",
-    "trending:python"
-   ],
-   "category": "其他",
-   "one_liner": "openpilot is an operating system for robotics. Currently, it upgrades the driver…",
-   "who_needs_it": [
-    "开发者"
-   ],
-   "ai_summary": false
-  },
-  {
-   "rank": 18,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "danieldaeschle/rusty-teams",
-   "owner": "danieldaeschle",
-   "name": "rusty-teams",
-   "html_url": "https://github.com/danieldaeschle/rusty-teams",
-   "description": "A fast, native Microsoft Teams chat client.",
-   "stars": 3267,
-   "stars_period": 283,
-   "forks": 349,
-   "language": "Rust",
-   "topics": [
-    "artcraft",
-    "gpui",
-    "ms-teams",
-    "rust"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-19T04:18:08Z",
-   "created_at": "2026-10-07T16:00:48Z",
-   "has_releases": true,
-   "utility_score": 76,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 22.3,
-    "popularity": 7.0
-   },
-   "unverified": false,
-   "sources": [
-    "trending:rust"
-   ],
-   "category": "其他",
-   "one_liner": "A fast, native Microsoft Teams chat client.",
-   "who_needs_it": [
-    "开发者"
-   ],
-   "ai_summary": false
-  },
-  {
-   "rank": 19,
+   "rank": 20,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "sherwinvishesh/clara",
@@ -1709,6 +1799,7 @@
     "popularity": 6.1
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "topic:cli",
     "topic:developer-tools"
@@ -1722,49 +1813,61 @@
    "ai_summary": false
   },
   {
-   "rank": 20,
+   "rank": 21,
    "rank_change": "NEW",
    "rank_delta": null,
-   "full_name": "agnogad/ohmyrust",
-   "owner": "agnogad",
-   "name": "ohmyrust",
-   "html_url": "https://github.com/agnogad/ohmyrust",
-   "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
-   "stars": 567,
-   "forks": 45,
-   "language": "Rust",
+   "full_name": "pibotspace/PiBot",
+   "owner": "pibotspace",
+   "name": "PiBot",
+   "html_url": "https://github.com/pibotspace/PiBot",
+   "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
+   "stars": 1021,
+   "forks": 152,
+   "language": "TypeScript",
    "topics": [
-    "agent-skill",
+    "acp",
+    "agent-client-protocol",
+    "ai-agent",
+    "ai-team",
     "antigravity",
-    "cargo",
+    "browser-automation",
     "claude-code",
-    "clippy",
     "codex",
+    "coding-agent",
+    "computer-use",
     "cursor",
-    "developer-tools",
-    "rust"
+    "desktop-app",
+    "local-first",
+    "mcp",
+    "multi-agent",
+    "obsidian",
+    "ollama",
+    "opencode",
+    "sandbox",
+    "self-hosted"
    ],
-   "license": "MIT",
+   "license": "Apache-2.0",
    "archived": false,
-   "pushed_at": "2026-12-18T23:29:04Z",
-   "created_at": "2026-12-05T20:30:32Z",
+   "pushed_at": "2026-12-18T13:06:32Z",
+   "created_at": "2026-11-21T06:54:24Z",
    "has_releases": true,
    "utility_score": 80,
    "score_detail": {
     "activity": 25,
     "license": 10,
     "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 18.2,
-    "popularity": 5.5
+    "docker": 9,
+    "cli": 0,
+    "growth": 17.9,
+    "popularity": 6.0
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
-    "topic:developer-tools"
+    "topic:self-hosted"
    ],
    "category": "AI效率",
-   "one_liner": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iterat…",
+   "one_liner": "Tell Pi what you need: a local-first AI agent team works on your own computer (m…",
    "who_needs_it": [
     "AI 爱好者",
     "效率党"
@@ -1772,104 +1875,61 @@
    "ai_summary": false
   },
   {
-   "rank": 21,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "Rover1218/PixelPerch",
-   "owner": "Rover1218",
-   "name": "PixelPerch",
-   "html_url": "https://github.com/Rover1218/PixelPerch",
-   "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-   "stars": 1609,
-   "forks": 147,
-   "language": "Rust",
-   "topics": [
-    "customization",
-    "desktop-app",
-    "direct2d",
-    "dock",
-    "dynamic-island",
-    "notch",
-    "notch-app",
-    "open-source",
-    "productivity",
-    "ricing",
-    "rust",
-    "taskbar",
-    "taskbar-replacement",
-    "windows",
-    "windows-11",
-    "windows-customization"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-19T05:47:10Z",
-   "created_at": "2026-12-07T09:36:26Z",
-   "has_releases": true,
-   "utility_score": 74,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 20.7,
-    "popularity": 6.4
-   },
-   "unverified": false,
-   "sources": [
-    "topic:productivity"
-   ],
-   "category": "其他",
-   "one_liner": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, c…",
-   "who_needs_it": [
-    "开发者"
-   ],
-   "ai_summary": false
-  },
-  {
    "rank": 22,
    "rank_change": "NEW",
    "rank_delta": null,
-   "full_name": "itsthecsguy/ratchet",
-   "owner": "itsthecsguy",
-   "name": "ratchet",
-   "html_url": "https://github.com/itsthecsguy/ratchet",
-   "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-   "stars": 586,
-   "forks": 39,
+   "full_name": "Aenvo/MuseLink",
+   "owner": "Aenvo",
+   "name": "MuseLink",
+   "html_url": "https://github.com/Aenvo/MuseLink",
+   "description": "MuseLink extends what Muse can do on your own computers: dispatch tasks to local coding agents with approval and Git-evidence review, run sandboxed commands, and manage multiple devices — through Muse's official connector, without ever touching your account. UI & docs in 简体中文 · English · 日本語 · 한국어.",
+   "stars": 857,
+   "forks": 158,
    "language": "Rust",
    "topics": [
-    "ai-agents",
-    "claude-code",
-    "cli",
-    "codex",
-    "cursor",
-    "developer-tools",
-    "linter",
-    "rust"
+    "access-control",
+    "agent-orchestration",
+    "cloudflare-tunnel",
+    "command-execution",
+    "desktop-app",
+    "file-access",
+    "linux",
+    "macos",
+    "mcp",
+    "multi-agent",
+    "multi-device",
+    "muse",
+    "remote-approval",
+    "rust",
+    "sandbox",
+    "security",
+    "self-hosted",
+    "tailscale",
+    "tauri",
+    "windows"
    ],
    "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-19T03:44:38Z",
-   "created_at": "2026-11-28T03:22:29Z",
+   "pushed_at": "2026-12-18T13:24:15Z",
+   "created_at": "2026-11-24T04:17:14Z",
    "has_releases": true,
-   "utility_score": 79,
+   "utility_score": 80,
    "score_detail": {
     "activity": 25,
     "license": 10,
     "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 17.3,
-    "popularity": 5.5
+    "docker": 9,
+    "cli": 0,
+    "growth": 17.7,
+    "popularity": 5.9
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
-    "topic:developer-tools"
+    "topic:self-hosted"
    ],
    "category": "AI效率",
-   "one_liner": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into d…",
+   "one_liner": "MuseLink extends what Muse can do on your own computers: dispatch tasks to local…",
    "who_needs_it": [
     "AI 爱好者",
     "效率党"
@@ -1878,55 +1938,6 @@
   },
   {
    "rank": 23,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "Leonxlnx/cinetic",
-   "owner": "Leonxlnx",
-   "name": "cinetic",
-   "html_url": "https://github.com/Leonxlnx/cinetic",
-   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-   "stars": 4356,
-   "stars_period": 677,
-   "forks": 292,
-   "language": "TypeScript",
-   "topics": [
-    "agent-skills",
-    "claude-code",
-    "claude-skills",
-    "launch-video",
-    "motion-design",
-    "remotion"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-16T16:54:37Z",
-   "created_at": "2026-09-28T22:57:22Z",
-   "has_releases": true,
-   "utility_score": 78,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 24.2,
-    "popularity": 7.3
-   },
-   "unverified": false,
-   "sources": [
-    "trending",
-    "trending:typescript"
-   ],
-   "category": "AI效率",
-   "one_liner": "Cinematic launch films and motion design from code, directed by your coding agen…",
-   "who_needs_it": [
-    "AI 爱好者",
-    "效率党"
-   ],
-   "ai_summary": false
-  },
-  {
-   "rank": 24,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "Wangdev0/ebti",
@@ -1965,6 +1976,7 @@
     "popularity": 6.1
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "topic:cli"
    ],
@@ -1977,7 +1989,7 @@
    "ai_summary": false
   },
   {
-   "rank": 25,
+   "rank": 24,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "traefik/traefik",
@@ -2021,6 +2033,7 @@
     "popularity": 9.6
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:go"
    ],
@@ -2033,7 +2046,7 @@
    "ai_summary": false
   },
   {
-   "rank": 26,
+   "rank": 25,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "grapedjuice/ytm-rs",
@@ -2082,6 +2095,7 @@
     "popularity": 7.4
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:rust"
    ],
@@ -2093,7 +2107,7 @@
    "ai_summary": false
   },
   {
-   "rank": 27,
+   "rank": 26,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "Project-HAMi/HAMi",
@@ -2140,6 +2154,7 @@
     "popularity": 7.5
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:go"
    ],
@@ -2152,7 +2167,210 @@
    "ai_summary": false
   },
   {
+   "rank": 27,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "mbillow/localthings",
+   "owner": "mbillow",
+   "name": "localthings",
+   "html_url": "https://github.com/mbillow/localthings",
+   "description": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
+   "stars": 1902,
+   "stars_period": 48,
+   "forks": 209,
+   "language": "Python",
+   "topics": [
+    "coap-protocol",
+    "coap-server",
+    "custom-component",
+    "dtls",
+    "hacs",
+    "hacs-integration",
+    "home-assistant",
+    "home-automation",
+    "samsung",
+    "smartthings"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-19T04:21:26Z",
+   "created_at": "2026-06-30T21:30:14Z",
+   "has_releases": true,
+   "utility_score": 72,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 18.4,
+    "popularity": 6.6
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:python"
+   ],
+   "category": "前端UI",
+   "one_liner": "Control your Samsung appliances from Home Assistant over your home network, with…",
+   "who_needs_it": [
+    "前端开发"
+   ],
+   "ai_summary": false
+  },
+  {
    "rank": 28,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "agnogad/ohmyrust",
+   "owner": "agnogad",
+   "name": "ohmyrust",
+   "html_url": "https://github.com/agnogad/ohmyrust",
+   "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+   "stars": 567,
+   "forks": 45,
+   "language": "Rust",
+   "topics": [
+    "agent-skill",
+    "antigravity",
+    "cargo",
+    "claude-code",
+    "clippy",
+    "codex",
+    "cursor",
+    "developer-tools",
+    "rust"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-18T23:29:04Z",
+   "created_at": "2026-12-05T20:30:32Z",
+   "has_releases": true,
+   "utility_score": 80,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 18.2,
+    "popularity": 5.5
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:developer-tools"
+   ],
+   "category": "AI效率",
+   "one_liner": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iterat…",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 29,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "itsthecsguy/ratchet",
+   "owner": "itsthecsguy",
+   "name": "ratchet",
+   "html_url": "https://github.com/itsthecsguy/ratchet",
+   "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+   "stars": 586,
+   "forks": 39,
+   "language": "Rust",
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "codex",
+    "cursor",
+    "developer-tools",
+    "linter",
+    "rust"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-19T03:44:38Z",
+   "created_at": "2026-11-28T03:22:29Z",
+   "has_releases": true,
+   "utility_score": 79,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 17.3,
+    "popularity": 5.5
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:developer-tools"
+   ],
+   "category": "AI效率",
+   "one_liner": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into d…",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 30,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "Leonxlnx/cinetic",
+   "owner": "Leonxlnx",
+   "name": "cinetic",
+   "html_url": "https://github.com/Leonxlnx/cinetic",
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "stars": 4362,
+   "stars_period": 677,
+   "forks": 292,
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-16T16:54:37Z",
+   "created_at": "2026-09-28T22:57:22Z",
+   "has_releases": true,
+   "utility_score": 78,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 24.2,
+    "popularity": 7.3
+   },
+   "unverified": false,
+   "streak": 1,
+   "sources": [
+    "trending",
+    "trending:typescript"
+   ],
+   "category": "AI效率",
+   "one_liner": "Cinematic launch films and motion design from code, directed by your coding agen…",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 31,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "CybeDefend/cybedefend",
@@ -2195,6 +2413,7 @@
     "popularity": 5.5
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "topic:self-hosted"
    ],
@@ -2207,214 +2426,61 @@
    "ai_summary": false
   },
   {
-   "rank": 29,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "yikart/AiToEarn",
-   "owner": "yikart",
-   "name": "AiToEarn",
-   "html_url": "https://github.com/yikart/AiToEarn",
-   "description": "Let's use AI to Earn!",
-   "stars": 30382,
-   "stars_period": 481,
-   "forks": 5175,
-   "language": "TypeScript",
-   "topics": [
-    "agent-skills",
-    "auto-publish",
-    "codex-skills",
-    "douyin",
-    "douyin-api",
-    "dsh-plugin",
-    "electron-app",
-    "electron-react",
-    "kuaishou",
-    "kwai",
-    "mcp",
-    "mcp-server",
-    "published",
-    "shipinhao",
-    "tool",
-    "xiaohongshu"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-18T06:05:24Z",
-   "created_at": "2025-02-24T08:03:24Z",
-   "has_releases": true,
-   "utility_score": 77,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 21.3,
-    "popularity": 9.0
-   },
-   "unverified": false,
-   "sources": [
-    "trending:typescript"
-   ],
-   "category": "AI效率",
-   "one_liner": "Let's use AI to Earn!",
-   "who_needs_it": [
-    "AI 爱好者",
-    "效率党"
-   ],
-   "ai_summary": false
-  },
-  {
-   "rank": 30,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "mbillow/localthings",
-   "owner": "mbillow",
-   "name": "localthings",
-   "html_url": "https://github.com/mbillow/localthings",
-   "description": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
-   "stars": 1902,
-   "stars_period": 48,
-   "forks": 209,
-   "language": "Python",
-   "topics": [
-    "coap-protocol",
-    "coap-server",
-    "custom-component",
-    "dtls",
-    "hacs",
-    "hacs-integration",
-    "home-assistant",
-    "home-automation",
-    "samsung",
-    "smartthings"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-19T04:21:26Z",
-   "created_at": "2026-06-30T21:30:14Z",
-   "has_releases": true,
-   "utility_score": 72,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 18.4,
-    "popularity": 6.6
-   },
-   "unverified": false,
-   "sources": [
-    "trending:python"
-   ],
-   "category": "前端UI",
-   "one_liner": "Control your Samsung appliances from Home Assistant over your home network, with…",
-   "who_needs_it": [
-    "前端开发"
-   ],
-   "ai_summary": false
-  },
-  {
-   "rank": 31,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "mattpocock/skills",
-   "owner": "mattpocock",
-   "name": "skills",
-   "html_url": "https://github.com/mattpocock/skills",
-   "description": "Skills for Real Engineers. Straight from my .agents directory.",
-   "stars": 352338,
-   "stars_period": 1243,
-   "forks": 29882,
-   "language": "Shell",
-   "topics": [],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-18T14:01:40Z",
-   "created_at": "2026-02-03T11:15:53Z",
-   "has_releases": true,
-   "utility_score": 74,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 16.8,
-    "popularity": 10.0
-   },
-   "unverified": false,
-   "sources": [
-    "trending"
-   ],
-   "category": "AI效率",
-   "one_liner": "Skills for Real Engineers. Straight from my .agents directory.",
-   "who_needs_it": [
-    "AI 爱好者",
-    "效率党"
-   ],
-   "ai_summary": false
-  },
-  {
    "rank": 32,
    "rank_change": "NEW",
    "rank_delta": null,
-   "full_name": "Tencent/LoopForge",
-   "owner": "Tencent",
-   "name": "LoopForge",
-   "html_url": "https://github.com/Tencent/LoopForge",
-   "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
-   "stars": 6925,
-   "stars_period": 69,
-   "forks": 985,
-   "language": "Go",
+   "full_name": "nimbra-mail/desktop",
+   "owner": "nimbra-mail",
+   "name": "desktop",
+   "html_url": "https://github.com/nimbra-mail/desktop",
+   "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+   "stars": 1173,
+   "forks": 75,
+   "language": "Rust",
    "topics": [
-    "agent-orchestration",
-    "agentic-workflow",
-    "ai-agents",
-    "ai-coding",
-    "claude-code",
-    "code-review",
-    "codebuddy",
-    "codex",
-    "coding-agents",
-    "cursor",
-    "developer-tools",
-    "human-on-the-loop",
-    "llm",
-    "mcp",
-    "multi-agent",
-    "sdlc",
-    "self-hosted",
-    "sop",
-    "workflow-automation",
-    "workflow-engine"
+    "desktop-app",
+    "email",
+    "email-client",
+    "gmail",
+    "gpui",
+    "imap",
+    "jmap",
+    "keyboard-shortcuts",
+    "macos",
+    "macos-app",
+    "mail-client",
+    "microsoft-365",
+    "native-app",
+    "outlook",
+    "privacy",
+    "productivity",
+    "rust"
    ],
-   "license": "NOASSERTION",
+   "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-18T12:07:43Z",
-   "created_at": "2026-07-28T03:51:01Z",
+   "pushed_at": "2026-12-19T07:41:34Z",
+   "created_at": "2026-11-20T20:45:08Z",
    "has_releases": true,
-   "utility_score": 73,
+   "utility_score": 71,
    "score_detail": {
     "activity": 25,
-    "license": 5,
+    "license": 10,
     "release": 12,
-    "docker": 9,
+    "docker": 0,
     "cli": 0,
-    "growth": 14.2,
-    "popularity": 7.7
+    "growth": 18.1,
+    "popularity": 6.1
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
-    "trending:go"
+    "topic:productivity"
    ],
-   "category": "AI效率",
-   "one_liner": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex an…",
+   "category": "安全",
+   "one_liner": "Blazing fast mail. No bloat. A native email client written in Rust.",
    "who_needs_it": [
-    "AI 爱好者",
-    "效率党"
+    "安全研究",
+    "运维"
    ],
    "ai_summary": false
   },
@@ -2464,6 +2530,7 @@
     "popularity": 9.2
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:go"
    ],
@@ -2525,6 +2592,7 @@
     "popularity": 8.3
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:go"
    ],
@@ -2586,6 +2654,7 @@
     "popularity": 5.2
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "topic:productivity"
    ],
@@ -2647,6 +2716,7 @@
     "popularity": 4.6
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "topic:productivity"
    ],
@@ -2662,46 +2732,55 @@
    "rank": 37,
    "rank_change": "NEW",
    "rank_delta": null,
-   "full_name": "obra/superpowers",
-   "owner": "obra",
-   "name": "superpowers",
-   "html_url": "https://github.com/obra/superpowers",
-   "description": "An agentic skills framework & software development methodology that works.",
-   "stars": 340566,
-   "stars_period": 712,
-   "forks": 30313,
-   "language": "Shell",
+   "full_name": "yikart/AiToEarn",
+   "owner": "yikart",
+   "name": "AiToEarn",
+   "html_url": "https://github.com/yikart/AiToEarn",
+   "description": "Let's use AI to Earn!",
+   "stars": 30383,
+   "stars_period": 481,
+   "forks": 5175,
+   "language": "TypeScript",
    "topics": [
-    "ai",
-    "brainstorming",
-    "coding",
-    "obra",
-    "sdlc",
-    "skills",
-    "subagent-driven-development",
-    "superpowers"
+    "agent-skills",
+    "auto-publish",
+    "codex-skills",
+    "douyin",
+    "douyin-api",
+    "dsh-plugin",
+    "electron-app",
+    "electron-react",
+    "kuaishou",
+    "kwai",
+    "mcp",
+    "mcp-server",
+    "published",
+    "shipinhao",
+    "tool",
+    "xiaohongshu"
    ],
    "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-18T17:52:18Z",
-   "created_at": "2025-10-09T19:45:18Z",
+   "pushed_at": "2026-12-18T06:05:24Z",
+   "created_at": "2025-02-24T08:03:24Z",
    "has_releases": true,
-   "utility_score": 72,
+   "utility_score": 77,
    "score_detail": {
     "activity": 25,
     "license": 10,
     "release": 12,
     "docker": 0,
     "cli": 0,
-    "growth": 15.3,
-    "popularity": 10.0
+    "growth": 21.3,
+    "popularity": 9.0
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
-    "trending"
+    "trending:typescript"
    ],
    "category": "AI效率",
-   "one_liner": "An agentic skills framework & software development methodology that works.",
+   "one_liner": "Let's use AI to Earn!",
    "who_needs_it": [
     "AI 爱好者",
     "效率党"
@@ -2712,58 +2791,38 @@
    "rank": 38,
    "rank_change": "NEW",
    "rank_delta": null,
-   "full_name": "n8n-io/n8n",
-   "owner": "n8n-io",
-   "name": "n8n",
-   "html_url": "https://github.com/n8n-io/n8n",
-   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-   "stars": 214624,
-   "forks": 61899,
-   "language": "TypeScript",
-   "topics": [
-    "ai",
-    "apis",
-    "automation",
-    "cli",
-    "data-flow",
-    "development",
-    "integration-framework",
-    "integrations",
-    "ipaas",
-    "low-code",
-    "low-code-platform",
-    "mcp",
-    "mcp-client",
-    "mcp-server",
-    "n8n",
-    "no-code",
-    "self-hosted",
-    "typescript",
-    "workflow",
-    "workflow-automation"
-   ],
-   "license": "NOASSERTION",
+   "full_name": "mattpocock/skills",
+   "owner": "mattpocock",
+   "name": "skills",
+   "html_url": "https://github.com/mattpocock/skills",
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "stars": 352344,
+   "stars_period": 1243,
+   "forks": 29882,
+   "language": "Shell",
+   "topics": [],
+   "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-19T05:44:11Z",
-   "created_at": "2019-06-22T09:24:21Z",
+   "pushed_at": "2026-12-18T14:01:40Z",
+   "created_at": "2026-02-03T11:15:53Z",
    "has_releases": true,
-   "utility_score": 72,
+   "utility_score": 74,
    "score_detail": {
     "activity": 25,
-    "license": 5,
+    "license": 10,
     "release": 12,
-    "docker": 9,
-    "cli": 9,
-    "growth": 2.4,
+    "docker": 0,
+    "cli": 0,
+    "growth": 16.8,
     "popularity": 10.0
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
-    "topic:cli",
-    "topic:self-hosted"
+    "trending"
    ],
    "category": "AI效率",
-   "one_liner": "Fair-code workflow automation platform with native AI capabilities. Combine visu…",
+   "one_liner": "Skills for Real Engineers. Straight from my .agents directory.",
    "who_needs_it": [
     "AI 爱好者",
     "效率党"
@@ -2772,6 +2831,167 @@
   },
   {
    "rank": 39,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "Tencent/LoopForge",
+   "owner": "Tencent",
+   "name": "LoopForge",
+   "html_url": "https://github.com/Tencent/LoopForge",
+   "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+   "stars": 6927,
+   "stars_period": 69,
+   "forks": 985,
+   "language": "Go",
+   "topics": [
+    "agent-orchestration",
+    "agentic-workflow",
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "code-review",
+    "codebuddy",
+    "codex",
+    "coding-agents",
+    "cursor",
+    "developer-tools",
+    "human-on-the-loop",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "sdlc",
+    "self-hosted",
+    "sop",
+    "workflow-automation",
+    "workflow-engine"
+   ],
+   "license": "NOASSERTION",
+   "archived": false,
+   "pushed_at": "2026-12-18T12:07:43Z",
+   "created_at": "2026-07-28T03:51:01Z",
+   "has_releases": true,
+   "utility_score": 73,
+   "score_detail": {
+    "activity": 25,
+    "license": 5,
+    "release": 12,
+    "docker": 9,
+    "cli": 0,
+    "growth": 14.2,
+    "popularity": 7.7
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:go"
+   ],
+   "category": "AI效率",
+   "one_liner": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex an…",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 40,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "ankurmans/caldrin-search-oss",
+   "owner": "ankurmans",
+   "name": "caldrin-search-oss",
+   "html_url": "https://github.com/ankurmans/caldrin-search-oss",
+   "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+   "stars": 903,
+   "forks": 23,
+   "language": "TypeScript",
+   "topics": [
+    "aeo",
+    "ai-visibility",
+    "cloudflare-workers",
+    "mcp",
+    "rank-tracking",
+    "self-hosted",
+    "seo"
+   ],
+   "license": "AGPL-3.0",
+   "archived": false,
+   "pushed_at": "2026-12-03T16:33:08Z",
+   "created_at": "2026-11-25T06:18:10Z",
+   "has_releases": true,
+   "utility_score": 73,
+   "score_detail": {
+    "activity": 18,
+    "license": 10,
+    "release": 12,
+    "docker": 9,
+    "cli": 0,
+    "growth": 17.9,
+    "popularity": 5.9
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:self-hosted"
+   ],
+   "category": "AI效率",
+   "one_liner": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with …",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 41,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "yt-dlp/yt-dlp",
+   "owner": "yt-dlp",
+   "name": "yt-dlp",
+   "html_url": "https://github.com/yt-dlp/yt-dlp",
+   "description": "A feature-rich command-line audio/video downloader",
+   "stars": 216603,
+   "forks": 19241,
+   "language": "Python",
+   "topics": [
+    "cli",
+    "downloader",
+    "python",
+    "sponsorblock",
+    "youtube-dl",
+    "youtube-downloader",
+    "yt-dlp"
+   ],
+   "license": "Unlicense",
+   "archived": false,
+   "pushed_at": "2026-12-18T23:20:38Z",
+   "created_at": "2020-10-26T04:22:55Z",
+   "has_releases": true,
+   "utility_score": 68,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 2.4,
+    "popularity": 10.0
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:cli"
+   ],
+   "category": "命令行工具",
+   "one_liner": "A feature-rich command-line audio/video downloader",
+   "who_needs_it": [
+    "终端用户",
+    "开发者"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 42,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "wagoodman/dive",
@@ -2806,6 +3026,7 @@
     "popularity": 9.5
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "topic:cli"
    ],
@@ -2818,102 +3039,7 @@
    "ai_summary": false
   },
   {
-   "rank": 40,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "pbakaus/impeccable",
-   "owner": "pbakaus",
-   "name": "impeccable",
-   "html_url": "https://github.com/pbakaus/impeccable",
-   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "stars": 128250,
-   "stars_period": 418,
-   "forks": 7832,
-   "language": "Rust",
-   "topics": [
-    "agent-skills",
-    "ai",
-    "anti-slop",
-    "design",
-    "slop"
-   ],
-   "license": "Apache-2.0",
-   "archived": false,
-   "pushed_at": "2026-12-19T02:32:38Z",
-   "created_at": "2025-11-16T01:52:04Z",
-   "has_releases": true,
-   "utility_score": 72,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 14.7,
-    "popularity": 10.0
-   },
-   "unverified": false,
-   "sources": [
-    "trending:rust"
-   ],
-   "category": "AI效率",
-   "one_liner": "The design vocabulary for your coding agent. Steer with polish and bolder, revie…",
-   "who_needs_it": [
-    "AI 爱好者",
-    "效率党"
-   ],
-   "ai_summary": false
-  },
-  {
-   "rank": 41,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "unitycatalog/unitycatalog",
-   "owner": "unitycatalog",
-   "name": "unitycatalog",
-   "html_url": "https://github.com/unitycatalog/unitycatalog",
-   "description": "Open, Multi-modal Catalog for Data & AI",
-   "stars": 4124,
-   "stars_period": 68,
-   "forks": 762,
-   "language": "Java",
-   "topics": [
-    "apache-iceberg",
-    "apache-spark",
-    "catalog-managed-tables",
-    "delta-lake",
-    "iceberg-rest-catalog",
-    "unity-catalog"
-   ],
-   "license": "Apache-2.0",
-   "archived": false,
-   "pushed_at": "2026-12-19T01:20:34Z",
-   "created_at": "2024-06-13T14:39:25Z",
-   "has_releases": true,
-   "utility_score": 72,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 17.4,
-    "popularity": 7.2
-   },
-   "unverified": false,
-   "sources": [
-    "trending"
-   ],
-   "category": "AI效率",
-   "one_liner": "Open, Multi-modal Catalog for Data & AI",
-   "who_needs_it": [
-    "AI 爱好者",
-    "效率党"
-   ],
-   "ai_summary": false
-  },
-  {
-   "rank": 42,
+   "rank": 43,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "argoproj/argo-workflows",
@@ -2961,6 +3087,7 @@
     "popularity": 8.5
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:go"
    ],
@@ -2973,7 +3100,62 @@
    "ai_summary": false
   },
   {
-   "rank": 43,
+   "rank": 44,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "LewisOrton/tailremote",
+   "owner": "LewisOrton",
+   "name": "tailremote",
+   "html_url": "https://github.com/LewisOrton/tailremote",
+   "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "stars": 11304,
+   "forks": 976,
+   "language": "C",
+   "topics": [
+    "hevc",
+    "hyprland",
+    "linux",
+    "low-latency",
+    "macos",
+    "omarchy",
+    "remote-desktop",
+    "screen-sharing",
+    "self-hosted",
+    "tailscale",
+    "virtual-display",
+    "webrtc",
+    "windows"
+   ],
+   "license": "AGPL-3.0",
+   "archived": false,
+   "pushed_at": "2026-12-19T05:47:02Z",
+   "created_at": "2026-12-02T11:33:28Z",
+   "has_releases": true,
+   "utility_score": 68,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 9,
+    "cli": 0,
+    "growth": 4.1,
+    "popularity": 8.1
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:self-hosted"
+   ],
+   "category": "自托管",
+   "one_liner": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultr…",
+   "who_needs_it": [
+    "NAS 玩家",
+    "自建服务"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 45,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "shadcn-ui/ui",
@@ -3020,6 +3202,7 @@
     "popularity": 10.0
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:typescript"
    ],
@@ -3031,102 +3214,155 @@
    "ai_summary": false
   },
   {
-   "rank": 44,
+   "rank": 46,
    "rank_change": "NEW",
    "rank_delta": null,
-   "full_name": "tailscale/tailscale",
-   "owner": "tailscale",
-   "name": "tailscale",
-   "html_url": "https://github.com/tailscale/tailscale",
-   "description": "The easiest, most secure way to use WireGuard and 2FA.",
-   "stars": 41135,
-   "stars_period": 96,
-   "forks": 3695,
-   "language": "Go",
+   "full_name": "obra/superpowers",
+   "owner": "obra",
+   "name": "superpowers",
+   "html_url": "https://github.com/obra/superpowers",
+   "description": "An agentic skills framework & software development methodology that works.",
+   "stars": 340569,
+   "stars_period": 712,
+   "forks": 30313,
+   "language": "Shell",
    "topics": [
-    "2fa",
-    "oauth",
-    "sso",
-    "tailscale",
-    "vpn",
-    "wireguard"
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills",
+    "subagent-driven-development",
+    "superpowers"
    ],
-   "license": "BSD-3-Clause",
+   "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-19T01:25:33Z",
-   "created_at": "2020-01-31T22:00:03Z",
+   "pushed_at": "2026-12-18T17:52:18Z",
+   "created_at": "2025-10-09T19:45:18Z",
    "has_releases": true,
-   "utility_score": 67,
+   "utility_score": 72,
    "score_detail": {
     "activity": 25,
     "license": 10,
     "release": 12,
     "docker": 0,
     "cli": 0,
-    "growth": 11.1,
-    "popularity": 9.2
+    "growth": 15.3,
+    "popularity": 10.0
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
-    "trending:go"
+    "trending"
    ],
-   "category": "网络调试",
-   "one_liner": "The easiest, most secure way to use WireGuard and 2FA.",
+   "category": "AI效率",
+   "one_liner": "An agentic skills framework & software development methodology that works.",
    "who_needs_it": [
-    "后端开发",
-    "网络排障"
+    "AI 爱好者",
+    "效率党"
    ],
    "ai_summary": false
   },
   {
-   "rank": 45,
+   "rank": 47,
    "rank_change": "NEW",
    "rank_delta": null,
-   "full_name": "kedacore/keda",
-   "owner": "kedacore",
-   "name": "keda",
-   "html_url": "https://github.com/kedacore/keda",
-   "description": " KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes ",
-   "stars": 10788,
-   "stars_period": 3,
-   "forks": 1640,
-   "language": "Go",
+   "full_name": "pbakaus/impeccable",
+   "owner": "pbakaus",
+   "name": "impeccable",
+   "html_url": "https://github.com/pbakaus/impeccable",
+   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "stars": 128252,
+   "stars_period": 418,
+   "forks": 7832,
+   "language": "Rust",
    "topics": [
-    "autoscaling",
-    "event-driven",
-    "keda",
-    "kubernetes",
-    "serverless"
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
    ],
    "license": "Apache-2.0",
    "archived": false,
-   "pushed_at": "2026-12-19T00:44:47Z",
-   "created_at": "2019-02-13T00:12:33Z",
+   "pushed_at": "2026-12-19T02:32:38Z",
+   "created_at": "2025-11-16T01:52:04Z",
    "has_releases": true,
-   "utility_score": 67,
+   "utility_score": 72,
    "score_detail": {
     "activity": 25,
     "license": 10,
     "release": 12,
-    "docker": 9,
+    "docker": 0,
     "cli": 0,
-    "growth": 3.1,
-    "popularity": 8.1
+    "growth": 14.7,
+    "popularity": 10.0
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
-    "trending:go"
+    "trending:rust"
    ],
-   "category": "运维部署",
-   "one_liner": "KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event…",
+   "category": "AI效率",
+   "one_liner": "The design vocabulary for your coding agent. Steer with polish and bolder, revie…",
    "who_needs_it": [
-    "运维",
-    "后端开发"
+    "AI 爱好者",
+    "效率党"
    ],
    "ai_summary": false
   },
   {
-   "rank": 46,
+   "rank": 48,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "unitycatalog/unitycatalog",
+   "owner": "unitycatalog",
+   "name": "unitycatalog",
+   "html_url": "https://github.com/unitycatalog/unitycatalog",
+   "description": "Open, Multi-modal Catalog for Data & AI",
+   "stars": 4125,
+   "stars_period": 68,
+   "forks": 762,
+   "language": "Java",
+   "topics": [
+    "apache-iceberg",
+    "apache-spark",
+    "catalog-managed-tables",
+    "delta-lake",
+    "iceberg-rest-catalog",
+    "unity-catalog"
+   ],
+   "license": "Apache-2.0",
+   "archived": false,
+   "pushed_at": "2026-12-19T01:20:34Z",
+   "created_at": "2024-06-13T14:39:25Z",
+   "has_releases": true,
+   "utility_score": 72,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 17.4,
+    "popularity": 7.2
+   },
+   "unverified": false,
+   "streak": 1,
+   "sources": [
+    "trending"
+   ],
+   "category": "AI效率",
+   "one_liner": "Open, Multi-modal Catalog for Data & AI",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 49,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "digitalsamba/agent-video-toolkit",
@@ -3176,6 +3412,7 @@
     "popularity": 7.0
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:python"
    ],
@@ -3188,102 +3425,56 @@
    "ai_summary": false
   },
   {
-   "rank": 47,
+   "rank": 50,
    "rank_change": "NEW",
    "rank_delta": null,
-   "full_name": "JJordan0C/owlr-ai",
-   "owner": "JJordan0C",
-   "name": "owlr-ai",
-   "html_url": "https://github.com/JJordan0C/owlr-ai",
-   "description": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
-   "stars": 907,
-   "forks": 40,
-   "language": "Rust",
+   "full_name": "tailscale/tailscale",
+   "owner": "tailscale",
+   "name": "tailscale",
+   "html_url": "https://github.com/tailscale/tailscale",
+   "description": "The easiest, most secure way to use WireGuard and 2FA.",
+   "stars": 41136,
+   "stars_period": 96,
+   "forks": 3695,
+   "language": "Go",
    "topics": [
-    "ai-agents",
-    "ai-coding",
-    "claude-code",
-    "codex",
-    "coding-agents",
-    "developer-tools",
-    "rust",
-    "vscode",
-    "vscode-extension"
+    "2fa",
+    "oauth",
+    "sso",
+    "tailscale",
+    "vpn",
+    "wireguard"
    ],
-   "license": "MIT",
+   "license": "BSD-3-Clause",
    "archived": false,
-   "pushed_at": "2026-12-18T15:51:59Z",
-   "created_at": "2026-12-07T18:09:18Z",
+   "pushed_at": "2026-12-19T01:25:33Z",
+   "created_at": "2020-01-31T22:00:03Z",
    "has_releases": true,
-   "utility_score": 72,
+   "utility_score": 67,
    "score_detail": {
     "activity": 25,
     "license": 10,
     "release": 12,
     "docker": 0,
     "cli": 0,
-    "growth": 19.5,
-    "popularity": 5.9
+    "growth": 11.1,
+    "popularity": 9.2
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
-    "topic:developer-tools"
+    "trending:go"
    ],
-   "category": "AI效率",
-   "one_liner": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed,…",
+   "category": "网络调试",
+   "one_liner": "The easiest, most secure way to use WireGuard and 2FA.",
    "who_needs_it": [
-    "AI 爱好者",
-    "效率党"
+    "后端开发",
+    "网络排障"
    ],
    "ai_summary": false
   },
   {
-   "rank": 48,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "google-gemini/gemini-skills",
-   "owner": "google-gemini",
-   "name": "gemini-skills",
-   "html_url": "https://github.com/google-gemini/gemini-skills",
-   "description": "Skills for the Gemini API, SDK and model/agent interactions",
-   "stars": 6704,
-   "stars_period": 718,
-   "forks": 685,
-   "language": "Python",
-   "topics": [
-    "gemini",
-    "gemini-api",
-    "skills"
-   ],
-   "license": "Apache-2.0",
-   "archived": false,
-   "pushed_at": "2026-12-18T16:38:38Z",
-   "created_at": "2026-02-06T04:17:28Z",
-   "has_releases": false,
-   "utility_score": 67,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 0,
-    "docker": 0,
-    "cli": 0,
-    "growth": 24.3,
-    "popularity": 7.7
-   },
-   "unverified": false,
-   "sources": [
-    "trending",
-    "trending:python"
-   ],
-   "category": "开发工具",
-   "one_liner": "Skills for the Gemini API, SDK and model/agent interactions",
-   "who_needs_it": [
-    "开发者"
-   ],
-   "ai_summary": false
-  },
-  {
-   "rank": 49,
+   "rank": 51,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "mingzi206-gh/GemBridge",
@@ -3317,10 +3508,11 @@
     "release": 12,
     "docker": 0,
     "cli": 0,
-    "growth": 18.9,
+    "growth": 18.8,
     "popularity": 5.7
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "topic:developer-tools"
    ],
@@ -3333,7 +3525,7 @@
    "ai_summary": false
   },
   {
-   "rank": 50,
+   "rank": 52,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "anomalyco/opencode",
@@ -3341,14 +3533,14 @@
    "name": "opencode",
    "html_url": "https://github.com/anomalyco/opencode",
    "description": "The open source coding agent.",
-   "stars": 234317,
+   "stars": 234319,
    "stars_period": 398,
    "forks": 32217,
    "language": "Rust",
    "topics": [],
    "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-19T07:42:00Z",
+   "pushed_at": "2026-12-19T07:49:02Z",
    "created_at": "2025-04-30T20:08:00Z",
    "has_releases": true,
    "utility_score": 71,
@@ -3362,6 +3554,7 @@
     "popularity": 10.0
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:rust"
    ],
@@ -3374,163 +3567,56 @@
    "ai_summary": false
   },
   {
-   "rank": 51,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "k7airos/PastePlus",
-   "owner": "k7airos",
-   "name": "PastePlus",
-   "html_url": "https://github.com/k7airos/PastePlus",
-   "description": "Native clipboard history, screenshot & scrolling capture, auto-zoom screen recording, pin-to-screen, collage & local Todo/QR workbench for macOS (Swift 6) and Windows (C# / WinUI 3 AOT)",
-   "stars": 207,
-   "forks": 17,
-   "language": "Swift",
-   "topics": [
-    "clipboard-manager",
-    "csharp",
-    "local-first",
-    "macos",
-    "macos-app",
-    "native-aot",
-    "ocr",
-    "open-source",
-    "pin-to-screen",
-    "productivity",
-    "screen-capture",
-    "screen-recorder",
-    "screenshot",
-    "scrolling-screenshot",
-    "swift",
-    "swiftui",
-    "windows",
-    "windows-app",
-    "winui3"
-   ],
-   "license": "GPL-3.0",
-   "archived": false,
-   "pushed_at": "2026-12-17T16:37:53Z",
-   "created_at": "2026-12-03T09:26:40Z",
-   "has_releases": true,
-   "utility_score": 67,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 15.7,
-    "popularity": 4.6
-   },
-   "unverified": false,
-   "sources": [
-    "topic:productivity"
-   ],
-   "category": "文档转换",
-   "one_liner": "Native clipboard history, screenshot & scrolling capture, auto-zoom screen recor…",
-   "who_needs_it": [
-    "办公人群",
-    "内容创作者"
-   ],
-   "ai_summary": false
-  },
-  {
-   "rank": 52,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "yt-dlp/yt-dlp",
-   "owner": "yt-dlp",
-   "name": "yt-dlp",
-   "html_url": "https://github.com/yt-dlp/yt-dlp",
-   "description": "A feature-rich command-line audio/video downloader",
-   "stars": 216601,
-   "forks": 19241,
-   "language": "Python",
-   "topics": [
-    "cli",
-    "downloader",
-    "python",
-    "sponsorblock",
-    "youtube-dl",
-    "youtube-downloader",
-    "yt-dlp"
-   ],
-   "license": "Unlicense",
-   "archived": false,
-   "pushed_at": "2026-12-18T23:20:38Z",
-   "created_at": "2020-10-26T04:22:55Z",
-   "has_releases": true,
-   "utility_score": 66,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 0.0,
-    "popularity": 10.0
-   },
-   "unverified": false,
-   "sources": [
-    "topic:cli"
-   ],
-   "category": "命令行工具",
-   "one_liner": "A feature-rich command-line audio/video downloader",
-   "who_needs_it": [
-    "终端用户",
-    "开发者"
-   ],
-   "ai_summary": false
-  },
-  {
    "rank": 53,
    "rank_change": "NEW",
    "rank_delta": null,
-   "full_name": "sherwinvishesh/Intelligent-Model-Router",
-   "owner": "sherwinvishesh",
-   "name": "Intelligent-Model-Router",
-   "html_url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
-   "description": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
-   "stars": 968,
-   "forks": 156,
+   "full_name": "51bodila/all-uncensored-ai",
+   "owner": "51bodila",
+   "name": "all-uncensored-ai",
+   "html_url": "https://github.com/51bodila/all-uncensored-ai",
+   "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "stars": 8006,
+   "forks": 857,
    "language": "Python",
    "topics": [
-    "ai",
-    "ai-agents",
-    "anthropic",
-    "claude",
-    "claude-code",
-    "cost-optimization",
-    "developer-tools",
+    "abliterated",
+    "cli",
+    "gguf",
     "llm",
-    "llm-router",
-    "llmops",
-    "model-routing",
-    "modernbert",
-    "openai",
-    "prompt-classification",
-    "python"
+    "local-ai",
+    "local-llm",
+    "offline-ai",
+    "ollama",
+    "privacy",
+    "python",
+    "self-hosted",
+    "uncensored",
+    "uncensored-ai"
    ],
-   "license": "Apache-2.0",
+   "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-15T22:07:07Z",
-   "created_at": "2026-11-25T20:49:21Z",
-   "has_releases": true,
+   "pushed_at": "2026-12-18T20:22:39Z",
+   "created_at": "2026-12-10T16:25:28Z",
+   "has_releases": false,
    "utility_score": 71,
    "score_detail": {
     "activity": 25,
     "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 18.1,
-    "popularity": 6.0
+    "release": 0,
+    "docker": 9,
+    "cli": 9,
+    "growth": 24.8,
+    "popularity": 7.8,
+    "unverified": -15
    },
-   "unverified": false,
+   "unverified": true,
+   "streak": 0,
    "sources": [
-    "topic:developer-tools"
+    "topic:cli",
+    "topic:self-hosted"
    ],
    "category": "AI效率",
-   "one_liner": "Stop paying top-model prices for easy prompts. A free, open-source router scores…",
+   "one_liner": "Your own uncensored AI on your computer or phone. One command checks your device…",
    "who_needs_it": [
     "AI 爱好者",
     "效率党"
@@ -3539,6 +3625,69 @@
   },
   {
    "rank": 54,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "n8n-io/n8n",
+   "owner": "n8n-io",
+   "name": "n8n",
+   "html_url": "https://github.com/n8n-io/n8n",
+   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+   "stars": 214623,
+   "forks": 61899,
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "apis",
+    "automation",
+    "cli",
+    "data-flow",
+    "development",
+    "integration-framework",
+    "integrations",
+    "ipaas",
+    "low-code",
+    "low-code-platform",
+    "mcp",
+    "mcp-client",
+    "mcp-server",
+    "n8n",
+    "no-code",
+    "self-hosted",
+    "typescript",
+    "workflow",
+    "workflow-automation"
+   ],
+   "license": "NOASSERTION",
+   "archived": false,
+   "pushed_at": "2026-12-19T05:44:11Z",
+   "created_at": "2019-06-22T09:24:21Z",
+   "has_releases": true,
+   "utility_score": 70,
+   "score_detail": {
+    "activity": 25,
+    "license": 5,
+    "release": 12,
+    "docker": 9,
+    "cli": 9,
+    "growth": 0.0,
+    "popularity": 10.0
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:cli",
+    "topic:self-hosted"
+   ],
+   "category": "AI效率",
+   "one_liner": "Fair-code workflow automation platform with native AI capabilities. Combine visu…",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 55,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "langgenius/dify",
@@ -3587,6 +3736,7 @@
     "popularity": 10.0
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:python"
    ],
@@ -3599,7 +3749,7 @@
    "ai_summary": false
   },
   {
-   "rank": 55,
+   "rank": 56,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "garrytan/gstack",
@@ -3607,7 +3757,7 @@
    "name": "gstack",
    "html_url": "https://github.com/garrytan/gstack",
    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-   "stars": 144906,
+   "stars": 144907,
    "stars_period": 224,
    "forks": 21475,
    "language": "TypeScript",
@@ -3634,6 +3784,7 @@
     "popularity": 10.0
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:typescript"
    ],
@@ -3646,7 +3797,7 @@
    "ai_summary": false
   },
   {
-   "rank": 56,
+   "rank": 57,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "Kilo-Org/kilocode",
@@ -3688,6 +3839,7 @@
     "popularity": 8.9
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:typescript"
    ],
@@ -3700,7 +3852,69 @@
    "ai_summary": false
   },
   {
-   "rank": 57,
+   "rank": 58,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "Graphify-Labs/graphify",
+   "owner": "Graphify-Labs",
+   "name": "graphify",
+   "html_url": "https://github.com/Graphify-Labs/graphify",
+   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+   "stars": 162542,
+   "forks": 15710,
+   "language": "Python",
+   "topics": [
+    "ai-agents",
+    "antigravity",
+    "ast",
+    "claude-code",
+    "code-analysis",
+    "code-search",
+    "codex",
+    "cursor",
+    "developer-tools",
+    "gemini",
+    "graphify",
+    "graphrag",
+    "knowledge-graph",
+    "leiden",
+    "llm",
+    "mcp",
+    "openclaw",
+    "rag",
+    "skills",
+    "tree-sitter"
+   ],
+   "license": "Apache-2.0",
+   "archived": false,
+   "pushed_at": "2026-12-18T09:30:57Z",
+   "created_at": "2026-04-03T15:49:07Z",
+   "has_releases": true,
+   "utility_score": 68,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 2.4,
+    "popularity": 10.0
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:developer-tools"
+   ],
+   "category": "AI效率",
+   "one_liner": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryab…",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 59,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "shanraisshan/claude-code-best-practice",
@@ -3708,7 +3922,7 @@
    "name": "claude-code-best-practice",
    "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-   "stars": 73791,
+   "stars": 73795,
    "stars_period": 1184,
    "forks": 7156,
    "language": "HTML",
@@ -3750,6 +3964,7 @@
     "popularity": 9.7
    },
    "unverified": false,
+   "streak": 1,
    "sources": [
     "trending"
    ],
@@ -3762,7 +3977,7 @@
    "ai_summary": false
   },
   {
-   "rank": 58,
+   "rank": 60,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "trycua/cua",
@@ -3796,7 +4011,7 @@
    ],
    "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-19T07:39:58Z",
+   "pushed_at": "2026-12-19T07:46:28Z",
    "created_at": "2025-01-31T15:02:49Z",
    "has_releases": true,
    "utility_score": 68,
@@ -3810,6 +4025,7 @@
     "popularity": 9.1
    },
    "unverified": false,
+   "streak": 0,
    "sources": [
     "trending:rust"
    ],
@@ -3820,17 +4036,308 @@
     "效率党"
    ],
    "ai_summary": false
+  }
+ ],
+ "weekly": [
+  {
+   "rank": 1,
+   "full_name": "mattpocock/skills",
+   "owner": "mattpocock",
+   "name": "skills",
+   "html_url": "https://github.com/mattpocock/skills",
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "stars": 352344,
+   "stars_period": 1243,
+   "forks": 29882,
+   "language": "Shell",
+   "topics": [],
+   "license": "MIT",
+   "utility_score": 74,
+   "unverified": false,
+   "days_on_board": 1,
+   "best_rank": 1,
+   "category": "AI效率",
+   "one_liner": "Skills for Real Engineers. Straight from my .agents directory.",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
   },
   {
-   "rank": 59,
-   "rank_change": "NEW",
-   "rank_delta": null,
+   "rank": 2,
+   "full_name": "shanraisshan/claude-code-best-practice",
+   "owner": "shanraisshan",
+   "name": "claude-code-best-practice",
+   "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "stars": 73795,
+   "stars_period": 1184,
+   "forks": 7156,
+   "language": "HTML",
+   "topics": [
+    "agentic-ai",
+    "agentic-coding",
+    "agentic-engineering",
+    "agentic-workflow",
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "best-practices",
+    "boris",
+    "claude",
+    "claude-ai",
+    "claude-code",
+    "claude-code-agents",
+    "claude-code-best-practices",
+    "claude-code-commands",
+    "claude-code-skills",
+    "context-engineering",
+    "pakistan",
+    "pakistani-developer",
+    "vibe-coding"
+   ],
+   "license": "MIT",
+   "utility_score": 68,
+   "unverified": false,
+   "days_on_board": 1,
+   "best_rank": 7,
+   "category": "AI效率",
+   "one_liner": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 3,
+   "full_name": "openai/plugins",
+   "owner": "openai",
+   "name": "plugins",
+   "html_url": "https://github.com/openai/plugins",
+   "description": "OpenAI Plugins",
+   "stars": 12122,
+   "stars_period": 1136,
+   "forks": 1422,
+   "language": "JavaScript",
+   "topics": [],
+   "license": null,
+   "utility_score": 58,
+   "unverified": false,
+   "days_on_board": 1,
+   "best_rank": 3,
+   "category": "AI效率",
+   "one_liner": "OpenAI Plugins",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 4,
+   "full_name": "commaai/openpilot",
+   "owner": "commaai",
+   "name": "openpilot",
+   "html_url": "https://github.com/commaai/openpilot",
+   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "stars": 65934,
+   "stars_period": 719,
+   "forks": 11627,
+   "language": "Python",
+   "topics": [
+    "advanced-driver-assistance-systems",
+    "driver-assistance-systems",
+    "robotics"
+   ],
+   "license": "MIT",
+   "utility_score": 76,
+   "unverified": false,
+   "days_on_board": 1,
+   "best_rank": 6,
+   "category": "其他",
+   "one_liner": "openpilot is an operating system for robotics. Currently, it upgrades the driver…",
+   "who_needs_it": [
+    "开发者"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 5,
+   "full_name": "google-gemini/gemini-skills",
+   "owner": "google-gemini",
+   "name": "gemini-skills",
+   "html_url": "https://github.com/google-gemini/gemini-skills",
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
+   "stars": 6708,
+   "stars_period": 718,
+   "forks": 685,
+   "language": "Python",
+   "topics": [
+    "gemini",
+    "gemini-api",
+    "skills"
+   ],
+   "license": "Apache-2.0",
+   "utility_score": 67,
+   "unverified": false,
+   "days_on_board": 1,
+   "best_rank": 5,
+   "category": "开发工具",
+   "one_liner": "Skills for the Gemini API, SDK and model/agent interactions",
+   "who_needs_it": [
+    "开发者"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 6,
+   "full_name": "obra/superpowers",
+   "owner": "obra",
+   "name": "superpowers",
+   "html_url": "https://github.com/obra/superpowers",
+   "description": "An agentic skills framework & software development methodology that works.",
+   "stars": 340569,
+   "stars_period": 712,
+   "forks": 30313,
+   "language": "Shell",
+   "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills",
+    "subagent-driven-development",
+    "superpowers"
+   ],
+   "license": "MIT",
+   "utility_score": 72,
+   "unverified": false,
+   "days_on_board": 1,
+   "best_rank": 8,
+   "category": "AI效率",
+   "one_liner": "An agentic skills framework & software development methodology that works.",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 7,
+   "full_name": "Leonxlnx/cinetic",
+   "owner": "Leonxlnx",
+   "name": "cinetic",
+   "html_url": "https://github.com/Leonxlnx/cinetic",
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "stars": 4362,
+   "stars_period": 677,
+   "forks": 292,
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "license": "MIT",
+   "utility_score": 78,
+   "unverified": false,
+   "days_on_board": 1,
+   "best_rank": 2,
+   "category": "AI效率",
+   "one_liner": "Cinematic launch films and motion design from code, directed by your coding agen…",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 8,
+   "full_name": "aquasecurity/trivy",
+   "owner": "aquasecurity",
+   "name": "trivy",
+   "html_url": "https://github.com/aquasecurity/trivy",
+   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "stars": 41166,
+   "stars_period": 323,
+   "forks": 1093,
+   "language": "Go",
+   "topics": [
+    "containers",
+    "devsecops",
+    "docker",
+    "go",
+    "golang",
+    "hacktoberfest",
+    "iac",
+    "infrastructure-as-code",
+    "kubernetes",
+    "misconfiguration",
+    "security",
+    "security-tools",
+    "vulnerability",
+    "vulnerability-detection",
+    "vulnerability-scanners"
+   ],
+   "license": "Apache-2.0",
+   "utility_score": 82,
+   "unverified": false,
+   "days_on_board": 1,
+   "best_rank": 11,
+   "category": "运维部署",
+   "one_liner": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes…",
+   "who_needs_it": [
+    "运维",
+    "后端开发"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 9,
+   "full_name": "unitycatalog/unitycatalog",
+   "owner": "unitycatalog",
+   "name": "unitycatalog",
+   "html_url": "https://github.com/unitycatalog/unitycatalog",
+   "description": "Open, Multi-modal Catalog for Data & AI",
+   "stars": 4125,
+   "stars_period": 68,
+   "forks": 762,
+   "language": "Java",
+   "topics": [
+    "apache-iceberg",
+    "apache-spark",
+    "catalog-managed-tables",
+    "delta-lake",
+    "iceberg-rest-catalog",
+    "unity-catalog"
+   ],
+   "license": "Apache-2.0",
+   "utility_score": 72,
+   "unverified": false,
+   "days_on_board": 1,
+   "best_rank": 9,
+   "category": "AI效率",
+   "one_liner": "Open, Multi-modal Catalog for Data & AI",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 10,
    "full_name": "NVIDIA/physicsnemo",
    "owner": "NVIDIA",
    "name": "physicsnemo",
    "html_url": "https://github.com/NVIDIA/physicsnemo",
    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-   "stars": 3892,
+   "stars": 3893,
    "stars_period": 38,
    "forks": 896,
    "language": "Python",
@@ -3850,25 +4357,10 @@
     "weather"
    ],
    "license": "Apache-2.0",
-   "archived": false,
-   "pushed_at": "2026-12-19T01:01:53Z",
-   "created_at": "2023-01-26T20:34:45Z",
-   "has_releases": true,
    "utility_score": 67,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 12.8,
-    "popularity": 7.2
-   },
    "unverified": false,
-   "sources": [
-    "trending",
-    "trending:python"
-   ],
+   "days_on_board": 1,
+   "best_rank": 13,
    "category": "AI效率",
    "one_liner": "PhysicsNeMo is an open-source framework for researching, implementing, training,…",
    "who_needs_it": [
@@ -3878,65 +4370,102 @@
    "ai_summary": false
   },
   {
-   "rank": 60,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "Graphify-Labs/graphify",
-   "owner": "Graphify-Labs",
-   "name": "graphify",
-   "html_url": "https://github.com/Graphify-Labs/graphify",
-   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-   "stars": 162540,
-   "forks": 15710,
+   "rank": 11,
+   "full_name": "php/php-src",
+   "owner": "php",
+   "name": "php-src",
+   "html_url": "https://github.com/php/php-src",
+   "description": "The PHP Interpreter",
+   "stars": 42009,
+   "stars_period": 24,
+   "forks": 8566,
+   "language": "C",
+   "topics": [],
+   "license": "BSD-3-Clause",
+   "utility_score": 64,
+   "unverified": false,
+   "days_on_board": 1,
+   "best_rank": 4,
+   "category": "其他",
+   "one_liner": "The PHP Interpreter",
+   "who_needs_it": [
+    "开发者"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 12,
+   "full_name": "fastrepl/anarlog",
+   "owner": "fastrepl",
+   "name": "anarlog",
+   "html_url": "https://github.com/fastrepl/anarlog",
+   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "stars": 10715,
+   "stars_period": 24,
+   "forks": 890,
+   "language": "Rust",
+   "topics": [
+    "ai-notetaker",
+    "byok",
+    "gpui",
+    "local-first",
+    "mcp",
+    "meeting-notes",
+    "notetaking",
+    "open-source",
+    "privacy",
+    "rust",
+    "sqlite",
+    "typescript",
+    "whisper"
+   ],
+   "license": "MIT",
+   "utility_score": 63,
+   "unverified": false,
+   "days_on_board": 1,
+   "best_rank": 10,
+   "category": "AI效率",
+   "one_liner": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite…",
+   "who_needs_it": [
+    "AI 爱好者",
+    "效率党"
+   ],
+   "ai_summary": false
+  },
+  {
+   "rank": 13,
+   "full_name": "vllm-project/vllm-ascend",
+   "owner": "vllm-project",
+   "name": "vllm-ascend",
+   "html_url": "https://github.com/vllm-project/vllm-ascend",
+   "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+   "stars": 3530,
+   "stars_period": 22,
+   "forks": 3083,
    "language": "Python",
    "topics": [
-    "ai-agents",
-    "antigravity",
-    "ast",
-    "claude-code",
-    "code-analysis",
-    "code-search",
-    "codex",
-    "cursor",
-    "developer-tools",
-    "gemini",
-    "graphify",
-    "graphrag",
-    "knowledge-graph",
-    "leiden",
+    "inference",
     "llm",
-    "mcp",
-    "openclaw",
-    "rag",
-    "skills",
-    "tree-sitter"
+    "llm-serving",
+    "llmops",
+    "mlops",
+    "model-serving",
+    "transformer",
+    "vllm"
    ],
    "license": "Apache-2.0",
-   "archived": false,
-   "pushed_at": "2026-12-18T09:30:57Z",
-   "created_at": "2026-04-03T15:49:07Z",
-   "has_releases": true,
-   "utility_score": 66,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 0.0,
-    "popularity": 10.0
-   },
+   "utility_score": 64,
    "unverified": false,
-   "sources": [
-    "topic:developer-tools"
-   ],
+   "days_on_board": 1,
+   "best_rank": 12,
    "category": "AI效率",
-   "one_liner": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryab…",
+   "one_liner": "Community maintained hardware plugin for vLLM on Huawei Ascend",
    "who_needs_it": [
     "AI 爱好者",
     "效率党"
    ],
    "ai_summary": false
   }
- ]
+ ],
+ "history_days": 1
 }
