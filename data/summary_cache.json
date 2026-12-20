@@ -1,4 +1,20 @@
 {
+ "0x4m4/hexstrike-ai": {
+  "category": "安全",
+  "fp": "ec8bf8d7b0",
+  "intro": "HexStrike AI MCP Agents是一个高级MCP服务器，允许AI代理（如Claude、GPT、Copilot等）自主运行150+网络安全工具，用于自动化渗透测试、漏洞发现和安全研究。",
+  "one_liner": "自动化网络安全测试",
+  "uses": [
+   "渗透测试",
+   "漏洞发现",
+   "安全研究"
+  ],
+  "who_needs_it": [
+   "网络安全",
+   "渗透测试",
+   "安全研究"
+  ]
+ },
  "51bodila/all-uncensored-ai": {
   "category": "AI效率",
   "fp": "59e03a7755",
@@ -27,6 +43,22 @@
    "开发者"
   ]
  },
+ "AienTech/dossier": {
+  "category": "开发工具",
+  "fp": "4d8c01dbb8",
+  "intro": "Dossier 是一个自托管的求职和简历构建应用，根据你的个人资料自动生成定制的简历和求职信。",
+  "one_liner": "自托管简历和求职管理",
+  "uses": [
+   "生成定制简历",
+   "跟踪求职进度",
+   "保护个人隐私"
+  ],
+  "who_needs_it": [
+   "求职者",
+   "自由职业者",
+   "HR 专业人士"
+  ]
+ },
  "AlexxIT/go2rtc": {
   "category": "自托管",
   "fp": "c6ef4c5b8f",
@@ -40,6 +72,70 @@
   "who_needs_it": [
    "智能家居玩家",
    "监控"
+  ]
+ },
+ "Anil-matcha/open-skydive": {
+  "category": "命令行工具",
+  "fp": "a61409ec23",
+  "intro": "Open Skydive 是一个开源的语音和屏幕代理工具，你可以通过语音指令控制 Mac 完成各种任务，支持多种 AI 模型。",
+  "one_liner": "通过语音控制 Mac 自动化操作",
+  "uses": [
+   "语音控制电脑",
+   "自动化日常任务",
+   "远程操作设备"
+  ],
+  "who_needs_it": [
+   "Mac 用户",
+   "开发者",
+   "远程工作者"
+  ]
+ },
+ "Armur-Ai/Pentest-Swarm-AI": {
+  "category": "安全",
+  "fp": "bc83735b3e",
+  "intro": "Pentest Swarm AI 是一个开源的 AI 渗透测试工具，能自动扫描、利用和报告 Web 应用和 API 的漏洞，支持多种 AI 模型。",
+  "one_liner": "AI 自动化渗透测试工具",
+  "uses": [
+   "自动化漏洞扫描",
+   "测试应用安全",
+   "进行渗透测试"
+  ],
+  "who_needs_it": [
+   "安全专家",
+   "渗透测试员",
+   "开发者"
+  ]
+ },
+ "CloakHQ/CloakBrowser": {
+  "category": "网络调试",
+  "fp": "98de4d60b7",
+  "intro": "CloakBrowser 是一个通过C++源级指纹修改的Chromium浏览器，能通过所有机器人检测测试。它是Playwright/Puppeteer的替代品，支持Python和JavaScript。",
+  "one_liner": "通过指纹修改绕过检测",
+  "uses": [
+   "自动化测试",
+   "绕过网站限制",
+   "反检测浏览器"
+  ],
+  "who_needs_it": [
+   "测试工程师",
+   "开发者",
+   "网络安全专家"
+  ]
+ },
+ "CodebuffAI/freebuff": {
+  "category": "AI效率",
+  "fp": "63e3f67f2a",
+  "intro": "Codebuff 是一个开源 AI 编码助手，通过自然语言指令编辑代码库。Freebuff 是其免费、广告支持版本，无需订阅、无需配置。",
+  "one_liner": "免费无限 AI 编码代理，支持桌面、终端和浏览器",
+  "uses": [
+   "自然语言编辑代码",
+   "支持全栈应用部署",
+   "AI 代理辅助开发"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI 编码代理用户",
+   "寻求高效编码工具"
   ]
  },
  "CybeDefend/cybedefend": {
@@ -72,18 +168,34 @@
  },
  "Ebony-Vinyl/dsh-our-free-model": {
   "category": "AI效率",
-  "fp": "e31b6d1819",
-  "intro": "Our Free Model (OFM) 是一个本地AI模型网关，可以接入DeepSeek、Kimi、GLM、Qwen等免费或自有账号的AI模型，提供插件、独立服务、桌面端和扩展市场，支持OpenAI兼容接口、多账号管理、智能路由、用量统计和自更新。",
-  "one_liner": "本地接入多种AI模型，统一管理使用",
+  "fp": "00f6de0299",
+  "intro": "Our Free Model (OFM) 是一个本地 AI 路由网关，让你免费使用 Kimi 3.1 Pro、DeepSeek v4.1 等前沿模型，支持多账号管理和模型选择。",
+  "one_liner": "免费使用前沿 AI 模型",
   "uses": [
-   "统一管理多个AI账号",
-   "本地运行AI模型，保护隐私",
-   "扩展市场选择更多工具"
+   "免费使用 AI 模型",
+   "本地 AI 路由",
+   "多账号管理"
   ],
   "who_needs_it": [
-   "AI爱好者",
+   "AI 爱好者",
    "开发者",
    "研究人员"
+  ]
+ },
+ "FortoGraphy/prism-download-manager": {
+  "category": "数据处理",
+  "fp": "0dfa33dcb2",
+  "intro": "Prism 是一个免费、开源的下载管理器，支持 Windows、macOS 和 Linux，提供高达 32 个并行连接，支持浏览器集成、视频和 MP3 下载、种子下载和崩溃安全恢复。",
+  "one_liner": "跨平台开源下载管理器，支持视频和 MP3 下载",
+  "uses": [
+   "加速文件下载",
+   "浏览器集成下载",
+   "支持种子下载"
+  ],
+  "who_needs_it": [
+   "下载爱好者",
+   "跨平台用户",
+   "寻求高效下载工具"
   ]
  },
  "Graphify-Labs/graphify": {
@@ -101,6 +213,22 @@
    "研究者"
   ]
  },
+ "HKUDS/Vibe-Trading": {
+  "category": "AI效率",
+  "fp": "f85ad7ad59",
+  "intro": "Vibe-Trading 是一个 AI 交易代理，通过算法和回测功能，帮助你进行交易决策，提升交易效率。",
+  "one_liner": "个人交易智能代理",
+  "uses": [
+   "自动化交易",
+   "回测交易策略",
+   "分析市场数据"
+  ],
+  "who_needs_it": [
+   "交易者",
+   "量化分析师",
+   "金融科技爱好者"
+  ]
+ },
  "Henglie/Evihcra": {
   "category": "文档转换",
   "fp": "9f4ab0b5a6",
@@ -115,6 +243,54 @@
    "好奇尝鲜"
   ]
  },
+ "HiveForensics-AI/knolo-core": {
+  "category": "AI效率",
+  "fp": "59dce718b3",
+  "intro": "Knolo是一个开放框架，AI代理使用它来共享知识。它将知识打包成可移植、可验证的知识图像，支持本地优先、确定性搜索，无需向量数据库。",
+  "one_liner": "实现AI代理之间的知识共享",
+  "uses": [
+   "知识管理",
+   "AI代理协作",
+   "证据追踪"
+  ],
+  "who_needs_it": [
+   "AI开发",
+   "知识管理",
+   "安全研究"
+  ]
+ },
+ "HuskerMinion/techo5": {
+  "category": "其他",
+  "fp": "549ea3fbf1",
+  "intro": "TECHO5 是 Echo Show 5、Echo Spot 等设备的开源固件，使用 Alpine Linux 替代 Android，提供 Home Assistant 集成和本地唤醒词功能。",
+  "one_liner": "Echo Show 5 开源固件",
+  "uses": [
+   "Echo Show 5 自定义",
+   "Home Assistant 集成",
+   "本地语音控制"
+  ],
+  "who_needs_it": [
+   "智能家居爱好者",
+   "开发者",
+   "Android 替代"
+  ]
+ },
+ "HyunSeob/droidpod": {
+  "category": "AI效率",
+  "fp": "c13e8b78f7",
+  "intro": "DroidPod 让你的 AI 代理拥有一个真实的手机。只需一个 APK，无需 PC 或 Root，将闲置的安卓手机变成远程 MCP 服务器。",
+  "one_liner": "将闲置安卓手机变成远程 MCP 服务器",
+  "uses": [
+   "远程控制安卓应用",
+   "读取手机屏幕和通知",
+   "与 AI 代理互动"
+  ],
+  "who_needs_it": [
+   "AI 代理开发者",
+   "安卓爱好者",
+   "远程自动化用户"
+  ]
+ },
  "INK-Q/agy-fast": {
   "category": "AI效率",
   "fp": "5bfc322001",
@@ -126,6 +302,38 @@
   ],
   "who_needs_it": [
    "Antigravity 用户"
+  ]
+ },
+ "JJordan0C/owlr-ai": {
+  "category": "开发工具",
+  "fp": "0c498f9fd7",
+  "intro": "在VS Code中实时观看Claude Code和Codex编辑代码，每处编辑都会被重放，每个提示一组。",
+  "one_liner": "AI代码编辑助手",
+  "uses": [
+   "实时代码编辑",
+   "AI代码生成",
+   "代码导航"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI研究员",
+   "软件工程师"
+  ]
+ },
+ "JuliusBrussee/caveman": {
+  "category": "AI效率",
+  "fp": "cc42dd6403",
+  "intro": "Caveman 是一个AI代理工具，通过减少token使用，提供更高效、更便宜的编码和操作任务。它支持多种AI模型，降低成本并提高效率。",
+  "one_liner": "AI代理说得更少",
+  "uses": [
+   "AI编码辅助",
+   "减少API成本",
+   "提高任务效率"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI爱好者",
+   "企业用户"
   ]
  },
  "Kilo-Org/kilocode": {
@@ -198,6 +406,22 @@
   "who_needs_it": [
    "AI 运维",
    "平台团队"
+  ]
+ },
+ "QuantumNous/new-api": {
+  "category": "AI效率",
+  "fp": "ea5d955563",
+  "intro": "开源AI网关，自托管LLM网关，支持OpenAI、Claude和Gemini兼容API，模型路由，访问控制，使用跟踪和成本核算。",
+  "one_liner": "AI模型管理调度",
+  "uses": [
+   "管理多个AI模型",
+   "监控API使用情况",
+   "控制AI服务访问"
+  ],
+  "who_needs_it": [
+   "AI开发者",
+   "研究人员",
+   "企业用户"
   ]
  },
  "Rover1218/PixelPerch": {
@@ -298,6 +522,22 @@
    "开发者"
   ]
  },
+ "antirez/ds4": {
+  "category": "开发工具",
+  "fp": "18f8465e33",
+  "intro": "DwarfStar是一个为消费级硬件优化的原生推理引擎，支持DeepSeek V4 Flash、Mistral 5 Nano和Flash等大型语言模型，可在Metal、CUDA和ROCm上运行。",
+  "one_liner": "在消费级硬件上运行大型语言模型",
+  "uses": [
+   "快速文本推理",
+   "图像生成",
+   "本地模型运行"
+  ],
+  "who_needs_it": [
+   "AI开发",
+   "高性能计算",
+   "模型优化"
+  ]
+ },
  "aquasecurity/trivy": {
   "category": "安全",
   "fp": "ba9b91d6b2",
@@ -358,6 +598,38 @@
    "Telegram 重度用户"
   ]
  },
+ "betterleaks/betterleaks": {
+  "category": "安全",
+  "fp": "53b8cf8507",
+  "intro": "Betterleaks 是一个强大的密钥扫描工具，能帮你找到各种环境中的泄露敏感信息，支持自定义规则和配置。",
+  "one_liner": "查找泄露的敏感信息",
+  "uses": [
+   "扫描代码库",
+   "检测泄露凭证",
+   "增强应用安全"
+  ],
+  "who_needs_it": [
+   "安全研究员",
+   "开发者",
+   "运维团队"
+  ]
+ },
+ "chu0119/Pojun": {
+  "category": "安全",
+  "fp": "270ad1e895",
+  "intro": "AI自主渗透测试平台，多Agent自主推进，漏洞情报运营，后渗透与C2，全程证据留痕。",
+  "one_liner": "AI自主渗透测试",
+  "uses": [
+   "自动化渗透测试",
+   "漏洞情报管理",
+   "生成漏洞报告"
+  ],
+  "who_needs_it": [
+   "安全研究员",
+   "渗透测试员",
+   "红队成员"
+  ]
+ },
  "commaai/openpilot": {
   "category": "其他",
   "fp": "8371b9bb43",
@@ -399,6 +671,22 @@
    "重度AI编程用户"
   ]
  },
+ "degenview/degenview": {
+  "category": "数据处理",
+  "fp": "cb9907f035",
+  "intro": "DegenView 是一个开源交易图表工具，支持加密货币、股票、预测市场和 CoinMarketCap 指数，提供本地 Pine Script 引擎。",
+  "one_liner": "开源交易图表工具",
+  "uses": [
+   "加密货币交易",
+   "股票分析",
+   "预测市场监控"
+  ],
+  "who_needs_it": [
+   "交易者",
+   "投资者",
+   "数据分析师"
+  ]
+ },
  "digitalsamba/agent-video-toolkit": {
   "category": "AI效率",
   "fp": "42bf5a0fab",
@@ -426,6 +714,22 @@
   "who_needs_it": [
    "AI订阅用户",
    "独立开发者"
+  ]
+ },
+ "eugenioenko/ttt": {
+  "category": "开发工具",
+  "fp": "7be8f19c27",
+  "intro": "TTT Editor 是一个终端文本工具，提供类似 GUI 的 TUI 体验，是 VS Code、Zed 和 Sublime 的真实替代品，运行在终端中。",
+  "one_liner": "终端中的 TUI 代码编辑器，替代 VS Code",
+  "uses": [
+   "在终端中编写和编辑代码",
+   "零配置使用",
+   "集成 Git 功能"
+  ],
+  "who_needs_it": [
+   "终端用户",
+   "Go 开发者",
+   "寻求高效编码工具"
   ]
  },
  "fastrepl/anarlog": {
@@ -473,6 +777,22 @@
    "运营人员"
   ]
  },
+ "go-vikunja/vikunja": {
+  "category": "自托管",
+  "fp": "b9381f8f94",
+  "intro": "Vikunja 是一个自托管的任务管理器，让你完全拥有自己的数据。它功能全面，支持团队协作，还提供专业版增加更多功能。",
+  "one_liner": "个人拥有的任务管理器",
+  "uses": [
+   "个人任务管理",
+   "团队项目协作",
+   "自托管私有云"
+  ],
+  "who_needs_it": [
+   "个人用户",
+   "团队",
+   "自托管爱好者"
+  ]
+ },
  "gofiber/fiber": {
   "category": "开发工具",
   "fp": "1f6352ac41",
@@ -498,6 +818,22 @@
   ],
   "who_needs_it": [
    "用 Gemini 的开发者"
+  ]
+ },
+ "google/GNM": {
+  "category": "开发工具",
+  "fp": "d0079f2da1",
+  "intro": "GNM是一个参数化人类模型和感知堆栈的开源生态系统，以GNM Head为起点。它用于创建逼真的3D人类模型，广泛应用于计算机视觉、计算机图形和生成式AI领域。",
+  "one_liner": "提供高精度3D人类模型",
+  "uses": [
+   "构建数字人",
+   "人类姿态估计",
+   "面部表情分析"
+  ],
+  "who_needs_it": [
+   "3D建模",
+   "计算机视觉",
+   "AI研究"
   ]
  },
  "grapedjuice/ytm-rs": {
@@ -528,6 +864,22 @@
    "桌面美化"
   ]
  },
+ "hoppscotch/hoppscotch": {
+  "category": "开发工具",
+  "fp": "de60e0d14d",
+  "intro": "Hoppscotch 是一个开源 API 开发生态系统，提供离线、本地和云端 API 测试和开发功能，是 Postman 和 Insomnia 的替代品。",
+  "one_liner": "开源 API 开发工具",
+  "uses": [
+   "API 测试",
+   "API 设计",
+   "开发者协作"
+  ],
+  "who_needs_it": [
+   "后端开发",
+   "API 开发者",
+   "测试工程师"
+  ]
+ },
  "hyscaler/HyScribe": {
   "category": "自托管",
   "fp": "c03d9a4657",
@@ -540,6 +892,22 @@
   "who_needs_it": [
    "站长",
    "运维"
+  ]
+ },
+ "immich-app/immich": {
+  "category": "数据处理",
+  "fp": "a05f6b4e1d",
+  "intro": "Immich 是一个高性能的自托管照片和视频管理解决方案，提供备份、同步和访问功能，保护你的珍贵回忆。",
+  "one_liner": "自托管照片和视频管理",
+  "uses": [
+   "备份照片和视频",
+   "自托管媒体库",
+   "多用户访问"
+  ],
+  "who_needs_it": [
+   "摄影爱好者",
+   "NAS 用户",
+   "家庭用户"
   ]
  },
  "itsthecsguy/ratchet": {
@@ -570,6 +938,22 @@
    "Kubernetes",
    "运维工程师",
    "云原生开发者"
+  ]
+ },
+ "krishnassh/gophertube": {
+  "category": "命令行工具",
+  "fp": "846e421727",
+  "intro": "GopherTube 是一个现代终端用户界面，用于搜索和观看 YouTube 视频，使用 mpv 和 chafa 技术。",
+  "one_liner": "终端 YouTube 客户端",
+  "uses": [
+   "终端搜索 YouTube",
+   "观看视频",
+   "无 API 密钥"
+  ],
+  "who_needs_it": [
+   "命令行用户",
+   "开发者",
+   "科技爱好者"
   ]
  },
  "langgenius/dify": {
@@ -628,6 +1012,22 @@
   ],
   "who_needs_it": [
    "智能家居玩家"
+  ]
+ },
+ "meshery/meshery": {
+  "category": "运维部署",
+  "fp": "197e7f192a",
+  "intro": "Meshery 是一个云原生管理平台，支持 Kubernetes 基础设施和应用程序的设计和管理，支持多云环境，提供可视化和协作的 GitOps 功能。",
+  "one_liner": "云原生管理平台",
+  "uses": [
+   "管理 Kubernetes 集群",
+   "多云环境部署",
+   "GitOps 协作"
+  ],
+  "who_needs_it": [
+   "运维工程师",
+   "云原生开发者",
+   "DevOps"
   ]
  },
  "mingzi206-gh/GemBridge": {
@@ -735,6 +1135,22 @@
    "插件开发者"
   ]
  },
+ "pascalorg/editor": {
+  "category": "开发工具",
+  "fp": "11d000ccb4",
+  "intro": "开源3D建筑软件，支持AECO、扫描到BIM，Agent友好，浏览器优先，MCP，CLI。",
+  "one_liner": "开源3D建筑编辑器",
+  "uses": [
+   "3D建筑设计",
+   "扫描数据转换",
+   "AI Agent集成"
+  ],
+  "who_needs_it": [
+   "建筑师",
+   "工程师",
+   "设计师"
+  ]
+ },
  "pbakaus/impeccable": {
   "category": "前端UI",
   "fp": "ebcb3bf0b4",
@@ -777,6 +1193,38 @@
    "想用AI代办的人"
   ]
  },
+ "rustyardorg/rustyard": {
+  "category": "开发工具",
+  "fp": "3504a3f61c",
+  "intro": "Rustyard 是一个免费、开源的应用商店和包管理器，专为 Rust 应用设计。它包含一个 MCP 服务器，用于 AI 代理，提供 REST API 和开放注册。",
+  "one_liner": "为 Rust 应用提供开源应用商店和包管理器",
+  "uses": [
+   "查找和安装 Rust 应用",
+   "更新已安装的 Rust 应用",
+   "替代 Mac App Store、Microsoft Store 或 Setapp"
+  ],
+  "who_needs_it": [
+   "Rust 开发者",
+   "寻求跨平台应用",
+   "喜欢开源工具"
+  ]
+ },
+ "seaweedfs/seaweedfs": {
+  "category": "数据处理",
+  "fp": "9b6781b906",
+  "intro": "分布式存储系统，支持对象存储（S3）、文件系统、Iceberg表桶和Lance向量桶，设计用于处理数十亿个文件。",
+  "one_liner": "分布式存储系统",
+  "uses": [
+   "大规模文件存储",
+   "高性能文件访问",
+   "水平扩展"
+  ],
+  "who_needs_it": [
+   "数据工程师",
+   "云存储开发者",
+   "大数据用户"
+  ]
+ },
  "seeARMS/keystone": {
   "category": "自托管",
   "fp": "a693d45189",
@@ -790,6 +1238,22 @@
   "who_needs_it": [
    "UniFi 用户",
    "家庭监控"
+  ]
+ },
+ "seemoo-lab/openhaystack": {
+  "category": "开发工具",
+  "fp": "f623fb7030",
+  "intro": "OpenHaystack 是一个框架，通过 Apple 的 Find My 网络追踪个人蓝牙设备。你可以用它来创建自己的追踪标签，附加到物理对象上，或集成到其他蓝牙设备中。",
+  "one_liner": "追踪个人蓝牙设备",
+  "uses": [
+   "创建个人追踪标签",
+   "集成到蓝牙设备",
+   "无需蜂窝网络追踪"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "科技爱好者",
+   "Mac 用户"
   ]
  },
  "shadcn-ui/ui": {
@@ -849,6 +1313,22 @@
    "小开发团队"
   ]
  },
+ "sickn33/agentic-awesome-skills": {
+  "category": "AI效率",
+  "fp": "16896945c8",
+  "intro": "Agentic Awesome Skills是一个包含3,823+可重用AI代理技能的库，支持Claude Code、Codex、Cursor和Gemini CLI。它帮助开发者轻松集成AI技能，提高开发效率。",
+  "one_liner": "提供可重用的AI代理技能",
+  "uses": [
+   "自动化代码审查",
+   "数据库迁移规划",
+   "网站无障碍性审计"
+  ],
+  "who_needs_it": [
+   "AI开发",
+   "后端开发",
+   "自动化测试"
+  ]
+ },
  "stablyai/orca": {
   "category": "AI效率",
   "fp": "705ad49083",
@@ -877,6 +1357,22 @@
    "普通用户",
    "运维",
    "NAS 玩家"
+  ]
+ },
+ "tobi/qmd": {
+  "category": "命令行工具",
+  "fp": "5431e08e7b",
+  "intro": "QMD 是一个本地文档搜索工具，用于搜索 Markdown 笔记、会议记录、文档和知识库。支持关键词和自然语言搜索，结合 BM25 全文搜索、向量语义搜索和 LLM 重新排序，所有功能都在本地运行。",
+  "one_liner": "本地文档搜索工具",
+  "uses": [
+   "搜索文档和笔记",
+   "知识库搜索",
+   "会议记录搜索"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "研究人员",
+   "学生"
   ]
  },
  "traefik/traefik": {
@@ -951,6 +1447,22 @@
   "who_needs_it": [
    "运维",
    "后端开发"
+  ]
+ },
+ "westpoint-io/mimik": {
+  "category": "开发工具",
+  "fp": "59efe5d27c",
+  "intro": "Mimik 是一个浏览器扩展和桌面应用，能将你的操作步骤转化为带注释截图的指南，无需账号和云服务，完全在本地运行。",
+  "one_liner": "将操作步骤转化为带注释截图的指南",
+  "uses": [
+   "创建操作指南",
+   "记录工作流程",
+   "分享操作步骤"
+  ],
+  "who_needs_it": [
+   "内容创作者",
+   "技术文档编写者",
+   "教育工作者"
   ]
  },
  "yetone/magpie": {
