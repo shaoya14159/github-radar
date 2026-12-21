@@ -169,6 +169,22 @@
    "安全团队"
   ]
  },
+ "DietrichGebert/ponytail": {
+  "category": "AI效率",
+  "fp": "0a977cb7f3",
+  "intro": "Ponytail 是一个工具，让 AI 代理像资深开发者一样思考，生成更简洁、高效的代码。它注重代码质量和安全性，适合需要 AI 生成代码的场景。",
+  "one_liner": "优化 AI 代理代码生成",
+  "uses": [
+   "生成高效代码",
+   "优化 AI 代理逻辑",
+   "提高代码安全性"
+  ],
+  "who_needs_it": [
+   "AI 开发者",
+   "开发者",
+   "研究人员"
+  ]
+ },
  "EL4CTEO/fast-anything": {
   "category": "开发工具",
   "fp": "cd2b3e6014",
@@ -409,6 +425,38 @@
    "仿真工程师"
   ]
  },
+ "OpenHands/OpenHands": {
+  "category": "AI效率",
+  "fp": "270caa459f",
+  "intro": "OpenHands 是一个AI驱动的开发工具，提供自托管开发者控制中心，用于编码代理和自动化。它支持多种AI代理，可以运行在本地、远程和云后端。",
+  "one_liner": "AI驱动开发工具",
+  "uses": [
+   "自动化开发任务",
+   "生成报告",
+   "分解GitHub问题"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI爱好者",
+   "运维"
+  ]
+ },
+ "Panniantong/Agent-Reach": {
+  "category": "AI效率",
+  "fp": "b227ae1105",
+  "intro": "Agent Reach是一款命令行工具，让AI Agent能够搜索和阅读互联网上它通常够不着的平台，如Twitter、Reddit、YouTube、小红书等，无需API费用。",
+  "one_liner": "让AI Agent搜索和阅读互联网上它够不着的平台",
+  "uses": [
+   "为AI Agent提供互联网搜索和阅读能力",
+   "让AI Agent访问需要登录的平台和内容",
+   "获取视频字幕和语音转文字"
+  ],
+  "who_needs_it": [
+   "AI开发者",
+   "数据分析师",
+   "研究人员"
+  ]
+ },
  "Project-HAMi/HAMi": {
   "category": "运维部署",
   "fp": "1e2560ebb0",
@@ -440,6 +488,38 @@
    "企业用户"
   ]
  },
+ "RitOnchain/opentick": {
+  "category": "自托管",
+  "fp": "ee63c0ff6d",
+  "intro": "OpenTick 是一个轻量级、自托管的、开源的 TradingView 替代品，使用 Anthropic 的 Rattle 编写。整个终端 UI 只有 130 KB，30 天的 4 个市场数据大约占用 8 MB 的 RAM，且无任何依赖。提供多种时间框架、指标、绘图工具、价格警报等功能，无需注册或 API 密钥。",
+  "one_liner": "轻量级自托管 TradingView 替代品",
+  "uses": [
+   "自托管图表分析",
+   "终端界面交易",
+   "无依赖数据可视化"
+  ],
+  "who_needs_it": [
+   "交易者",
+   "数据分析师",
+   "自托管用户"
+  ]
+ },
+ "RocketChat/Rocket.Chat": {
+  "category": "命令行工具",
+  "fp": "926658b9d8",
+  "intro": "Rocket.Chat是一个开源、安全的团队协作通讯平台，支持实时对话、文件共享、视频通话等功能，适用于需要高数据保护的组织。",
+  "one_liner": "开源安全团队协作通讯平台",
+  "uses": [
+   "团队实时通讯",
+   "客户或公民沟通",
+   "安全的数据保护"
+  ],
+  "who_needs_it": [
+   "团队协作",
+   "企业通讯",
+   "政府机构"
+  ]
+ },
  "Rover1218/PixelPerch": {
   "category": "其他",
   "fp": "23bc7cbdc5",
@@ -453,6 +533,22 @@
   "who_needs_it": [
    "Windows 用户",
    "桌面美化"
+  ]
+ },
+ "Significant-Gravitas/AutoGPT": {
+  "category": "AI效率",
+  "fp": "d55b639ef1",
+  "intro": "AutoGPT 是一个强大的平台，允许用户创建、部署和管理连续的 AI 代理，自动化复杂的工作流程。它支持自托管和云托管选项。",
+  "one_liner": "AI 代理构建、部署和管理平台",
+  "uses": [
+   "自动化研究工作",
+   "内容创作和销售",
+   "运营管理"
+  ],
+  "who_needs_it": [
+   "AI 研究者",
+   "内容创作者",
+   "企业运营"
   ]
  },
  "SnailSploit/Claude-Red": {
@@ -469,6 +565,22 @@
    "渗透测试员",
    "安全研究员",
    "红队演练"
+  ]
+ },
+ "Stirling-Tools/Stirling-PDF": {
+  "category": "文档转换",
+  "fp": "e7cb54fdcc",
+  "intro": "Stirling PDF 是一个开源的 PDF 编辑平台，支持在桌面、浏览器或自托管服务器上编辑、签名、合并和转换 PDF 文件。",
+  "one_liner": "随时随地编辑 PDF 文件",
+  "uses": [
+   "编辑 PDF 文件",
+   "合并和拆分 PDF",
+   "自动化 PDF 处理"
+  ],
+  "who_needs_it": [
+   "文档编辑者",
+   "企业用户",
+   "开发者"
   ]
  },
  "TauricResearch/TradingAgents": {
@@ -529,6 +641,22 @@
    "不习惯 Win11 的人"
   ]
  },
+ "affaan-m/ECC": {
+  "category": "AI效率",
+  "fp": "ac439f9c8b",
+  "intro": "ECC 是一个 AI 代理性能优化系统，提供技能、本能、记忆、安全和研究优先开发等功能，适用于 Claude Code、Codex、Opencode、Cursor 等。",
+  "one_liner": "AI 代理性能优化系统",
+  "uses": [
+   "优化 AI 代理性能",
+   "提升开发效率",
+   "增强 AI 代理能力"
+  ],
+  "who_needs_it": [
+   "AI 研究者",
+   "开发者",
+   "数据科学家"
+  ]
+ },
  "ag-ui-protocol/ag-ui": {
   "category": "开发工具",
   "fp": "30a3bb3c0f",
@@ -558,6 +686,22 @@
    "Rust 开发者"
   ]
  },
+ "angular/angular": {
+  "category": "开发工具",
+  "fp": "bd2cc0b27b",
+  "intro": "Angular 是一个用于构建移动和桌面 Web 应用的开发平台，使用 TypeScript/JavaScript 等语言。它提供强大的工具和框架，帮助开发者高效构建应用。",
+  "one_liner": "构建现代 Web 应用",
+  "uses": [
+   "创建单页应用",
+   "开发复杂 Web 项目",
+   "利用 TypeScript 提高代码质量"
+  ],
+  "who_needs_it": [
+   "前端开发者",
+   "全栈开发者",
+   "Web 应用开发者"
+  ]
+ },
  "ankurmans/caldrin-search-oss": {
   "category": "数据处理",
   "fp": "b14900cdc9",
@@ -571,6 +715,22 @@
   "who_needs_it": [
    "站长",
    "网络营销"
+  ]
+ },
+ "anomalyco/blood": {
+  "category": "开发工具",
+  "fp": "08e741beb4",
+  "intro": "Blood 是一种安全的系统编程语言，具有零 unsafe 语法、类型化效果、所有权和值语义，并自带自托管编译器。它旨在提供高性能且安全的编程体验。",
+  "one_liner": "安全系统编程语言，无 unsafe 语法",
+  "uses": [
+   "系统级编程",
+   "编译器开发",
+   "安全关键应用"
+  ],
+  "who_needs_it": [
+   "系统程序员",
+   "编译器开发者",
+   "安全开发者"
   ]
  },
  "anomalyco/opencode": {
@@ -646,6 +806,22 @@
   "who_needs_it": [
    "运维",
    "数据工程师"
+  ]
+ },
+ "awesome-selfhosted/awesome-selfhosted": {
+  "category": "运维部署",
+  "fp": "3487cdf14b",
+  "intro": "Awesome-Selfhosted 是一个自由软件网络服务和应用列表，可以在自己的服务器上托管。它提供了丰富的自托管选项，支持隐私保护和自由软件原则。",
+  "one_liner": "自托管自由软件网络服务和应用列表",
+  "uses": [
+   "自托管网络服务",
+   "隐私保护应用",
+   "自由软件部署"
+  ],
+  "who_needs_it": [
+   "系统管理员",
+   "隐私关注者",
+   "自由软件爱好者"
   ]
  },
  "beautifulrem/tdl-next": {
@@ -860,6 +1036,22 @@
    "寻求高效编码工具"
   ]
  },
+ "excalidraw/excalidraw": {
+  "category": "开发工具",
+  "fp": "4319220676",
+  "intro": "Excalidraw 是一个开源的虚拟手绘风格白板，用于绘制手绘风格的图表、线框图等。它支持协作和端到端加密，可以创建美观的手绘风格图表。",
+  "one_liner": "手绘风格图表绘制工具",
+  "uses": [
+   "绘制手绘风格图表",
+   "团队协作绘图",
+   "创建线框图"
+  ],
+  "who_needs_it": [
+   "设计师",
+   "开发者",
+   "团队协作"
+  ]
+ },
  "fastrepl/anarlog": {
   "category": "AI效率",
   "fp": "61482e9f2c",
@@ -888,6 +1080,22 @@
   "who_needs_it": [
    "AI编程用户",
    "创业者"
+  ]
+ },
+ "gary23w/f-ck_data_brokers": {
+  "category": "安全",
+  "fp": "93dca0a35c",
+  "intro": "f*ck_data_brokers.py 是一个免费、开源的 Python 脚本，代表用户向数据经纪人发送注销和删除请求。它运行在用户自己的计算机上，保护用户隐私，无需依赖，免费使用。",
+  "one_liner": "自动向数据经纪人发送删除请求",
+  "uses": [
+   "删除个人数据",
+   "遵守 CCPA 和 GDPR",
+   "保护隐私"
+  ],
+  "who_needs_it": [
+   "隐私关注者",
+   "数据保护者",
+   "普通用户"
   ]
  },
  "getopenpost/openpost": {
@@ -935,6 +1143,22 @@
    "后端开发"
   ]
  },
+ "gohugoio/hugo": {
+  "category": "文档转换",
+  "fp": "6af286a00d",
+  "intro": "Hugo 是世界上最快的网站构建框架，用于生成静态网站。它快速、灵活，支持多种主题和插件，适合快速构建个人博客、文档网站等。",
+  "one_liner": "快速网站构建框架",
+  "uses": [
+   "构建静态网站",
+   "生成文档网站",
+   "快速发布博客"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "博主",
+   "文档作者"
+  ]
+ },
  "google-gemini/gemini-api-cli": {
   "category": "开发工具",
   "fp": "a4b4207eb9",
@@ -949,6 +1173,22 @@
    "开发者",
    "AI 爱好者",
    "研究人员"
+  ]
+ },
+ "google-gemini/gemini-cli": {
+  "category": "AI效率",
+  "fp": "aae307cecf",
+  "intro": "Gemini CLI 是一个开源的AI代理工具，将Gemini的强大功能直接带入你的终端。它可以查询和编辑大型代码库，生成新应用，自动化操作任务。",
+  "one_liner": "终端AI代理工具",
+  "uses": [
+   "代码库查询",
+   "自动化任务",
+   "生成新应用"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI爱好者",
+   "运维"
   ]
  },
  "google-gemini/gemini-skills": {
@@ -1084,6 +1324,22 @@
    "团队"
   ]
  },
+ "jeecgboot/JeecgBoot": {
+  "category": "开发工具",
+  "fp": "8deace216c",
+  "intro": "JeecgBoot是一个AI低代码平台，提供权限、多租户、工作流、报表等通用能力，支持AI生成业务差异部分，快速构建复杂业务系统。",
+  "one_liner": "AI低代码平台，快速构建复杂业务系统",
+  "uses": [
+   "快速开发企业级应用",
+   "生成前后端代码和建表SQL",
+   "构建AI应用和智能知识库"
+  ],
+  "who_needs_it": [
+   "Java开发者",
+   "企业应用开发者",
+   "AI应用开发者"
+  ]
+ },
  "kalil0321/reverse-api-engineer": {
   "category": "开发工具",
   "fp": "be7178bc0b",
@@ -1147,6 +1403,22 @@
    "开发者"
   ]
  },
+ "livekit/agents": {
+  "category": "AI效率",
+  "fp": "7bf3ec69fd",
+  "intro": "Agents 是一个用于构建实时、可编程参与者的框架，这些参与者可以在服务器上运行。使用它来创建能够看、听、理解的对话式、多模态语音代理。",
+  "one_liner": "构建实时语音 AI 代理框架",
+  "uses": [
+   "构建语音 AI 应用",
+   "实时多模态交互",
+   "集成 STT 和 LLM"
+  ],
+  "who_needs_it": [
+   "AI 开发者",
+   "语音工程师",
+   "实时应用开发者"
+  ]
+ },
  "longbridge/nsh": {
   "category": "前端UI",
   "fp": "7c12ad858e",
@@ -1159,6 +1431,22 @@
   "who_needs_it": [
    "Rust 开发者",
    "客户端开发"
+  ]
+ },
+ "louislam/uptime-kuma": {
+  "category": "网络调试",
+  "fp": "a842bf5984",
+  "intro": "Uptime Kuma是一个易于使用的自托管监控工具，提供HTTP(s)、TCP、Websocket等服务的监控，支持多种通知服务和多语言。",
+  "one_liner": "自托管监控工具，实时监控系统状态",
+  "uses": [
+   "监控系统可用性和性能",
+   "实时接收系统状态通知",
+   "自定义监控和状态页面"
+  ],
+  "who_needs_it": [
+   "系统管理员",
+   "运维工程师",
+   "开发者"
   ]
  },
  "mattpocock/skills": {
@@ -1204,6 +1492,22 @@
    "运维工程师",
    "云原生开发者",
    "DevOps"
+  ]
+ },
+ "micro-editor/micro": {
+  "category": "命令行工具",
+  "fp": "c10408d4b1",
+  "intro": "micro 是一款现代化的终端文本编辑器，旨在易用且直观，同时充分利用现代终端的功能。它是一个单文件、自包含的静态二进制文件，无需依赖，可立即下载使用。micro 旨在成为 nano 编辑器的继任者，易于安装和使用，适合喜欢在终端工作或经常通过 SSH 编辑文件的人。",
+  "one_liner": "终端文本编辑器，易用且功能强大",
+  "uses": [
+   "快速编辑文件",
+   "终端环境下的代码编写",
+   "SSH 远程文件编辑"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "系统管理员",
+   "终端用户"
   ]
  },
  "mingzi206-gh/GemBridge": {
@@ -1298,6 +1602,22 @@
    "开发者"
   ]
  },
+ "netdata/netdata": {
+  "category": "运维部署",
+  "fp": "eda86f238d",
+  "intro": "Netdata是一个全栈可观测性平台，提供实时监控系统和应用的工具，包括指标、日志、追踪、流量、拓扑等，支持多种集成和云服务。",
+  "one_liner": "全栈可观测性解决方案，实时监控系统和应用",
+  "uses": [
+   "实时监控系统性能和健康状态",
+   "收集和分析系统指标和日志",
+   "提供应用性能监控和数字体验监控"
+  ],
+  "who_needs_it": [
+   "系统管理员",
+   "运维工程师",
+   "开发人员"
+  ]
+ },
  "nimbra-mail/desktop": {
   "category": "其他",
   "fp": "9fc5947118",
@@ -1328,6 +1648,22 @@
    "开发者"
   ]
  },
+ "ohmyzsh/ohmyzsh": {
+  "category": "命令行工具",
+  "fp": "315cbab985",
+  "intro": "Oh My Zsh 是一个社区驱动的框架，用于管理你的 Zsh 配置。它提供数百个插件和主题，自动更新，让终端使用更便捷。",
+  "one_liner": "增强 Zsh 配置和功能",
+  "uses": [
+   "安装和配置 Zsh",
+   "使用插件增强终端功能",
+   "应用主题美化终端"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "系统管理员",
+   "终端用户"
+  ]
+ },
  "ollama/ollama": {
   "category": "AI效率",
   "fp": "155dd87635",
@@ -1337,6 +1673,22 @@
    "本地模型运行",
    "AI 模型管理",
    "隐私保护"
+  ],
+  "who_needs_it": [
+   "AI 爱好者",
+   "开发者",
+   "研究人员"
+  ]
+ },
+ "open-webui/open-webui": {
+  "category": "AI效率",
+  "fp": "de16d13e0c",
+  "intro": "Open WebUI 是一个易于使用的 AI 接口，支持本地和云端模型，可以通过 Ollama 和 OpenAI API 连接，适合需要离线使用 AI 的场景。",
+  "one_liner": "提供用户友好的 AI 接口",
+  "uses": [
+   "本地运行 AI 模型",
+   "集成 OpenAI API",
+   "创建离线 AI 应用"
   ],
   "who_needs_it": [
    "AI 爱好者",
@@ -1373,6 +1725,22 @@
    "安全工程师",
    "渗透测试员",
    "开发者"
+  ]
+ },
+ "oven-sh/bun": {
+  "category": "开发工具",
+  "fp": "33bea9fde1",
+  "intro": "Bun 是一个快速、易用的 JavaScript 运行时和打包工具，集成了测试运行器和包管理器，适合开发全栈应用。",
+  "one_liner": "快速 JavaScript 运行时和打包工具",
+  "uses": [
+   "快速开发 JavaScript 应用",
+   "替代 Node.js 进行开发",
+   "高效运行和打包代码"
+  ],
+  "who_needs_it": [
+   "前端开发",
+   "全栈开发",
+   "Node.js 用户"
   ]
  },
  "pascalorg/editor": {
@@ -1431,6 +1799,22 @@
   ],
   "who_needs_it": [
    "想用AI代办的人"
+  ]
+ },
+ "puppeteer/puppeteer": {
+  "category": "开发工具",
+  "fp": "16f95c7278",
+  "intro": "Puppeteer 是一个Node.js库，提供高级API来控制Chrome和Firefox。它可以生成截图和PDF，爬取SPA，自动化表单提交和UI测试。",
+  "one_liner": "浏览器自动化控制工具",
+  "uses": [
+   "生成截图和PDF",
+   "自动化UI测试",
+   "爬取SPA"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "测试工程师",
+   "自动化"
   ]
  },
  "qier222/YesPlayMusic": {
@@ -1555,6 +1939,22 @@
    "Claude Code 用户"
   ]
  },
+ "sherlock-project/sherlock": {
+  "category": "网络调试",
+  "fp": "1be805b0ef",
+  "intro": "Sherlock 是一个命令行工具，用于通过用户名跨社交网络查找账号。它支持多种平台，帮助用户快速找到目标账号。",
+  "one_liner": "跨社交网络查找账号",
+  "uses": [
+   "查找社交媒体账号",
+   "信息收集",
+   "数字取证"
+  ],
+  "who_needs_it": [
+   "安全研究员",
+   "侦探",
+   "开发者"
+  ]
+ },
  "sherwinvishesh/Intelligent-Model-Router": {
   "category": "AI效率",
   "fp": "ee9d2b942b",
@@ -1614,6 +2014,22 @@
   "who_needs_it": [
    "重度AI编程用户",
    "开发团队"
+  ]
+ },
+ "stencil-hq/tern": {
+  "category": "开发工具",
+  "fp": "fd95681615",
+  "intro": "Tern 是一个多路复用终端，将工作空间与终端集成，由 Stencil Labs 开发。它支持多种平台，具有丰富的内置功能和命令，旨在提高开发者的工作效率。",
+  "one_liner": "多路复用终端，提升工作效率",
+  "uses": [
+   "提升多任务处理能力",
+   "集成开发环境",
+   "远程终端管理"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "系统管理员",
+   "远程工作者"
   ]
  },
  "strelov1/freehire": {
@@ -1767,6 +2183,22 @@
   "who_needs_it": [
    "运维",
    "后端开发"
+  ]
+ },
+ "warpdotdev/open-factory-spec": {
+  "category": "开发工具",
+  "fp": "b8d19c8581",
+  "intro": "Open Factory Spec 是一个开放的声明式规范，用于构建软件工厂。它定义了软件工厂的架构和行为，使团队能够协同工作，提高软件质量。",
+  "one_liner": "软件工厂的声明式规范",
+  "uses": [
+   "定义软件工厂架构",
+   "团队协作开发",
+   "自动化软件构建"
+  ],
+  "who_needs_it": [
+   "软件工程师",
+   "DevOps",
+   "项目经理"
   ]
  },
  "westpoint-io/mimik": {

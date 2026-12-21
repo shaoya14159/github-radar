@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T05:52:39+00:00",
+ "updated_at": "2026-12-21T06:03:37+00:00",
  "trending_since": "daily",
  "trending_stale": false,
  "notice": null,
@@ -322,10 +322,10 @@
    "name": "GNM",
    "html_url": "https://github.com/google/GNM",
    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-   "stars": 4705,
+   "stars": 4725,
    "stars_period": 1240,
    "growth": 1240.0,
-   "forks": 415,
+   "forks": 418,
    "watchers": 55,
    "language": "Python",
    "topics": [
@@ -379,10 +379,10 @@
    "name": "knolo-core",
    "html_url": "https://github.com/HiveForensics-AI/knolo-core",
    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-   "stars": 944,
+   "stars": 946,
    "stars_period": 327,
    "growth": 327.0,
-   "forks": 338,
+   "forks": 339,
    "watchers": 62,
    "language": "JavaScript",
    "topics": [
@@ -448,10 +448,10 @@
    "name": "cinetic",
    "html_url": "https://github.com/Leonxlnx/cinetic",
    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-   "stars": 7355,
+   "stars": 7373,
    "stars_period": 1369,
    "growth": 1369.0,
-   "forks": 481,
+   "forks": 482,
    "watchers": 12,
    "language": "TypeScript",
    "topics": [
@@ -506,10 +506,10 @@
    "name": "ag-ui",
    "html_url": "https://github.com/ag-ui-protocol/ag-ui",
    "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-   "stars": 23485,
+   "stars": 23489,
    "stars_period": 57,
    "growth": 57.0,
-   "forks": 2070,
+   "forks": 2071,
    "watchers": 106,
    "language": "TypeScript",
    "topics": [
@@ -564,7 +564,7 @@
    "name": "jcode",
    "html_url": "https://github.com/1jehuang/jcode",
    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-   "stars": 23174,
+   "stars": 23178,
    "stars_period": 180,
    "growth": 180.0,
    "forks": 2736,
@@ -629,7 +629,7 @@
    "name": "ds4",
    "html_url": "https://github.com/antirez/ds4",
    "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-   "stars": 25117,
+   "stars": 25120,
    "stars_period": 202,
    "growth": 202.0,
    "forks": 2460,
@@ -680,10 +680,10 @@
    "name": "agentic-awesome-skills",
    "html_url": "https://github.com/sickn33/agentic-awesome-skills",
    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-   "stars": 52967,
+   "stars": 52975,
    "stars_period": 613,
    "growth": 613.0,
-   "forks": 7651,
+   "forks": 7652,
    "watchers": 305,
    "language": "Python",
    "topics": [
@@ -754,10 +754,10 @@
    "name": "harness2",
    "html_url": "https://github.com/google-research/harness2",
    "description": "",
-   "stars": 31161,
+   "stars": 31171,
    "stars_period": 352,
    "growth": 352.0,
-   "forks": 3091,
+   "forks": 3093,
    "watchers": 138,
    "language": "Python",
    "topics": [],
@@ -806,7 +806,7 @@
    "name": "Claude-Red",
    "html_url": "https://github.com/SnailSploit/Claude-Red",
    "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-   "stars": 13087,
+   "stars": 13092,
    "stars_period": 188,
    "growth": 188.0,
    "forks": 1852,
@@ -865,7 +865,7 @@
    "name": "anarlog",
    "html_url": "https://github.com/fastrepl/anarlog",
    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-   "stars": 11961,
+   "stars": 11964,
    "stars_period": 533,
    "growth": 533.0,
    "forks": 943,
@@ -888,7 +888,7 @@
    ],
    "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-21T05:50:02Z",
+   "pushed_at": "2026-12-21T06:01:32Z",
    "created_at": "2024-12-09T02:51:21Z",
    "has_releases": true,
    "utility_score": 78,
@@ -930,10 +930,10 @@
    "name": "immich",
    "html_url": "https://github.com/immich-app/immich",
    "description": "High performance self-hosted photo and video management solution.",
-   "stars": 123137,
+   "stars": 123145,
    "stars_period": 682,
    "growth": 682.0,
-   "forks": 7994,
+   "forks": 7995,
    "watchers": 390,
    "language": "TypeScript",
    "topics": [
@@ -956,7 +956,7 @@
    ],
    "license": "AGPL-3.0",
    "archived": false,
-   "pushed_at": "2026-12-21T05:48:24Z",
+   "pushed_at": "2026-12-21T05:52:57Z",
    "created_at": "2022-02-03T15:56:27Z",
    "has_releases": true,
    "utility_score": 82,
@@ -1000,7 +1000,7 @@
    "name": "OpenHack",
    "html_url": "https://github.com/openhackai/OpenHack",
    "description": "The #1 Open Source Pentest Harness",
-   "stars": 3185,
+   "stars": 3190,
    "stars_period": 511,
    "growth": 511.0,
    "forks": 566,
@@ -1061,10 +1061,10 @@
    "name": "VoiceStudio",
    "html_url": "https://github.com/debpalash/VoiceStudio",
    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-   "stars": 131864,
+   "stars": 131887,
    "stars_period": 659,
    "growth": 659.0,
-   "forks": 14839,
+   "forks": 14840,
    "watchers": 435,
    "language": "Python",
    "topics": [
@@ -1128,64 +1128,71 @@
  "practical": [
   {
    "rank": 1,
-   "rank_change": "—",
-   "rank_delta": 0,
-   "full_name": "LewisOrton/tailremote",
-   "owner": "LewisOrton",
-   "name": "tailremote",
-   "html_url": "https://github.com/LewisOrton/tailremote",
-   "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-   "stars": 12532,
-   "growth": 660,
-   "forks": 1067,
-   "watchers": 23,
-   "language": "C",
+   "rank_change": "↑21",
+   "rank_delta": 21,
+   "full_name": "EL4CTEO/fast-anything",
+   "owner": "EL4CTEO",
+   "name": "fast-anything",
+   "html_url": "https://github.com/EL4CTEO/fast-anything",
+   "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+   "stars": 8095,
+   "growth": 273.1,
+   "forks": 648,
+   "watchers": 24,
+   "language": "Rust",
    "topics": [
-    "hevc",
-    "hyprland",
-    "linux",
-    "low-latency",
-    "macos",
-    "omarchy",
-    "remote-desktop",
-    "screen-sharing",
-    "self-hosted",
-    "tailscale",
-    "virtual-display",
-    "webrtc",
-    "windows"
+    "agent-skills",
+    "ai-agents",
+    "benchmark",
+    "claude-code",
+    "claude-code-plugin",
+    "cli",
+    "codex",
+    "developer-tools",
+    "mcp",
+    "mcp-server",
+    "memory-leak",
+    "optimization",
+    "performance",
+    "performance-testing",
+    "profiler",
+    "profiling",
+    "python",
+    "regression-testing",
+    "rust",
+    "typescript"
    ],
-   "license": "AGPL-3.0",
+   "license": "Apache-2.0",
    "archived": false,
-   "pushed_at": "2026-12-19T14:05:45Z",
-   "created_at": "2026-12-02T11:33:28Z",
+   "pushed_at": "2026-12-21T00:30:13Z",
+   "created_at": "2026-11-21T14:40:27Z",
    "has_releases": true,
-   "utility_score": 87,
+   "utility_score": 85,
    "score_detail": {
     "activity": 25,
     "license": 10,
     "release": 12,
-    "docker": 9,
-    "cli": 0,
-    "growth": 24.1,
-    "popularity": 6.7
+    "docker": 0,
+    "cli": 9,
+    "growth": 22.2,
+    "popularity": 6.4
    },
    "unverified": false,
    "streak": 0,
    "sources": [
-    "topic:self-hosted"
+    "topic:cli",
+    "topic:developer-tools"
    ],
-   "category": "网络调试",
-   "one_liner": "很小很快的远程桌面",
+   "category": "开发工具",
+   "one_liner": "找出程序哪里慢并证明改快了",
    "who_needs_it": [
-    "远程办公",
-    "个人用户"
+    "开发者"
    ],
    "ai_summary": true,
-   "intro": "远程控制 Mac、Windows 电脑的工具，被控端仅约 0.5MB，通过 Tailscale（私有组网工具）或局域网连接，用浏览器就能看，主打低延迟。",
+   "intro": "给它一条跑得慢的命令，它分析耗时，在项目副本里试改，再给你看改动内容、节省的时间和内存代价，不直接动原文件。",
    "uses": [
-    "在外用平板或手机操作家里电脑",
-    "低延迟远程办公"
+    "优化慢的构建、测试或脚本",
+    "让 AI 助手做性能优化并拿数据验证"
    ]
   },
   {
@@ -1197,10 +1204,10 @@
    "name": "agentic-awesome-skills",
    "html_url": "https://github.com/sickn33/agentic-awesome-skills",
    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-   "stars": 52967,
+   "stars": 52975,
    "stars_period": 613,
    "growth": 613.0,
-   "forks": 7651,
+   "forks": 7652,
    "watchers": 305,
    "language": "Python",
    "topics": [
@@ -1271,10 +1278,10 @@
    "name": "knolo-core",
    "html_url": "https://github.com/HiveForensics-AI/knolo-core",
    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-   "stars": 944,
+   "stars": 946,
    "stars_period": 327,
    "growth": 327.0,
-   "forks": 338,
+   "forks": 339,
    "watchers": 62,
    "language": "JavaScript",
    "topics": [
@@ -1340,10 +1347,10 @@
    "name": "ardia",
    "html_url": "https://github.com/ardia-browser/ardia",
    "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-   "stars": 5159,
+   "stars": 5161,
    "stars_period": 174,
    "growth": 174.0,
-   "forks": 672,
+   "forks": 673,
    "watchers": 7,
    "language": "Rust",
    "topics": [
@@ -1362,7 +1369,7 @@
    ],
    "license": "GPL-3.0",
    "archived": false,
-   "pushed_at": "2026-12-21T05:49:25Z",
+   "pushed_at": "2026-12-21T06:01:26Z",
    "created_at": "2026-06-19T19:56:08Z",
    "has_releases": true,
    "utility_score": 83,
@@ -1396,87 +1403,17 @@
   },
   {
    "rank": 5,
-   "rank_change": "↑2",
-   "rank_delta": 2,
-   "full_name": "morluto/rea",
-   "owner": "morluto",
-   "name": "rea",
-   "html_url": "https://github.com/morluto/rea",
-   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "stars": 505882,
-   "growth": 911,
-   "forks": 120829,
-   "watchers": 1876,
-   "language": "TypeScript",
-   "topics": [
-    "agent-skills",
-    "ai",
-    "android",
-    "claude-code",
-    "cli",
-    "cpp",
-    "dsh-plugin",
-    "html",
-    "java",
-    "javascript",
-    "linux",
-    "mcp",
-    "nodejs",
-    "python",
-    "rea",
-    "react",
-    "rust",
-    "security",
-    "touhou",
-    "typescript"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-21T02:46:44Z",
-   "created_at": "2026-04-14T00:51:32Z",
-   "has_releases": true,
-   "utility_score": 82,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 15.7,
-    "popularity": 9.8
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "topic:cli"
-   ],
-   "category": "安全",
-   "one_liner": "让 AI 拆解软件看它怎么实现的",
-   "who_needs_it": [
-    "逆向研究",
-    "开发者"
-   ],
-   "ai_summary": true,
-   "intro": "逆向分析工具：问你的编程 AI 某个应用、游戏或网站的功能是怎么做的，它能分析到程序底层，给出证据，还能照着思路做一版。注意版权和使用条款。",
-   "uses": [
-    "研究某个功能的实现原理",
-    "分析可疑程序",
-    "对比软件新旧版本改了什么"
-   ]
-  },
-  {
-   "rank": 6,
-   "rank_change": "↑14",
-   "rank_delta": 14,
+   "rank_change": "↑15",
+   "rank_delta": 15,
    "full_name": "immich-app/immich",
    "owner": "immich-app",
    "name": "immich",
    "html_url": "https://github.com/immich-app/immich",
    "description": "High performance self-hosted photo and video management solution.",
-   "stars": 123137,
+   "stars": 123145,
    "stars_period": 682,
    "growth": 682.0,
-   "forks": 7994,
+   "forks": 7995,
    "watchers": 390,
    "language": "TypeScript",
    "topics": [
@@ -1499,7 +1436,7 @@
    ],
    "license": "AGPL-3.0",
    "archived": false,
-   "pushed_at": "2026-12-21T05:48:24Z",
+   "pushed_at": "2026-12-21T05:52:57Z",
    "created_at": "2022-02-03T15:56:27Z",
    "has_releases": true,
    "utility_score": 82,
@@ -1535,7 +1472,7 @@
    ]
   },
   {
-   "rank": 7,
+   "rank": 6,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "google-gemini/gemini-api-cli",
@@ -1589,111 +1526,39 @@
    ]
   },
   {
-   "rank": 8,
-   "rank_change": "↓2",
-   "rank_delta": -2,
-   "full_name": "rustyardorg/rustyard",
-   "owner": "rustyardorg",
-   "name": "rustyard",
-   "html_url": "https://github.com/rustyardorg/rustyard",
-   "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-   "stars": 920,
-   "growth": 212,
-   "forks": 74,
-   "watchers": 3,
+   "rank": 7,
+   "rank_change": "↓4",
+   "rank_delta": -4,
+   "full_name": "beautifulrem/tdl-next",
+   "owner": "beautifulrem",
+   "name": "tdl-next",
+   "html_url": "https://github.com/beautifulrem/tdl-next",
+   "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+   "stars": 3037,
+   "growth": 123.7,
+   "forks": 66,
+   "watchers": 4,
    "language": "Rust",
    "topics": [
-    "ai-agents",
-    "app-store",
     "cli",
-    "cross-platform",
-    "desktop-app",
-    "developer-tools",
-    "iced",
-    "linux",
-    "macos",
-    "mcp",
-    "mcp-server",
-    "model-context-protocol",
-    "openapi",
-    "package-manager",
-    "registry",
-    "rest-api",
+    "downloader",
+    "file-transfer",
+    "mtproto",
+    "ratatui",
+    "resumable-download",
     "rust",
-    "rust-alternatives",
-    "rust-apps",
-    "windows"
+    "tdl",
+    "telegram",
+    "telegram-downloader",
+    "telegram-export",
+    "telegram-uploader",
+    "tui",
+    "uploader"
    ],
-   "license": "MIT",
+   "license": "AGPL-3.0",
    "archived": false,
-   "pushed_at": "2026-12-20T18:58:10Z",
-   "created_at": "2026-12-14T13:17:13Z",
-   "has_releases": true,
-   "utility_score": 82,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 21.6,
-    "popularity": 4.3
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "topic:cli",
-    "topic:developer-tools"
-   ],
-   "category": "开发工具",
-   "one_liner": "为 Rust 应用提供开源应用商店和包管理器",
-   "who_needs_it": [
-    "Rust 开发者",
-    "寻求跨平台应用",
-    "喜欢开源工具"
-   ],
-   "ai_summary": true,
-   "intro": "Rustyard 是一个免费、开源的应用商店和包管理器，专为 Rust 应用设计。它包含一个 MCP 服务器，用于 AI 代理，提供 REST API 和开放注册。",
-   "uses": [
-    "查找和安装 Rust 应用",
-    "更新已安装的 Rust 应用",
-    "替代 Mac App Store、Microsoft Store 或 Setapp"
-   ]
-  },
-  {
-   "rank": 9,
-   "rank_change": "↑9",
-   "rank_delta": 9,
-   "full_name": "erkamyaman/sleepytoken",
-   "owner": "erkamyaman",
-   "name": "sleepytoken",
-   "html_url": "https://github.com/erkamyaman/sleepytoken",
-   "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "stars": 2365,
-   "growth": 83,
-   "forks": 221,
-   "watchers": 7,
-   "language": "Rust",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "automation",
-    "claude-code",
-    "cli",
-    "codex",
-    "coding-agents",
-    "gemini-cli",
-    "grok",
-    "llm",
-    "overnight",
-    "productivity",
-    "rust",
-    "tokens"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-20T10:31:45Z",
-   "created_at": "2026-12-08T11:07:44Z",
+   "pushed_at": "2026-12-21T05:45:57Z",
+   "created_at": "2026-11-26T17:00:03Z",
    "has_releases": true,
    "utility_score": 81,
    "score_detail": {
@@ -1702,242 +1567,99 @@
     "release": 12,
     "docker": 0,
     "cli": 9,
-    "growth": 19.6,
-    "popularity": 5.2
+    "growth": 20.5,
+    "popularity": 4.8
    },
    "unverified": false,
    "streak": 0,
    "sources": [
-    "topic:cli",
-    "topic:productivity"
+    "topic:cli"
    ],
-   "category": "AI效率",
-   "one_liner": "睡觉时用掉剩余 AI 额度做项目",
+   "category": "命令行工具",
+   "one_liner": "命令行里高速下载上传 Telegram 文件",
    "who_needs_it": [
-    "AI订阅用户",
-    "独立开发者"
+    "Telegram 重度用户"
    ],
    "ai_summary": true,
-   "intro": "它翻你的笔记和历史对话，挑出一直没动手的点子，趁你睡觉让编程 AI 自动做出来，避免订阅额度过期浪费。注意它会无人看管地运行 AI。",
+   "intro": "用 Rust 写的 Telegram（电报）文件传输工具，支持断点续传，可下载、上传、转发、导出聊天内容，有全屏文字界面。",
    "uses": [
-    "夜里自动做原型",
-    "把积压的想法变成可看的成品",
-    "用完重置前的剩余额度"
+    "批量下载频道里的视频和文件",
+    "中断后接着传",
+    "导出聊天记录备份"
    ]
   },
   {
-   "rank": 10,
-   "rank_change": "—",
-   "rank_delta": 0,
-   "full_name": "n8n-io/n8n",
-   "owner": "n8n-io",
-   "name": "n8n",
-   "html_url": "https://github.com/n8n-io/n8n",
-   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-   "stars": 214810,
-   "growth": 98,
-   "forks": 61912,
-   "watchers": 1201,
-   "language": "TypeScript",
-   "topics": [
-    "ai",
-    "apis",
-    "automation",
-    "cli",
-    "data-flow",
-    "development",
-    "integration-framework",
-    "integrations",
-    "ipaas",
-    "low-code",
-    "low-code-platform",
-    "mcp",
-    "mcp-client",
-    "mcp-server",
-    "n8n",
-    "no-code",
-    "self-hosted",
-    "typescript",
-    "workflow",
-    "workflow-automation"
-   ],
-   "license": "NOASSERTION",
-   "archived": false,
-   "pushed_at": "2026-12-21T05:49:41Z",
-   "created_at": "2019-06-22T09:24:21Z",
-   "has_releases": true,
-   "utility_score": 80,
-   "score_detail": {
-    "activity": 25,
-    "license": 5,
-    "release": 12,
-    "docker": 9,
-    "cli": 9,
-    "growth": 10.2,
-    "popularity": 9.7
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "topic:cli",
-    "topic:self-hosted"
-   ],
-   "category": "AI效率",
-   "one_liner": "拖拽连线做自动化流程和 AI 代理",
-   "who_needs_it": [
-    "运营",
-    "效率党",
-    "开发者"
-   ],
-   "ai_summary": true,
-   "intro": "知名的工作流自动化平台，用画布把各种应用串起来，可接上千种服务和 AI，也能写代码，支持自己部署。许可为“公平代码”，商用转售有限制。",
-   "uses": [
-    "收到邮件自动整理并通知",
-    "定时抓数据生成报表",
-    "搭建能办事的 AI 助手"
-   ]
-  },
-  {
-   "rank": 11,
-   "rank_change": "—",
-   "rank_delta": 0,
-   "full_name": "Graphify-Labs/graphify",
-   "owner": "Graphify-Labs",
-   "name": "graphify",
-   "html_url": "https://github.com/Graphify-Labs/graphify",
-   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-   "stars": 163297,
-   "growth": 391,
-   "forks": 15801,
-   "watchers": 446,
+   "rank": 8,
+   "rank_change": "↑52",
+   "rank_delta": 52,
+   "full_name": "seeARMS/keystone",
+   "owner": "seeARMS",
+   "name": "keystone",
+   "html_url": "https://github.com/seeARMS/keystone",
+   "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+   "stars": 1630,
+   "growth": 83.9,
+   "forks": 185,
+   "watchers": 14,
    "language": "Python",
    "topics": [
-    "ai-agents",
-    "antigravity",
-    "ast",
-    "claude-code",
-    "code-analysis",
-    "code-search",
-    "codex",
-    "cursor",
-    "developer-tools",
-    "gemini",
-    "graphify",
-    "graphrag",
-    "knowledge-graph",
-    "leiden",
-    "llm",
-    "mcp",
-    "openclaw",
-    "rag",
-    "skills",
-    "tree-sitter"
+    "ai-key",
+    "ai-port",
+    "computer-vision",
+    "face-recognition",
+    "home-assistant",
+    "homelab",
+    "license-plate-recognition",
+    "local-ai",
+    "nvr",
+    "ollama",
+    "onvif",
+    "pgvector",
+    "proxmox",
+    "security-camera",
+    "self-hosted",
+    "semantic-search",
+    "ubiquiti",
+    "unifi",
+    "unifi-protect",
+    "unraid"
    ],
    "license": "Apache-2.0",
    "archived": false,
-   "pushed_at": "2026-12-20T21:13:47Z",
-   "created_at": "2026-04-03T15:49:07Z",
+   "pushed_at": "2026-12-21T05:41:56Z",
+   "created_at": "2026-12-01T19:40:17Z",
    "has_releases": true,
-   "utility_score": 80,
+   "utility_score": 81,
    "score_detail": {
     "activity": 25,
     "license": 10,
     "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 14.2,
-    "popularity": 9.3
+    "docker": 9,
+    "cli": 0,
+    "growth": 19.6,
+    "popularity": 5.3
    },
    "unverified": false,
    "streak": 0,
    "sources": [
-    "topic:developer-tools"
+    "topic:self-hosted"
    ],
-   "category": "开发工具",
-   "one_liner": "把整个项目变成可查询的知识图谱",
+   "category": "自托管",
+   "one_liner": "让普通摄像头监控也有 AI 识别",
    "who_needs_it": [
-    "开发者",
-    "研究者"
+    "UniFi 用户",
+    "家庭监控"
    ],
    "ai_summary": true,
-   "intro": "一个编程 AI 技能：读取代码、文档、数据库结构、PDF 等，画出它们之间的关系图，之后 AI 查图就行，不用每次通读，省用量。",
+   "intro": "给 UniFi Protect（Ubiquiti 的家用/商用监控系统）免费补上原本要买专用硬件才有的功能：用大白话搜录像、自动描述事件、第三方摄像头智能检测，模型在本地跑。",
    "uses": [
-    "快速看懂陌生项目结构",
-    "找出模块之间的关联",
-    "让 AI 回答更省额度"
+    "用一句话搜监控录像",
+    "让第三方摄像头也能识别人和车",
+    "省下几百美元硬件钱"
    ]
   },
   {
-   "rank": 12,
-   "rank_change": "↑10",
-   "rank_delta": 10,
-   "full_name": "EL4CTEO/fast-anything",
-   "owner": "EL4CTEO",
-   "name": "fast-anything",
-   "html_url": "https://github.com/EL4CTEO/fast-anything",
-   "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
-   "stars": 8095,
-   "growth": 124,
-   "forks": 648,
-   "watchers": 24,
-   "language": "Rust",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "benchmark",
-    "claude-code",
-    "claude-code-plugin",
-    "cli",
-    "codex",
-    "developer-tools",
-    "mcp",
-    "mcp-server",
-    "memory-leak",
-    "optimization",
-    "performance",
-    "performance-testing",
-    "profiler",
-    "profiling",
-    "python",
-    "regression-testing",
-    "rust",
-    "typescript"
-   ],
-   "license": "Apache-2.0",
-   "archived": false,
-   "pushed_at": "2026-12-21T00:30:13Z",
-   "created_at": "2026-11-21T14:40:27Z",
-   "has_releases": true,
-   "utility_score": 80,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 18.1,
-    "popularity": 6.4
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "topic:cli",
-    "topic:developer-tools"
-   ],
-   "category": "开发工具",
-   "one_liner": "找出程序哪里慢并证明改快了",
-   "who_needs_it": [
-    "开发者"
-   ],
-   "ai_summary": true,
-   "intro": "给它一条跑得慢的命令，它分析耗时，在项目副本里试改，再给你看改动内容、节省的时间和内存代价，不直接动原文件。",
-   "uses": [
-    "优化慢的构建、测试或脚本",
-    "让 AI 助手做性能优化并拿数据验证"
-   ]
-  },
-  {
-   "rank": 13,
+   "rank": 9,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "chen9965/shift",
@@ -2004,16 +1726,16 @@
    ]
   },
   {
-   "rank": 14,
-   "rank_change": "↓5",
-   "rank_delta": -5,
+   "rank": 10,
+   "rank_change": "↓1",
+   "rank_delta": -1,
    "full_name": "mirabase/mirabase",
    "owner": "mirabase",
    "name": "mirabase",
    "html_url": "https://github.com/mirabase/mirabase",
    "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
    "stars": 1037,
-   "growth": 121,
+   "growth": 74.9,
    "forks": 49,
    "watchers": 2,
    "language": "TypeScript",
@@ -2041,7 +1763,7 @@
    ],
    "license": "Apache-2.0",
    "archived": false,
-   "pushed_at": "2026-12-21T04:08:18Z",
+   "pushed_at": "2026-12-21T05:55:16Z",
    "created_at": "2026-12-07T09:34:39Z",
    "has_releases": true,
    "utility_score": 80,
@@ -2051,7 +1773,7 @@
     "release": 12,
     "docker": 9,
     "cli": 0,
-    "growth": 20.4,
+    "growth": 19.4,
     "popularity": 4.1
    },
    "unverified": false,
@@ -2074,32 +1796,230 @@
    ]
   },
   {
-   "rank": 15,
-   "rank_change": "↑1",
-   "rank_delta": 1,
-   "full_name": "yt-dlp/yt-dlp",
-   "owner": "yt-dlp",
-   "name": "yt-dlp",
-   "html_url": "https://github.com/yt-dlp/yt-dlp",
-   "description": "A feature-rich command-line audio/video downloader",
-   "stars": 217129,
-   "growth": 259,
-   "forks": 19273,
-   "watchers": 1004,
+   "rank": 11,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "1jehuang/jcode",
+   "owner": "1jehuang",
+   "name": "jcode",
+   "html_url": "https://github.com/1jehuang/jcode",
+   "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "stars": 23178,
+   "stars_period": 180,
+   "growth": 180.0,
+   "forks": 2736,
+   "watchers": 113,
+   "language": "Rust",
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-coding-agent",
+    "claude",
+    "cli",
+    "coding-agent",
+    "llm",
+    "mcp",
+    "openai",
+    "rust",
+    "terminal",
+    "tui"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-21T03:27:18Z",
+   "created_at": "2026-01-05T09:43:36Z",
+   "has_releases": true,
+   "utility_score": 79,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 15.2,
+    "popularity": 7.8
+   },
+   "unverified": false,
+   "streak": 1,
+   "sources": [
+    "trending",
+    "trending:rust"
+   ],
+   "category": "开发工具",
+   "one_liner": "高效运行多 AI 代理开发工作流",
+   "who_needs_it": [
+    "AI 编码开发者",
+    "多代理工作流用户",
+    "高效开发者"
+   ],
+   "ai_summary": true,
+   "intro": "jcode 是用 Rust 编写的高性能编码代理 harness，专为重多代理开发工作流设计。支持并行运行多个代理，不占用过多内存。",
+   "uses": [
+    "并行运行多个 AI 编码代理",
+    "提高多代理开发效率",
+    "减少开发中的延迟"
+   ]
+  },
+  {
+   "rank": 12,
+   "rank_change": "↑2",
+   "rank_delta": 2,
+   "full_name": "sherwinvishesh/clara",
+   "owner": "sherwinvishesh",
+   "name": "clara",
+   "html_url": "https://github.com/sherwinvishesh/clara",
+   "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+   "stars": 1070,
+   "growth": 44.1,
+   "forks": 166,
+   "watchers": 5,
+   "language": "TypeScript",
+   "topics": [
+    "agile",
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "codex",
+    "coding-agents",
+    "developer-tools",
+    "git-worktree",
+    "kanban",
+    "markdown",
+    "mcp",
+    "model-context-protocol",
+    "project-management",
+    "typescript"
+   ],
+   "license": "Apache-2.0",
+   "archived": false,
+   "pushed_at": "2026-12-18T18:45:38Z",
+   "created_at": "2026-11-26T23:46:06Z",
+   "has_releases": true,
+   "utility_score": 79,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 18.3,
+    "popularity": 4.8
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:cli",
+    "topic:developer-tools"
+   ],
+   "category": "开发工具",
+   "one_liner": "把任务看板直接放进代码仓库",
+   "who_needs_it": [
+    "小开发团队"
+   ],
+   "ai_summary": true,
+   "intro": "给人和 AI 一起干活的团队用的项目管理工具。任务是仓库里的 Markdown（纯文本格式）文件，不需要服务器和账号，人用网页看板，AI 自己认领任务。",
+   "uses": [
+    "用看板安排 AI 助手干活",
+    "任务记录随代码一起保存",
+    "替代 Jira 做小团队管理"
+   ]
+  },
+  {
+   "rank": 13,
+   "rank_change": "↑8",
+   "rank_delta": 8,
+   "full_name": "HyunSeob/droidpod",
+   "owner": "HyunSeob",
+   "name": "droidpod",
+   "html_url": "https://github.com/HyunSeob/droidpod",
+   "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+   "stars": 652,
+   "growth": 58.6,
+   "forks": 107,
+   "watchers": 1,
+   "language": "Java",
+   "topics": [
+    "accessibility",
+    "ai-agent",
+    "ai-agents",
+    "android",
+    "android-automation",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "oauth2",
+    "remote-mcp",
+    "self-hosted",
+    "streamable-http",
+    "tailscale",
+    "tsnet"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-21T06:01:06Z",
+   "created_at": "2026-12-10T03:10:12Z",
+   "has_releases": true,
+   "utility_score": 79,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 9,
+    "cli": 0,
+    "growth": 18.9,
+    "popularity": 4.0
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:self-hosted"
+   ],
+   "category": "AI效率",
+   "one_liner": "将闲置安卓手机变成远程 MCP 服务器",
+   "who_needs_it": [
+    "AI 代理开发者",
+    "安卓爱好者",
+    "远程自动化用户"
+   ],
+   "ai_summary": true,
+   "intro": "DroidPod 让你的 AI 代理拥有一个真实的手机。只需一个 APK，无需 PC 或 Root，将闲置的安卓手机变成远程 MCP 服务器。",
+   "uses": [
+    "远程控制安卓应用",
+    "读取手机屏幕和通知",
+    "与 AI 代理互动"
+   ]
+  },
+  {
+   "rank": 14,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "HKUDS/Vibe-Trading",
+   "owner": "HKUDS",
+   "name": "Vibe-Trading",
+   "html_url": "https://github.com/HKUDS/Vibe-Trading",
+   "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "stars": 41123,
+   "stars_period": 659,
+   "growth": 659.0,
+   "forks": 6632,
+   "watchers": 178,
    "language": "Python",
    "topics": [
-    "cli",
-    "downloader",
+    "ai-agent",
+    "algorithmic-trading",
+    "backtesting",
+    "fintech",
+    "llm",
+    "mcp",
+    "multi-agent",
     "python",
-    "sponsorblock",
-    "youtube-dl",
-    "youtube-downloader",
-    "yt-dlp"
+    "quantitative-finance",
+    "trading"
    ],
-   "license": "Unlicense",
+   "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-18T23:20:38Z",
-   "created_at": "2020-10-26T04:22:55Z",
+   "pushed_at": "2026-12-20T15:57:57Z",
+   "created_at": "2026-04-01T09:52:20Z",
    "has_releases": true,
    "utility_score": 78,
    "score_detail": {
@@ -2107,27 +2027,93 @@
     "license": 10,
     "release": 12,
     "docker": 0,
-    "cli": 9,
-    "growth": 12.7,
-    "popularity": 9.6
+    "cli": 0,
+    "growth": 22.1,
+    "popularity": 8.5
    },
    "unverified": false,
    "streak": 0,
    "sources": [
-    "topic:cli"
+    "trending:python"
    ],
-   "category": "命令行工具",
-   "one_liner": "下载上千个网站的视频和音频",
+   "category": "AI效率",
+   "one_liner": "个人交易智能代理",
    "who_needs_it": [
-    "普通用户",
-    "收藏党"
+    "交易者",
+    "量化分析师",
+    "金融科技爱好者"
    ],
    "ai_summary": true,
-   "intro": "非常知名的命令行下载工具，支持 YouTube、B站等上千个网站，可选清晰度、提取音频、下载字幕。下载内容请遵守版权和网站规定。",
+   "intro": "Vibe-Trading 是一个 AI 交易代理，通过算法和回测功能，帮助你进行交易决策，提升交易效率。",
    "uses": [
-    "保存视频离线看",
-    "只提取音频做播客或音乐",
-    "批量下载整个播放列表"
+    "自动化交易",
+    "回测交易策略",
+    "分析市场数据"
+   ]
+  },
+  {
+   "rank": 15,
+   "rank_change": "↑9",
+   "rank_delta": 9,
+   "full_name": "fastrepl/anarlog",
+   "owner": "fastrepl",
+   "name": "anarlog",
+   "html_url": "https://github.com/fastrepl/anarlog",
+   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "stars": 11964,
+   "stars_period": 533,
+   "growth": 533.0,
+   "forks": 943,
+   "watchers": 37,
+   "language": "Rust",
+   "topics": [
+    "ai-notetaker",
+    "byok",
+    "gpui",
+    "local-first",
+    "mcp",
+    "meeting-notes",
+    "notetaking",
+    "open-source",
+    "privacy",
+    "rust",
+    "sqlite",
+    "typescript",
+    "whisper"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-21T06:01:32Z",
+   "created_at": "2024-12-09T02:51:21Z",
+   "has_releases": true,
+   "utility_score": 78,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 23.6,
+    "popularity": 6.9
+   },
+   "unverified": false,
+   "streak": 3,
+   "sources": [
+    "trending",
+    "trending:rust"
+   ],
+   "category": "AI效率",
+   "one_liner": "本地运行的私密会议笔记本",
+   "who_needs_it": [
+    "常开会的人",
+    "重视隐私"
+   ],
+   "ai_summary": true,
+   "intro": "开源的 AI 会议记事本，数据存在自己电脑上，不需要机器人加入会议，AI 密钥自带。可当 Granola（收费会议笔记软件）的替代品。",
+   "uses": [
+    "开会时记录并让 AI 整理纪要",
+    "敏感会议内容不上传第三方",
+    "用自己的 AI 账号省订阅费"
    ]
   },
   {
@@ -2139,10 +2125,10 @@
    "name": "GNM",
    "html_url": "https://github.com/google/GNM",
    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-   "stars": 4705,
+   "stars": 4725,
    "stars_period": 1240,
    "growth": 1240.0,
-   "forks": 415,
+   "forks": 418,
    "watchers": 55,
    "language": "Python",
    "topics": [
@@ -2257,136 +2243,6 @@
    "rank": 18,
    "rank_change": "NEW",
    "rank_delta": null,
-   "full_name": "1jehuang/jcode",
-   "owner": "1jehuang",
-   "name": "jcode",
-   "html_url": "https://github.com/1jehuang/jcode",
-   "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-   "stars": 23174,
-   "stars_period": 180,
-   "growth": 180.0,
-   "forks": 2736,
-   "watchers": 113,
-   "language": "Rust",
-   "topics": [
-    "ai",
-    "ai-agent",
-    "ai-coding-agent",
-    "claude",
-    "cli",
-    "coding-agent",
-    "llm",
-    "mcp",
-    "openai",
-    "rust",
-    "terminal",
-    "tui"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-21T03:27:18Z",
-   "created_at": "2026-01-05T09:43:36Z",
-   "has_releases": true,
-   "utility_score": 79,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 15.2,
-    "popularity": 7.8
-   },
-   "unverified": false,
-   "streak": 1,
-   "sources": [
-    "trending",
-    "trending:rust"
-   ],
-   "category": "开发工具",
-   "one_liner": "高效运行多 AI 代理开发工作流",
-   "who_needs_it": [
-    "AI 编码开发者",
-    "多代理工作流用户",
-    "高效开发者"
-   ],
-   "ai_summary": true,
-   "intro": "jcode 是用 Rust 编写的高性能编码代理 harness，专为重多代理开发工作流设计。支持并行运行多个代理，不占用过多内存。",
-   "uses": [
-    "并行运行多个 AI 编码代理",
-    "提高多代理开发效率",
-    "减少开发中的延迟"
-   ]
-  },
-  {
-   "rank": 19,
-   "rank_change": "↑2",
-   "rank_delta": 2,
-   "full_name": "HyunSeob/droidpod",
-   "owner": "HyunSeob",
-   "name": "droidpod",
-   "html_url": "https://github.com/HyunSeob/droidpod",
-   "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-   "stars": 652,
-   "growth": 54,
-   "forks": 107,
-   "watchers": 1,
-   "language": "Java",
-   "topics": [
-    "accessibility",
-    "ai-agent",
-    "ai-agents",
-    "android",
-    "android-automation",
-    "mcp",
-    "mcp-server",
-    "model-context-protocol",
-    "oauth2",
-    "remote-mcp",
-    "self-hosted",
-    "streamable-http",
-    "tailscale",
-    "tsnet"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-21T04:42:10Z",
-   "created_at": "2026-12-10T03:10:12Z",
-   "has_releases": true,
-   "utility_score": 79,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 9,
-    "cli": 0,
-    "growth": 18.7,
-    "popularity": 4.0
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "topic:self-hosted"
-   ],
-   "category": "AI效率",
-   "one_liner": "将闲置安卓手机变成远程 MCP 服务器",
-   "who_needs_it": [
-    "AI 代理开发者",
-    "安卓爱好者",
-    "远程自动化用户"
-   ],
-   "ai_summary": true,
-   "intro": "DroidPod 让你的 AI 代理拥有一个真实的手机。只需一个 APK，无需 PC 或 Root，将闲置的安卓手机变成远程 MCP 服务器。",
-   "uses": [
-    "远程控制安卓应用",
-    "读取手机屏幕和通知",
-    "与 AI 代理互动"
-   ]
-  },
-  {
-   "rank": 20,
-   "rank_change": "NEW",
-   "rank_delta": null,
    "full_name": "itsthecsguy/ratchet",
    "owner": "itsthecsguy",
    "name": "ratchet",
@@ -2441,7 +2297,65 @@
    ]
   },
   {
-   "rank": 21,
+   "rank": 19,
+   "rank_change": "↓4",
+   "rank_delta": -4,
+   "full_name": "Leonxlnx/cinetic",
+   "owner": "Leonxlnx",
+   "name": "cinetic",
+   "html_url": "https://github.com/Leonxlnx/cinetic",
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "stars": 7373,
+   "stars_period": 1369,
+   "growth": 1369.0,
+   "forks": 482,
+   "watchers": 12,
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-19T21:40:49Z",
+   "created_at": "2026-09-28T22:57:22Z",
+   "has_releases": true,
+   "utility_score": 78,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 25.0,
+    "popularity": 6.1
+   },
+   "unverified": false,
+   "streak": 3,
+   "sources": [
+    "trending",
+    "trending:typescript"
+   ],
+   "category": "AI效率",
+   "one_liner": "让 AI 用代码给你做宣传短片",
+   "who_needs_it": [
+    "独立开发者",
+    "产品运营"
+   ],
+   "ai_summary": true,
+   "intro": "一个给 AI 编程助手用的动画制作技能。你描述想要的片子，它帮忙写脚本、做动画、配音乐卡点，最后给你成片和可修改的源代码。",
+   "uses": [
+    "做产品发布宣传片",
+    "做功能演示、讲解动画",
+    "改代码就能重新出片，不用学剪辑软件"
+   ]
+  },
+  {
+   "rank": 20,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "kalil0321/reverse-api-engineer",
@@ -2449,10 +2363,10 @@
    "name": "reverse-api-engineer",
    "html_url": "https://github.com/kalil0321/reverse-api-engineer",
    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-   "stars": 6492,
+   "stars": 6495,
    "stars_period": 277,
    "growth": 277.0,
-   "forks": 667,
+   "forks": 668,
    "watchers": 29,
    "language": "Python",
    "topics": [],
@@ -2492,134 +2406,7 @@
    ]
   },
   {
-   "rank": 22,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "HKUDS/Vibe-Trading",
-   "owner": "HKUDS",
-   "name": "Vibe-Trading",
-   "html_url": "https://github.com/HKUDS/Vibe-Trading",
-   "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-   "stars": 41120,
-   "stars_period": 659,
-   "growth": 659.0,
-   "forks": 6630,
-   "watchers": 178,
-   "language": "Python",
-   "topics": [
-    "ai-agent",
-    "algorithmic-trading",
-    "backtesting",
-    "fintech",
-    "llm",
-    "mcp",
-    "multi-agent",
-    "python",
-    "quantitative-finance",
-    "trading"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-20T15:57:57Z",
-   "created_at": "2026-04-01T09:52:20Z",
-   "has_releases": true,
-   "utility_score": 78,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 22.1,
-    "popularity": 8.5
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "trending:python"
-   ],
-   "category": "AI效率",
-   "one_liner": "个人交易智能代理",
-   "who_needs_it": [
-    "交易者",
-    "量化分析师",
-    "金融科技爱好者"
-   ],
-   "ai_summary": true,
-   "intro": "Vibe-Trading 是一个 AI 交易代理，通过算法和回测功能，帮助你进行交易决策，提升交易效率。",
-   "uses": [
-    "自动化交易",
-    "回测交易策略",
-    "分析市场数据"
-   ]
-  },
-  {
-   "rank": 23,
-   "rank_change": "↑1",
-   "rank_delta": 1,
-   "full_name": "fastrepl/anarlog",
-   "owner": "fastrepl",
-   "name": "anarlog",
-   "html_url": "https://github.com/fastrepl/anarlog",
-   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-   "stars": 11961,
-   "stars_period": 533,
-   "growth": 533.0,
-   "forks": 943,
-   "watchers": 37,
-   "language": "Rust",
-   "topics": [
-    "ai-notetaker",
-    "byok",
-    "gpui",
-    "local-first",
-    "mcp",
-    "meeting-notes",
-    "notetaking",
-    "open-source",
-    "privacy",
-    "rust",
-    "sqlite",
-    "typescript",
-    "whisper"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-21T05:50:02Z",
-   "created_at": "2024-12-09T02:51:21Z",
-   "has_releases": true,
-   "utility_score": 78,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 23.6,
-    "popularity": 6.9
-   },
-   "unverified": false,
-   "streak": 3,
-   "sources": [
-    "trending",
-    "trending:rust"
-   ],
-   "category": "AI效率",
-   "one_liner": "本地运行的私密会议笔记本",
-   "who_needs_it": [
-    "常开会的人",
-    "重视隐私"
-   ],
-   "ai_summary": true,
-   "intro": "开源的 AI 会议记事本，数据存在自己电脑上，不需要机器人加入会议，AI 密钥自带。可当 Granola（收费会议笔记软件）的替代品。",
-   "uses": [
-    "开会时记录并让 AI 整理纪要",
-    "敏感会议内容不上传第三方",
-    "用自己的 AI 账号省订阅费"
-   ]
-  },
-  {
-   "rank": 24,
+   "rank": 21,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "openhackai/OpenHack",
@@ -2627,7 +2414,7 @@
    "name": "OpenHack",
    "html_url": "https://github.com/openhackai/OpenHack",
    "description": "The #1 Open Source Pentest Harness",
-   "stars": 3185,
+   "stars": 3190,
    "stars_period": 511,
    "growth": 511.0,
    "forks": 566,
@@ -2680,188 +2467,7 @@
    ]
   },
   {
-   "rank": 25,
-   "rank_change": "↑8",
-   "rank_delta": 8,
-   "full_name": "Anil-matcha/open-skydive",
-   "owner": "Anil-matcha",
-   "name": "open-skydive",
-   "html_url": "https://github.com/Anil-matcha/open-skydive",
-   "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
-   "stars": 4505,
-   "stars_period": 190,
-   "growth": 190.0,
-   "forks": 729,
-   "watchers": 40,
-   "language": "Python",
-   "topics": [
-    "ai-agent",
-    "anthropic",
-    "chatgpt",
-    "claude",
-    "computer-use",
-    "deepseek",
-    "desktop-automation",
-    "gemini",
-    "llm",
-    "local-llm",
-    "macos",
-    "mcp",
-    "ollama",
-    "open-source",
-    "openai",
-    "openrouter",
-    "skydive",
-    "skydive-alternative",
-    "voice-assistant",
-    "voice-control"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-19T06:18:09Z",
-   "created_at": "2023-11-10T07:55:31Z",
-   "has_releases": true,
-   "utility_score": 75,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 21.4,
-    "popularity": 6.5
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "trending:python"
-   ],
-   "category": "命令行工具",
-   "one_liner": "通过语音控制 Mac 自动化操作",
-   "who_needs_it": [
-    "Mac 用户",
-    "开发者",
-    "远程工作者"
-   ],
-   "ai_summary": true,
-   "intro": "Open Skydive 是一个开源的语音和屏幕代理工具，你可以通过语音指令控制 Mac 完成各种任务，支持多种 AI 模型。",
-   "uses": [
-    "语音控制电脑",
-    "自动化日常任务",
-    "远程操作设备"
-   ]
-  },
-  {
-   "rank": 26,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "cline/cline",
-   "owner": "cline",
-   "name": "cline",
-   "html_url": "https://github.com/cline/cline",
-   "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
-   "stars": 72266,
-   "stars_period": 28,
-   "growth": 28.0,
-   "forks": 8197,
-   "watchers": 289,
-   "language": "TypeScript",
-   "topics": [],
-   "license": "Apache-2.0",
-   "archived": false,
-   "pushed_at": "2026-12-21T02:21:50Z",
-   "created_at": "2024-07-06T07:28:10Z",
-   "has_releases": true,
-   "utility_score": 72,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 7.5,
-    "popularity": 8.9
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "trending:typescript"
-   ],
-   "category": "开发工具",
-   "one_liner": "集成 AI 编码代理",
-   "who_needs_it": [
-    "开发者",
-    "AI 爱好者",
-    "自动化工程师"
-   ],
-   "ai_summary": true,
-   "intro": "Cline 是一个自主编码代理，可以作为 SDK、IDE 扩展或 CLI 助手，提供交互式聊天和完全无头模式。",
-   "uses": [
-    "代码生成",
-    "命令执行",
-    "项目自动化"
-   ]
-  },
-  {
-   "rank": 27,
-   "rank_change": "↓12",
-   "rank_delta": -12,
-   "full_name": "Leonxlnx/cinetic",
-   "owner": "Leonxlnx",
-   "name": "cinetic",
-   "html_url": "https://github.com/Leonxlnx/cinetic",
-   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-   "stars": 7355,
-   "stars_period": 1369,
-   "growth": 1369.0,
-   "forks": 481,
-   "watchers": 12,
-   "language": "TypeScript",
-   "topics": [
-    "agent-skills",
-    "claude-code",
-    "claude-skills",
-    "launch-video",
-    "motion-design",
-    "remotion"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-19T21:40:49Z",
-   "created_at": "2026-09-28T22:57:22Z",
-   "has_releases": true,
-   "utility_score": 78,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 25.0,
-    "popularity": 6.1
-   },
-   "unverified": false,
-   "streak": 3,
-   "sources": [
-    "trending",
-    "trending:typescript"
-   ],
-   "category": "AI效率",
-   "one_liner": "让 AI 用代码给你做宣传短片",
-   "who_needs_it": [
-    "独立开发者",
-    "产品运营"
-   ],
-   "ai_summary": true,
-   "intro": "一个给 AI 编程助手用的动画制作技能。你描述想要的片子，它帮忙写脚本、做动画、配音乐卡点，最后给你成片和可修改的源代码。",
-   "uses": [
-    "做产品发布宣传片",
-    "做功能演示、讲解动画",
-    "改代码就能重新出片，不用学剪辑软件"
-   ]
-  },
-  {
-   "rank": 28,
+   "rank": 22,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "pibotspace/PiBot",
@@ -2930,15 +2536,482 @@
    ]
   },
   {
+   "rank": 23,
+   "rank_change": "↓4",
+   "rank_delta": -4,
+   "full_name": "Aenvo/MuseLink",
+   "owner": "Aenvo",
+   "name": "MuseLink",
+   "html_url": "https://github.com/Aenvo/MuseLink",
+   "description": "MuseLink extends what Muse can do on your own computers: dispatch tasks to local coding agents with approval and Git-evidence review, run sandboxed commands, and manage multiple devices — through Muse's official connector, without ever touching your account. UI & docs in 简体中文 · English · 日本語 · 한국어.",
+   "stars": 890,
+   "growth": 32.9,
+   "forks": 162,
+   "watchers": 3,
+   "language": "Rust",
+   "topics": [
+    "access-control",
+    "agent-orchestration",
+    "cloudflare-tunnel",
+    "command-execution",
+    "desktop-app",
+    "file-access",
+    "linux",
+    "macos",
+    "mcp",
+    "multi-agent",
+    "multi-device",
+    "muse",
+    "remote-approval",
+    "rust",
+    "sandbox",
+    "security",
+    "self-hosted",
+    "tailscale",
+    "tauri",
+    "windows"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-20T01:11:53Z",
+   "created_at": "2026-11-24T04:17:14Z",
+   "has_releases": true,
+   "utility_score": 78,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 9,
+    "cli": 0,
+    "growth": 17.6,
+    "popularity": 4.5
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:self-hosted"
+   ],
+   "category": "AI效率",
+   "one_liner": "让 Muse 指挥本机的编程助手",
+   "who_needs_it": [
+    "Muse 用户",
+    "开发者"
+   ],
+   "ai_summary": true,
+   "intro": "一个扩展工具：让 Muse（一款 AI 助手）给你电脑上的 Claude Code、Codex 等派任务，经你批准后在隔离副本里执行，再用改动记录验收，还能管理多台电脑。",
+   "uses": [
+    "用 Muse 远程派编程任务",
+    "高风险操作人工审批",
+    "统一调度多台电脑"
+   ]
+  },
+  {
+   "rank": 24,
+   "rank_change": "↑4",
+   "rank_delta": 4,
+   "full_name": "NVIDIA/physicsnemo",
+   "owner": "NVIDIA",
+   "name": "physicsnemo",
+   "html_url": "https://github.com/NVIDIA/physicsnemo",
+   "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "stars": 4344,
+   "stars_period": 325,
+   "growth": 325.0,
+   "forks": 921,
+   "watchers": 66,
+   "language": "Python",
+   "topics": [
+    "cfd",
+    "deep-learning",
+    "machine-learning",
+    "nvidia-gpu",
+    "nvidia-warp",
+    "pde",
+    "physics",
+    "physics-ai",
+    "pytorch",
+    "scientific-machine-learning",
+    "sciml",
+    "structural-engineering",
+    "weather"
+   ],
+   "license": "Apache-2.0",
+   "archived": false,
+   "pushed_at": "2026-12-21T04:15:37Z",
+   "created_at": "2023-01-26T20:34:45Z",
+   "has_releases": true,
+   "utility_score": 76,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 22.6,
+    "popularity": 6.7
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:python"
+   ],
+   "category": "AI效率",
+   "one_liner": "用 AI 做物理和工程仿真",
+   "who_needs_it": [
+    "科研人员",
+    "仿真工程师"
+   ],
+   "ai_summary": true,
+   "intro": "英伟达开源的框架，用深度学习来学习流体、气象、结构等物理规律，训练好后算得比传统仿真快很多。",
+   "uses": [
+    "用 AI 模型代替耗时的流体/空气动力学计算",
+    "做天气气候类研究",
+    "科研中训练带物理约束的模型"
+   ]
+  },
+  {
+   "rank": 25,
+   "rank_change": "↑8",
+   "rank_delta": 8,
+   "full_name": "Anil-matcha/open-skydive",
+   "owner": "Anil-matcha",
+   "name": "open-skydive",
+   "html_url": "https://github.com/Anil-matcha/open-skydive",
+   "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
+   "stars": 4508,
+   "stars_period": 190,
+   "growth": 190.0,
+   "forks": 729,
+   "watchers": 40,
+   "language": "Python",
+   "topics": [
+    "ai-agent",
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "computer-use",
+    "deepseek",
+    "desktop-automation",
+    "gemini",
+    "llm",
+    "local-llm",
+    "macos",
+    "mcp",
+    "ollama",
+    "open-source",
+    "openai",
+    "openrouter",
+    "skydive",
+    "skydive-alternative",
+    "voice-assistant",
+    "voice-control"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-19T06:18:09Z",
+   "created_at": "2023-11-10T07:55:31Z",
+   "has_releases": true,
+   "utility_score": 75,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 21.4,
+    "popularity": 6.5
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:python"
+   ],
+   "category": "命令行工具",
+   "one_liner": "通过语音控制 Mac 自动化操作",
+   "who_needs_it": [
+    "Mac 用户",
+    "开发者",
+    "远程工作者"
+   ],
+   "ai_summary": true,
+   "intro": "Open Skydive 是一个开源的语音和屏幕代理工具，你可以通过语音指令控制 Mac 完成各种任务，支持多种 AI 模型。",
+   "uses": [
+    "语音控制电脑",
+    "自动化日常任务",
+    "远程操作设备"
+   ]
+  },
+  {
+   "rank": 26,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "dagucloud/dagu",
+   "owner": "dagucloud",
+   "name": "dagu",
+   "html_url": "https://github.com/dagucloud/dagu",
+   "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+   "stars": 4880,
+   "stars_period": 10,
+   "growth": 10.0,
+   "forks": 487,
+   "watchers": 18,
+   "language": "Go",
+   "topics": [
+    "agentic-workflows",
+    "ai-agents",
+    "ai-workflows",
+    "airflow-alternative",
+    "cron",
+    "dag",
+    "data-pipeline",
+    "devops",
+    "durable-execution",
+    "human-in-the-loop",
+    "job-scheduler",
+    "llm",
+    "mcp",
+    "mcp-gateway",
+    "mcp-server",
+    "self-hosted",
+    "task-automation",
+    "workflow-engine",
+    "workflow-orchestration",
+    "workflow-scheduler"
+   ],
+   "license": "GPL-3.0",
+   "archived": false,
+   "pushed_at": "2026-12-21T05:58:10Z",
+   "created_at": "2022-04-22T13:00:42Z",
+   "has_releases": true,
+   "utility_score": 73,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 9,
+    "cli": 5,
+    "growth": 6.2,
+    "popularity": 6.1
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:go"
+   ],
+   "category": "运维部署",
+   "one_liner": "团队工作流编排工具",
+   "who_needs_it": [
+    "运维",
+    "开发者",
+    "自动化爱好者"
+   ],
+   "ai_summary": true,
+   "intro": "Dagu 是一款本地优先的工作流引擎，用于操作和内部自动化，支持声明式 YAML 格式，运行在 Linux、macOS 和 Windows 上，无需外部数据库。",
+   "uses": [
+    "编排复杂工作流",
+    "自动化任务调度",
+    "集成多种任务"
+   ]
+  },
+  {
+   "rank": 27,
+   "rank_change": "↑22",
+   "rank_delta": 22,
+   "full_name": "Rover1218/PixelPerch",
+   "owner": "Rover1218",
+   "name": "PixelPerch",
+   "html_url": "https://github.com/Rover1218/PixelPerch",
+   "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+   "stars": 1760,
+   "growth": 127.1,
+   "forks": 160,
+   "watchers": 8,
+   "language": "Rust",
+   "topics": [
+    "customization",
+    "desktop-app",
+    "direct2d",
+    "dock",
+    "dynamic-island",
+    "notch",
+    "notch-app",
+    "open-source",
+    "productivity",
+    "ricing",
+    "rust",
+    "taskbar",
+    "taskbar-replacement",
+    "windows",
+    "windows-11",
+    "windows-customization"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-19T15:23:28Z",
+   "created_at": "2026-12-07T09:36:26Z",
+   "has_releases": true,
+   "utility_score": 73,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 20.5,
+    "popularity": 5.1
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:productivity"
+   ],
+   "category": "其他",
+   "one_liner": "给 Windows 11 加灵动岛和玻璃程序坞",
+   "who_needs_it": [
+    "Windows 用户",
+    "桌面美化"
+   ],
+   "ai_summary": true,
+   "intro": "一个很小的桌面美化软件：屏幕顶部出现类似苹果“灵动岛”的浮岛，底部换成毛玻璃风格的程序坞代替任务栏，含音乐、日历、文件暂存、剪贴板等。",
+   "uses": [
+    "美化 Windows 桌面",
+    "在顶部快速控制音乐、看日程",
+    "临时存放文件和剪贴内容"
+   ]
+  },
+  {
+   "rank": 28,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "debpalash/VoiceStudio",
+   "owner": "debpalash",
+   "name": "VoiceStudio",
+   "html_url": "https://github.com/debpalash/VoiceStudio",
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "stars": 131887,
+   "stars_period": 659,
+   "growth": 659.0,
+   "forks": 14840,
+   "watchers": 435,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "audiobook",
+    "cuda",
+    "dubbing",
+    "elevenlabs-alternative",
+    "huggingface",
+    "local-first",
+    "mlx",
+    "omnivoice-studio",
+    "speech-to-text",
+    "text-to-speech",
+    "transcription",
+    "translate",
+    "tts",
+    "voice-ai",
+    "voice-cloning",
+    "voice-generation",
+    "voicestudio",
+    "workflow"
+   ],
+   "license": "AGPL-3.0",
+   "archived": false,
+   "pushed_at": "2026-12-21T04:26:34Z",
+   "created_at": "2026-04-09T21:40:26Z",
+   "has_releases": true,
+   "utility_score": 73,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 16.6,
+    "popularity": 9.3
+   },
+   "unverified": false,
+   "streak": 1,
+   "sources": [
+    "trending",
+    "trending:python"
+   ],
+   "category": "AI效率",
+   "one_liner": "本地语音克隆与设计工具",
+   "who_needs_it": [
+    "内容创作者",
+    "开发者",
+    "语言学习者"
+   ],
+   "ai_summary": true,
+   "intro": "VoiceStudio 是一个开源的本地语音工作室，支持语音克隆、设计、视频配音、听写、转录和有声书制作，覆盖646种语言。",
+   "uses": [
+    "语音克隆",
+    "视频配音",
+    "有声书制作"
+   ]
+  },
+  {
    "rank": 29,
-   "rank_change": "↑13",
-   "rank_delta": 13,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "cline/cline",
+   "owner": "cline",
+   "name": "cline",
+   "html_url": "https://github.com/cline/cline",
+   "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+   "stars": 72266,
+   "stars_period": 28,
+   "growth": 28.0,
+   "forks": 8197,
+   "watchers": 289,
+   "language": "TypeScript",
+   "topics": [],
+   "license": "Apache-2.0",
+   "archived": false,
+   "pushed_at": "2026-12-21T02:21:50Z",
+   "created_at": "2024-07-06T07:28:10Z",
+   "has_releases": true,
+   "utility_score": 72,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 7.5,
+    "popularity": 8.9
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:typescript"
+   ],
+   "category": "开发工具",
+   "one_liner": "集成 AI 编码代理",
+   "who_needs_it": [
+    "开发者",
+    "AI 爱好者",
+    "自动化工程师"
+   ],
+   "ai_summary": true,
+   "intro": "Cline 是一个自主编码代理，可以作为 SDK、IDE 扩展或 CLI 助手，提供交互式聊天和完全无头模式。",
+   "uses": [
+    "代码生成",
+    "命令执行",
+    "项目自动化"
+   ]
+  },
+  {
+   "rank": 30,
+   "rank_change": "↑12",
+   "rank_delta": 12,
    "full_name": "pascalorg/editor",
    "owner": "pascalorg",
    "name": "editor",
    "html_url": "https://github.com/pascalorg/editor",
    "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
-   "stars": 26541,
+   "stars": 26543,
    "stars_period": 36,
    "growth": 36.0,
    "forks": 3320,
@@ -3002,9 +3075,81 @@
    ]
   },
   {
-   "rank": 30,
-   "rank_change": "↑1",
-   "rank_delta": 1,
+   "rank": 31,
+   "rank_change": "↓2",
+   "rank_delta": -2,
+   "full_name": "CodebuffAI/freebuff",
+   "owner": "CodebuffAI",
+   "name": "freebuff",
+   "html_url": "https://github.com/CodebuffAI/freebuff",
+   "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+   "stars": 14986,
+   "stars_period": 45,
+   "growth": 45.0,
+   "forks": 1643,
+   "watchers": 88,
+   "language": "TypeScript",
+   "topics": [
+    "ai-agent",
+    "ai-coding-agent",
+    "app-builder",
+    "autonomous-agents",
+    "cli",
+    "code-generation",
+    "coding-agent",
+    "deepseek",
+    "desktop-app",
+    "developer-tools",
+    "free",
+    "full-stack",
+    "mcp",
+    "open-source",
+    "pair-programming",
+    "personal-ai-assistant",
+    "terminal",
+    "unlimited",
+    "vibe-coding",
+    "web-development"
+   ],
+   "license": "Apache-2.0",
+   "archived": false,
+   "pushed_at": "2026-12-21T05:41:13Z",
+   "created_at": "2024-07-09T21:21:56Z",
+   "has_releases": true,
+   "utility_score": 73,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 9.8,
+    "popularity": 7.4
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:typescript"
+   ],
+   "category": "AI效率",
+   "one_liner": "免费无限 AI 编码代理，支持桌面、终端和浏览器",
+   "who_needs_it": [
+    "开发者",
+    "AI 编码代理用户",
+    "寻求高效编码工具"
+   ],
+   "ai_summary": true,
+   "intro": "Codebuff 是一个开源 AI 编码助手，通过自然语言指令编辑代码库。Freebuff 是其免费、广告支持版本，无需订阅、无需配置。",
+   "uses": [
+    "自然语言编辑代码",
+    "支持全栈应用部署",
+    "AI 代理辅助开发"
+   ]
+  },
+  {
+   "rank": 32,
+   "rank_change": "↓1",
+   "rank_delta": -1,
    "full_name": "westpoint-io/mimik",
    "owner": "westpoint-io",
    "name": "mimik",
@@ -3070,278 +3215,80 @@
    ]
   },
   {
-   "rank": 31,
-   "rank_change": "↓3",
-   "rank_delta": -3,
-   "full_name": "NVIDIA/physicsnemo",
-   "owner": "NVIDIA",
-   "name": "physicsnemo",
-   "html_url": "https://github.com/NVIDIA/physicsnemo",
-   "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-   "stars": 4342,
-   "stars_period": 325,
-   "growth": 325.0,
-   "forks": 921,
-   "watchers": 66,
-   "language": "Python",
+   "rank": 33,
+   "rank_change": "↓25",
+   "rank_delta": -25,
+   "full_name": "Henglie/Evihcra",
+   "owner": "Henglie",
+   "name": "Evihcra",
+   "html_url": "https://github.com/Henglie/Evihcra",
+   "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+   "stars": 1153,
+   "growth": 50.7,
+   "forks": 65,
+   "watchers": 2,
+   "language": "C++",
    "topics": [
-    "cfd",
-    "deep-learning",
-    "machine-learning",
-    "nvidia-gpu",
-    "nvidia-warp",
-    "pde",
-    "physics",
-    "physics-ai",
-    "pytorch",
-    "scientific-machine-learning",
-    "sciml",
-    "structural-engineering",
-    "weather"
+    "7z",
+    "anti-compression",
+    "archiver",
+    "cli",
+    "compression",
+    "cpp",
+    "deflate",
+    "educational",
+    "encryption",
+    "gdi-plus",
+    "huffman-coding",
+    "lzma2",
+    "win32",
+    "zip",
+    "zip64"
    ],
    "license": "Apache-2.0",
    "archived": false,
-   "pushed_at": "2026-12-21T04:15:37Z",
-   "created_at": "2023-01-26T20:34:45Z",
-   "has_releases": true,
-   "utility_score": 76,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 22.6,
-    "popularity": 6.7
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "trending:python"
-   ],
-   "category": "AI效率",
-   "one_liner": "用 AI 做物理和工程仿真",
-   "who_needs_it": [
-    "科研人员",
-    "仿真工程师"
-   ],
-   "ai_summary": true,
-   "intro": "英伟达开源的框架，用深度学习来学习流体、气象、结构等物理规律，训练好后算得比传统仿真快很多。",
-   "uses": [
-    "用 AI 模型代替耗时的流体/空气动力学计算",
-    "做天气气候类研究",
-    "科研中训练带物理约束的模型"
-   ]
-  },
-  {
-   "rank": 32,
-   "rank_change": "↑7",
-   "rank_delta": 7,
-   "full_name": "QuantumNous/new-api",
-   "owner": "QuantumNous",
-   "name": "new-api",
-   "html_url": "https://github.com/QuantumNous/new-api",
-   "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
-   "stars": 53877,
-   "growth": 80,
-   "forks": 13209,
-   "watchers": 172,
-   "language": "Go",
-   "topics": [
-    "ai-gateway",
-    "api-management",
-    "claude",
-    "deepseek",
-    "gemini",
-    "llm-gateway",
-    "model-routing",
-    "newapi",
-    "openai",
-    "rerank",
-    "self-hosted"
-   ],
-   "license": "AGPL-3.0",
-   "archived": false,
-   "pushed_at": "2026-12-19T05:27:52Z",
-   "created_at": "2023-11-10T19:33:36Z",
-   "has_releases": true,
-   "utility_score": 75,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 9,
-    "cli": 0,
-    "growth": 10.3,
-    "popularity": 8.7
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "topic:self-hosted"
-   ],
-   "category": "AI效率",
-   "one_liner": "AI模型管理调度",
-   "who_needs_it": [
-    "AI开发者",
-    "研究人员",
-    "企业用户"
-   ],
-   "ai_summary": true,
-   "intro": "开源AI网关，自托管LLM网关，支持OpenAI、Claude和Gemini兼容API，模型路由，访问控制，使用跟踪和成本核算。",
-   "uses": [
-    "管理多个AI模型",
-    "监控API使用情况",
-    "控制AI服务访问"
-   ]
-  },
-  {
-   "rank": 33,
-   "rank_change": "↑16",
-   "rank_delta": 16,
-   "full_name": "Rover1218/PixelPerch",
-   "owner": "Rover1218",
-   "name": "PixelPerch",
-   "html_url": "https://github.com/Rover1218/PixelPerch",
-   "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-   "stars": 1760,
-   "growth": 89,
-   "forks": 160,
-   "watchers": 8,
-   "language": "Rust",
-   "topics": [
-    "customization",
-    "desktop-app",
-    "direct2d",
-    "dock",
-    "dynamic-island",
-    "notch",
-    "notch-app",
-    "open-source",
-    "productivity",
-    "ricing",
-    "rust",
-    "taskbar",
-    "taskbar-replacement",
-    "windows",
-    "windows-11",
-    "windows-customization"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-19T15:23:28Z",
-   "created_at": "2026-12-07T09:36:26Z",
+   "pushed_at": "2026-12-13T11:51:24Z",
+   "created_at": "2026-11-28T11:45:22Z",
    "has_releases": true,
    "utility_score": 72,
    "score_detail": {
-    "activity": 25,
+    "activity": 18,
     "license": 10,
     "release": 12,
     "docker": 0,
-    "cli": 0,
-    "growth": 19.8,
-    "popularity": 5.1
+    "cli": 9,
+    "growth": 18.6,
+    "popularity": 4.2
    },
    "unverified": false,
    "streak": 0,
    "sources": [
-    "topic:productivity"
+    "topic:cli"
    ],
-   "category": "其他",
-   "one_liner": "给 Windows 11 加灵动岛和玻璃程序坞",
+   "category": "文档转换",
+   "one_liner": "故意把压缩包变大且能正常解压",
    "who_needs_it": [
-    "Windows 用户",
-    "桌面美化"
+    "测试人员",
+    "好奇尝鲜"
    ],
    "ai_summary": true,
-   "intro": "一个很小的桌面美化软件：屏幕顶部出现类似苹果“灵动岛”的浮岛，底部换成毛玻璃风格的程序坞代替任务栏，含音乐、日历、文件暂存、剪贴板等。",
+   "intro": "“不压缩包”工具：生成比原文件更大的标准格式压缩包，普通解压软件仍能还原出原文件，有图形界面和命令行，纯本地运行。",
    "uses": [
-    "美化 Windows 桌面",
-    "在顶部快速控制音乐、看日程",
-    "临时存放文件和剪贴内容"
+    "按指定倍数放大压缩包体积",
+    "测试上传限速、存储和解压软件的表现"
    ]
   },
   {
    "rank": 34,
-   "rank_change": "↑26",
-   "rank_delta": 26,
-   "full_name": "seeARMS/keystone",
-   "owner": "seeARMS",
-   "name": "keystone",
-   "html_url": "https://github.com/seeARMS/keystone",
-   "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
-   "stars": 1630,
-   "growth": 14,
-   "forks": 185,
-   "watchers": 14,
-   "language": "Python",
-   "topics": [
-    "ai-key",
-    "ai-port",
-    "computer-vision",
-    "face-recognition",
-    "home-assistant",
-    "homelab",
-    "license-plate-recognition",
-    "local-ai",
-    "nvr",
-    "ollama",
-    "onvif",
-    "pgvector",
-    "proxmox",
-    "security-camera",
-    "self-hosted",
-    "semantic-search",
-    "ubiquiti",
-    "unifi",
-    "unifi-protect",
-    "unraid"
-   ],
-   "license": "Apache-2.0",
-   "archived": false,
-   "pushed_at": "2026-12-21T05:41:56Z",
-   "created_at": "2026-12-01T19:40:17Z",
-   "has_releases": true,
-   "utility_score": 72,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 9,
-    "cli": 0,
-    "growth": 10.2,
-    "popularity": 5.3
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "topic:self-hosted"
-   ],
-   "category": "自托管",
-   "one_liner": "让普通摄像头监控也有 AI 识别",
-   "who_needs_it": [
-    "UniFi 用户",
-    "家庭监控"
-   ],
-   "ai_summary": true,
-   "intro": "给 UniFi Protect（Ubiquiti 的家用/商用监控系统）免费补上原本要买专用硬件才有的功能：用大白话搜录像、自动描述事件、第三方摄像头智能检测，模型在本地跑。",
-   "uses": [
-    "用一句话搜监控录像",
-    "让第三方摄像头也能识别人和车",
-    "省下几百美元硬件钱"
-   ]
-  },
-  {
-   "rank": 35,
-   "rank_change": "—",
-   "rank_delta": 0,
+   "rank_change": "↑1",
+   "rank_delta": 1,
    "full_name": "Wangdev0/ebti",
    "owner": "Wangdev0",
    "name": "ebti",
    "html_url": "https://github.com/Wangdev0/ebti",
    "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
    "stars": 1145,
-   "growth": 55.7,
+   "growth": 55.6,
    "forks": 128,
    "watchers": 3,
    "language": "TypeScript",
@@ -3391,185 +3338,45 @@
    ]
   },
   {
-   "rank": 36,
-   "rank_change": "↓17",
-   "rank_delta": -17,
-   "full_name": "Aenvo/MuseLink",
-   "owner": "Aenvo",
-   "name": "MuseLink",
-   "html_url": "https://github.com/Aenvo/MuseLink",
-   "description": "MuseLink extends what Muse can do on your own computers: dispatch tasks to local coding agents with approval and Git-evidence review, run sandboxed commands, and manage multiple devices — through Muse's official connector, without ever touching your account. UI & docs in 简体中文 · English · 日本語 · 한국어.",
-   "stars": 890,
-   "growth": 14,
-   "forks": 162,
-   "watchers": 3,
-   "language": "Rust",
-   "topics": [
-    "access-control",
-    "agent-orchestration",
-    "cloudflare-tunnel",
-    "command-execution",
-    "desktop-app",
-    "file-access",
-    "linux",
-    "macos",
-    "mcp",
-    "multi-agent",
-    "multi-device",
-    "muse",
-    "remote-approval",
-    "rust",
-    "sandbox",
-    "security",
-    "self-hosted",
-    "tailscale",
-    "tauri",
-    "windows"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-20T01:11:53Z",
-   "created_at": "2026-11-24T04:17:14Z",
-   "has_releases": true,
-   "utility_score": 74,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 9,
-    "cli": 0,
-    "growth": 13.7,
-    "popularity": 4.5
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "topic:self-hosted"
-   ],
-   "category": "AI效率",
-   "one_liner": "让 Muse 指挥本机的编程助手",
-   "who_needs_it": [
-    "Muse 用户",
-    "开发者"
-   ],
-   "ai_summary": true,
-   "intro": "一个扩展工具：让 Muse（一款 AI 助手）给你电脑上的 Claude Code、Codex 等派任务，经你批准后在隔离副本里执行，再用改动记录验收，还能管理多台电脑。",
-   "uses": [
-    "用 Muse 远程派编程任务",
-    "高风险操作人工审批",
-    "统一调度多台电脑"
-   ]
-  },
-  {
-   "rank": 37,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "debpalash/VoiceStudio",
-   "owner": "debpalash",
-   "name": "VoiceStudio",
-   "html_url": "https://github.com/debpalash/VoiceStudio",
-   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-   "stars": 131864,
-   "stars_period": 659,
-   "growth": 659.0,
-   "forks": 14839,
-   "watchers": 435,
-   "language": "Python",
-   "topics": [
-    "ai",
-    "audiobook",
-    "cuda",
-    "dubbing",
-    "elevenlabs-alternative",
-    "huggingface",
-    "local-first",
-    "mlx",
-    "omnivoice-studio",
-    "speech-to-text",
-    "text-to-speech",
-    "transcription",
-    "translate",
-    "tts",
-    "voice-ai",
-    "voice-cloning",
-    "voice-generation",
-    "voicestudio",
-    "workflow"
-   ],
-   "license": "AGPL-3.0",
-   "archived": false,
-   "pushed_at": "2026-12-21T04:26:34Z",
-   "created_at": "2026-04-09T21:40:26Z",
-   "has_releases": true,
-   "utility_score": 73,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 16.6,
-    "popularity": 9.3
-   },
-   "unverified": false,
-   "streak": 1,
-   "sources": [
-    "trending",
-    "trending:python"
-   ],
-   "category": "AI效率",
-   "one_liner": "本地语音克隆与设计工具",
-   "who_needs_it": [
-    "内容创作者",
-    "开发者",
-    "语言学习者"
-   ],
-   "ai_summary": true,
-   "intro": "VoiceStudio 是一个开源的本地语音工作室，支持语音克隆、设计、视频配音、听写、转录和有声书制作，覆盖646种语言。",
-   "uses": [
-    "语音克隆",
-    "视频配音",
-    "有声书制作"
-   ]
-  },
-  {
-   "rank": 38,
-   "rank_change": "↑12",
-   "rank_delta": 12,
-   "full_name": "hoppscotch/hoppscotch",
-   "owner": "hoppscotch",
-   "name": "hoppscotch",
-   "html_url": "https://github.com/hoppscotch/hoppscotch",
-   "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
-   "stars": 81186,
-   "growth": 14,
-   "forks": 6329,
-   "watchers": 504,
+   "rank": 35,
+   "rank_change": "↓28",
+   "rank_delta": -28,
+   "full_name": "morluto/rea",
+   "owner": "morluto",
+   "name": "rea",
+   "html_url": "https://github.com/morluto/rea",
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "stars": 505894,
+   "growth": 12,
+   "forks": 120829,
+   "watchers": 1876,
    "language": "TypeScript",
    "topics": [
-    "api",
-    "api-client",
-    "api-rest",
-    "api-testing",
-    "developer-tools",
-    "graphql",
-    "http",
-    "http-client",
-    "pwa",
-    "rest",
-    "rest-api",
-    "spa",
-    "testing",
-    "testing-tools",
-    "tools",
-    "vue",
-    "vuejs",
-    "websocket"
+    "agent-skills",
+    "ai",
+    "android",
+    "claude-code",
+    "cli",
+    "cpp",
+    "dsh-plugin",
+    "html",
+    "java",
+    "javascript",
+    "linux",
+    "mcp",
+    "nodejs",
+    "python",
+    "rea",
+    "react",
+    "rust",
+    "security",
+    "touhou",
+    "typescript"
    ],
    "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-14T13:53:22Z",
-   "created_at": "2019-08-21T13:15:24Z",
+   "pushed_at": "2026-12-21T05:59:24Z",
+   "created_at": "2026-04-14T00:51:32Z",
    "has_releases": true,
    "utility_score": 71,
    "score_detail": {
@@ -3578,31 +3385,81 @@
     "release": 12,
     "docker": 0,
     "cli": 9,
-    "growth": 6.0,
+    "growth": 5.6,
+    "popularity": 9.8
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:cli"
+   ],
+   "category": "安全",
+   "one_liner": "让 AI 拆解软件看它怎么实现的",
+   "who_needs_it": [
+    "逆向研究",
+    "开发者"
+   ],
+   "ai_summary": true,
+   "intro": "逆向分析工具：问你的编程 AI 某个应用、游戏或网站的功能是怎么做的，它能分析到程序底层，给出证据，还能照着思路做一版。注意版权和使用条款。",
+   "uses": [
+    "研究某个功能的实现原理",
+    "分析可疑程序",
+    "对比软件新旧版本改了什么"
+   ]
+  },
+  {
+   "rank": 36,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "tashfeenahmed/freellmapi",
+   "owner": "tashfeenahmed",
+   "name": "freellmapi",
+   "html_url": "https://github.com/tashfeenahmed/freellmapi",
+   "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+   "stars": 67587,
+   "stars_period": 337,
+   "growth": 337.0,
+   "forks": 10271,
+   "watchers": 417,
+   "language": "TypeScript",
+   "topics": [],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-20T09:31:57Z",
+   "created_at": "2026-04-21T13:38:59Z",
+   "has_releases": true,
+   "utility_score": 71,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 15.1,
     "popularity": 9.1
    },
    "unverified": false,
    "streak": 0,
    "sources": [
-    "topic:developer-tools"
+    "trending:typescript"
    ],
-   "category": "开发工具",
-   "one_liner": "开源 API 开发工具",
+   "category": "AI效率",
+   "one_liner": "聚合多个免费 LLM 提供商",
    "who_needs_it": [
-    "后端开发",
-    "API 开发者",
-    "测试工程师"
+    "AI 爱好者",
+    "开发者",
+    "研究人员"
    ],
    "ai_summary": true,
-   "intro": "Hoppscotch 是一个开源 API 开发生态系统，提供离线、本地和云端 API 测试和开发功能，是 Postman 和 Insomnia 的替代品。",
+   "intro": "FreeLLMAPI 聚合了 87 个免费 LLM 提供商的 1,313 个免费模型端点，通过一个 `/v1` API 提供智能路由和自动故障转移。",
    "uses": [
-    "API 测试",
-    "API 设计",
-    "开发者协作"
+    "实验免费 LLM",
+    "聚合多个模型",
+    "智能路由请求"
    ]
   },
   {
-   "rank": 39,
+   "rank": 37,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "qier222/YesPlayMusic",
@@ -3674,150 +3531,7 @@
    ]
   },
   {
-   "rank": 40,
-   "rank_change": "↓3",
-   "rank_delta": -3,
-   "full_name": "Ebony-Vinyl/dsh-our-free-model",
-   "owner": "Ebony-Vinyl",
-   "name": "dsh-our-free-model",
-   "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-   "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-   "stars": 100336,
-   "growth": 291,
-   "forks": 2921,
-   "watchers": 104,
-   "language": "JavaScript",
-   "topics": [
-    "ai-agents",
-    "ai-gateway",
-    "deepseek",
-    "deepseek-harness",
-    "desktop-app",
-    "dsh",
-    "dsh-plugin",
-    "extension-marketplace",
-    "llm",
-    "llm-gateway",
-    "local-ai",
-    "local-studio",
-    "macos",
-    "model-provider",
-    "model-router",
-    "openai-compatible",
-    "self-hosted",
-    "self-update",
-    "trae",
-    "windows-desktop"
-   ],
-   "license": "NOASSERTION",
-   "archived": false,
-   "pushed_at": "2026-12-21T05:49:40Z",
-   "created_at": "2026-09-24T16:17:19Z",
-   "has_releases": true,
-   "utility_score": 73,
-   "score_detail": {
-    "activity": 25,
-    "license": 5,
-    "release": 12,
-    "docker": 9,
-    "cli": 0,
-    "growth": 13.8,
-    "popularity": 8.3
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "topic:self-hosted"
-   ],
-   "category": "AI效率",
-   "one_liner": "免费使用前沿 AI 模型",
-   "who_needs_it": [
-    "AI 爱好者",
-    "开发者",
-    "研究人员"
-   ],
-   "ai_summary": true,
-   "intro": "Our Free Model (OFM) 是一个本地 AI 路由网关，让你免费使用 Kimi 3.1 Pro、DeepSeek v4.1 等前沿模型，支持多账号管理和模型选择。",
-   "uses": [
-    "免费使用 AI 模型",
-    "本地 AI 路由",
-    "多账号管理"
-   ]
-  },
-  {
-   "rank": 41,
-   "rank_change": "↓12",
-   "rank_delta": -12,
-   "full_name": "CodebuffAI/freebuff",
-   "owner": "CodebuffAI",
-   "name": "freebuff",
-   "html_url": "https://github.com/CodebuffAI/freebuff",
-   "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
-   "stars": 14985,
-   "stars_period": 45,
-   "growth": 45.0,
-   "forks": 1643,
-   "watchers": 88,
-   "language": "TypeScript",
-   "topics": [
-    "ai-agent",
-    "ai-coding-agent",
-    "app-builder",
-    "autonomous-agents",
-    "cli",
-    "code-generation",
-    "coding-agent",
-    "deepseek",
-    "desktop-app",
-    "developer-tools",
-    "free",
-    "full-stack",
-    "mcp",
-    "open-source",
-    "pair-programming",
-    "personal-ai-assistant",
-    "terminal",
-    "unlimited",
-    "vibe-coding",
-    "web-development"
-   ],
-   "license": "Apache-2.0",
-   "archived": false,
-   "pushed_at": "2026-12-21T05:41:13Z",
-   "created_at": "2024-07-09T21:21:56Z",
-   "has_releases": true,
-   "utility_score": 73,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 9.8,
-    "popularity": 7.4
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "trending:typescript"
-   ],
-   "category": "AI效率",
-   "one_liner": "免费无限 AI 编码代理，支持桌面、终端和浏览器",
-   "who_needs_it": [
-    "开发者",
-    "AI 编码代理用户",
-    "寻求高效编码工具"
-   ],
-   "ai_summary": true,
-   "intro": "Codebuff 是一个开源 AI 编码助手，通过自然语言指令编辑代码库。Freebuff 是其免费、广告支持版本，无需订阅、无需配置。",
-   "uses": [
-    "自然语言编辑代码",
-    "支持全栈应用部署",
-    "AI 代理辅助开发"
-   ]
-  },
-  {
-   "rank": 42,
+   "rank": 38,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "navidrome/navidrome",
@@ -3883,9 +3597,9 @@
    ]
   },
   {
-   "rank": 43,
-   "rank_change": "↑8",
-   "rank_delta": 8,
+   "rank": 39,
+   "rank_change": "↑12",
+   "rank_delta": 12,
    "full_name": "meshery/meshery",
    "owner": "meshery",
    "name": "meshery",
@@ -3894,7 +3608,7 @@
    "stars": 12600,
    "stars_period": 20,
    "growth": 20.0,
-   "forks": 4582,
+   "forks": 4581,
    "watchers": 71,
    "language": "Go",
    "topics": [
@@ -3955,16 +3669,16 @@
    ]
   },
   {
-   "rank": 44,
-   "rank_change": "↑2",
-   "rank_delta": 2,
+   "rank": 40,
+   "rank_change": "↑6",
+   "rank_delta": 6,
    "full_name": "JJordan0C/owlr-ai",
    "owner": "JJordan0C",
    "name": "owlr-ai",
    "html_url": "https://github.com/JJordan0C/owlr-ai",
    "description": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
    "stars": 1097,
-   "growth": 89,
+   "growth": 81.3,
    "forks": 44,
    "watchers": 2,
    "language": "Rust",
@@ -3991,7 +3705,7 @@
     "release": 12,
     "docker": 0,
     "cli": 0,
-    "growth": 19.8,
+    "growth": 19.6,
     "popularity": 4.1
    },
    "unverified": false,
@@ -4015,262 +3729,138 @@
    ]
   },
   {
-   "rank": 45,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "dagucloud/dagu",
-   "owner": "dagucloud",
-   "name": "dagu",
-   "html_url": "https://github.com/dagucloud/dagu",
-   "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
-   "stars": 4880,
-   "stars_period": 10,
-   "growth": 10.0,
-   "forks": 487,
-   "watchers": 18,
-   "language": "Go",
-   "topics": [
-    "agentic-workflows",
-    "ai-agents",
-    "ai-workflows",
-    "airflow-alternative",
-    "cron",
-    "dag",
-    "data-pipeline",
-    "devops",
-    "durable-execution",
-    "human-in-the-loop",
-    "job-scheduler",
-    "llm",
-    "mcp",
-    "mcp-gateway",
-    "mcp-server",
-    "self-hosted",
-    "task-automation",
-    "workflow-engine",
-    "workflow-orchestration",
-    "workflow-scheduler"
-   ],
-   "license": "GPL-3.0",
-   "archived": false,
-   "pushed_at": "2026-12-21T05:45:37Z",
-   "created_at": "2022-04-22T13:00:42Z",
-   "has_releases": true,
-   "utility_score": 73,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 9,
-    "cli": 5,
-    "growth": 6.2,
-    "popularity": 6.1
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "trending:go"
-   ],
-   "category": "运维部署",
-   "one_liner": "团队工作流编排工具",
-   "who_needs_it": [
-    "运维",
-    "开发者",
-    "自动化爱好者"
-   ],
-   "ai_summary": true,
-   "intro": "Dagu 是一款本地优先的工作流引擎，用于操作和内部自动化，支持声明式 YAML 格式，运行在 Linux、macOS 和 Windows 上，无需外部数据库。",
-   "uses": [
-    "编排复杂工作流",
-    "自动化任务调度",
-    "集成多种任务"
-   ]
-  },
-  {
-   "rank": 46,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "tashfeenahmed/freellmapi",
-   "owner": "tashfeenahmed",
-   "name": "freellmapi",
-   "html_url": "https://github.com/tashfeenahmed/freellmapi",
-   "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-   "stars": 67585,
-   "stars_period": 337,
-   "growth": 337.0,
-   "forks": 10269,
-   "watchers": 417,
+   "rank": 41,
+   "rank_change": "↓1",
+   "rank_delta": -1,
+   "full_name": "ankurmans/caldrin-search-oss",
+   "owner": "ankurmans",
+   "name": "caldrin-search-oss",
+   "html_url": "https://github.com/ankurmans/caldrin-search-oss",
+   "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+   "stars": 942,
+   "growth": 36.2,
+   "forks": 23,
+   "watchers": 1,
    "language": "TypeScript",
-   "topics": [],
-   "license": "MIT",
+   "topics": [
+    "aeo",
+    "ai-visibility",
+    "cloudflare-workers",
+    "mcp",
+    "rank-tracking",
+    "self-hosted",
+    "seo"
+   ],
+   "license": "AGPL-3.0",
    "archived": false,
-   "pushed_at": "2026-12-20T09:31:57Z",
-   "created_at": "2026-04-21T13:38:59Z",
+   "pushed_at": "2026-12-03T16:33:08Z",
+   "created_at": "2026-11-25T06:18:10Z",
    "has_releases": true,
    "utility_score": 71,
    "score_detail": {
-    "activity": 25,
+    "activity": 18,
     "license": 10,
     "release": 12,
-    "docker": 0,
+    "docker": 9,
     "cli": 0,
-    "growth": 15.1,
-    "popularity": 9.1
+    "growth": 17.9,
+    "popularity": 3.7
    },
    "unverified": false,
    "streak": 0,
    "sources": [
-    "trending:typescript"
-   ],
-   "category": "AI效率",
-   "one_liner": "聚合多个免费 LLM 提供商",
-   "who_needs_it": [
-    "AI 爱好者",
-    "开发者",
-    "研究人员"
-   ],
-   "ai_summary": true,
-   "intro": "FreeLLMAPI 聚合了 87 个免费 LLM 提供商的 1,313 个免费模型端点，通过一个 `/v1` API 提供智能路由和自动故障转移。",
-   "uses": [
-    "实验免费 LLM",
-    "聚合多个模型",
-    "智能路由请求"
-   ]
-  },
-  {
-   "rank": 47,
-   "rank_change": "↑7",
-   "rank_delta": 7,
-   "full_name": "degenview/degenview",
-   "owner": "degenview",
-   "name": "degenview",
-   "html_url": "https://github.com/degenview/degenview",
-   "description": "Open-source TradingView alternative with Pine Script & MT5 support",
-   "stars": 619,
-   "stars_period": 38,
-   "growth": 38.0,
-   "forks": 147,
-   "watchers": 11,
-   "language": "Rust",
-   "topics": [
-    "charts",
-    "crypto",
-    "mt5",
-    "pine-script",
-    "pinescript",
-    "stock",
-    "trading",
-    "tradingview"
-   ],
-   "license": "GPL-3.0",
-   "archived": false,
-   "pushed_at": "2026-12-21T02:11:35Z",
-   "created_at": "2026-10-10T06:52:49Z",
-   "has_releases": true,
-   "utility_score": 70,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 18.0,
-    "popularity": 4.8
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "trending:rust"
+    "topic:self-hosted"
    ],
    "category": "数据处理",
-   "one_liner": "开源交易图表工具",
+   "one_liner": "自己搭建的网站 SEO 分析平台",
    "who_needs_it": [
-    "交易者",
-    "投资者",
-    "数据分析师"
+    "站长",
+    "网络营销"
    ],
    "ai_summary": true,
-   "intro": "DegenView 是一个开源交易图表工具，支持加密货币、股票、预测市场和 CoinMarketCap 指数，提供本地 Pine Script 引擎。",
+   "intro": "部署在 Cloudflare 上的搜索优化工具：查关键词、跟踪排名、网站体检、外链分析，还监控 AI 回答里有没有提到你。需自备各数据接口密钥。",
    "uses": [
-    "加密货币交易",
-    "股票分析",
-    "预测市场监控"
+    "提升网站在搜索引擎的排名",
+    "跟踪关键词变化",
+    "省掉昂贵的 SEO 订阅"
    ]
   },
   {
-   "rank": 48,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "shadijhade/glint",
-   "owner": "shadijhade",
-   "name": "glint",
-   "html_url": "https://github.com/shadijhade/glint",
-   "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
-   "stars": 428,
-   "stars_period": 74,
-   "growth": 74.0,
-   "forks": 34,
-   "watchers": 3,
-   "language": "Rust",
+   "rank": 42,
+   "rank_change": "↓32",
+   "rank_delta": -32,
+   "full_name": "n8n-io/n8n",
+   "owner": "n8n-io",
+   "name": "n8n",
+   "html_url": "https://github.com/n8n-io/n8n",
+   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+   "stars": 214809,
+   "growth": 0.0,
+   "forks": 61912,
+   "watchers": 1201,
+   "language": "TypeScript",
    "topics": [
-    "desktop-app",
-    "disk-usage",
-    "dual-pane",
-    "fd",
-    "file-explorer",
-    "file-manager",
-    "file-search",
-    "gpui",
-    "mft",
-    "ntfs",
-    "ripgrep",
-    "rust",
-    "search",
-    "time-machine",
-    "treemap",
-    "windows",
-    "windows-10",
-    "windows-11"
+    "ai",
+    "apis",
+    "automation",
+    "cli",
+    "data-flow",
+    "development",
+    "integration-framework",
+    "integrations",
+    "ipaas",
+    "low-code",
+    "low-code-platform",
+    "mcp",
+    "mcp-client",
+    "mcp-server",
+    "n8n",
+    "no-code",
+    "self-hosted",
+    "typescript",
+    "workflow",
+    "workflow-automation"
    ],
-   "license": "MIT",
+   "license": "NOASSERTION",
    "archived": false,
-   "pushed_at": "2026-12-20T21:17:42Z",
-   "created_at": "2025-11-22T12:16:04Z",
+   "pushed_at": "2026-12-21T06:01:25Z",
+   "created_at": "2019-06-22T09:24:21Z",
    "has_releases": true,
    "utility_score": 70,
    "score_detail": {
     "activity": 25,
-    "license": 10,
+    "license": 5,
     "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 19.4,
-    "popularity": 3.8
+    "docker": 9,
+    "cli": 9,
+    "growth": 0.0,
+    "popularity": 9.7
    },
    "unverified": false,
    "streak": 0,
    "sources": [
-    "trending:rust"
+    "topic:cli",
+    "topic:self-hosted"
    ],
-   "category": "前端UI",
-   "one_liner": "快速原生文件探索器",
+   "category": "AI效率",
+   "one_liner": "拖拽连线做自动化流程和 AI 代理",
    "who_needs_it": [
-    "Windows 用户",
-    "开发者",
-    "文件管理爱好者"
+    "运营",
+    "效率党",
+    "开发者"
    ],
    "ai_summary": true,
-   "intro": "Glint 是一款快速的原生 Windows 文件探索器，具有文件夹即时打开、文件夹大小显示、即时搜索、磁盘使用图等功能，使用 Rust 编写。",
+   "intro": "知名的工作流自动化平台，用画布把各种应用串起来，可接上千种服务和 AI，也能写代码，支持自己部署。许可为“公平代码”，商用转售有限制。",
    "uses": [
-    "快速文件搜索",
-    "查看文件夹大小",
-    "高效文件管理"
+    "收到邮件自动整理并通知",
+    "定时抓数据生成报表",
+    "搭建能办事的 AI 助手"
    ]
   },
   {
-   "rank": 49,
-   "rank_change": "↓1",
-   "rank_delta": -1,
+   "rank": 43,
+   "rank_change": "↑5",
+   "rank_delta": 5,
    "full_name": "yikart/AiToEarn",
    "owner": "yikart",
    "name": "AiToEarn",
@@ -4335,7 +3925,7 @@
    ]
   },
   {
-   "rank": 50,
+   "rank": 44,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "zzet/gortex",
@@ -4396,7 +3986,137 @@
    ]
   },
   {
-   "rank": 51,
+   "rank": 45,
+   "rank_change": "↑9",
+   "rank_delta": 9,
+   "full_name": "degenview/degenview",
+   "owner": "degenview",
+   "name": "degenview",
+   "html_url": "https://github.com/degenview/degenview",
+   "description": "Open-source TradingView alternative with Pine Script & MT5 support",
+   "stars": 619,
+   "stars_period": 38,
+   "growth": 38.0,
+   "forks": 147,
+   "watchers": 11,
+   "language": "Rust",
+   "topics": [
+    "charts",
+    "crypto",
+    "mt5",
+    "pine-script",
+    "pinescript",
+    "stock",
+    "trading",
+    "tradingview"
+   ],
+   "license": "GPL-3.0",
+   "archived": false,
+   "pushed_at": "2026-12-21T02:11:35Z",
+   "created_at": "2026-10-10T06:52:49Z",
+   "has_releases": true,
+   "utility_score": 70,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 18.0,
+    "popularity": 4.8
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:rust"
+   ],
+   "category": "数据处理",
+   "one_liner": "开源交易图表工具",
+   "who_needs_it": [
+    "交易者",
+    "投资者",
+    "数据分析师"
+   ],
+   "ai_summary": true,
+   "intro": "DegenView 是一个开源交易图表工具，支持加密货币、股票、预测市场和 CoinMarketCap 指数，提供本地 Pine Script 引擎。",
+   "uses": [
+    "加密货币交易",
+    "股票分析",
+    "预测市场监控"
+   ]
+  },
+  {
+   "rank": 46,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "shadijhade/glint",
+   "owner": "shadijhade",
+   "name": "glint",
+   "html_url": "https://github.com/shadijhade/glint",
+   "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
+   "stars": 429,
+   "stars_period": 74,
+   "growth": 74.0,
+   "forks": 34,
+   "watchers": 3,
+   "language": "Rust",
+   "topics": [
+    "desktop-app",
+    "disk-usage",
+    "dual-pane",
+    "fd",
+    "file-explorer",
+    "file-manager",
+    "file-search",
+    "gpui",
+    "mft",
+    "ntfs",
+    "ripgrep",
+    "rust",
+    "search",
+    "time-machine",
+    "treemap",
+    "windows",
+    "windows-10",
+    "windows-11"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-20T21:17:42Z",
+   "created_at": "2025-11-22T12:16:04Z",
+   "has_releases": true,
+   "utility_score": 70,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 19.4,
+    "popularity": 3.8
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:rust"
+   ],
+   "category": "前端UI",
+   "one_liner": "快速原生文件探索器",
+   "who_needs_it": [
+    "Windows 用户",
+    "开发者",
+    "文件管理爱好者"
+   ],
+   "ai_summary": true,
+   "intro": "Glint 是一款快速的原生 Windows 文件探索器，具有文件夹即时打开、文件夹大小显示、即时搜索、磁盘使用图等功能，使用 Rust 编写。",
+   "uses": [
+    "快速文件搜索",
+    "查看文件夹大小",
+    "高效文件管理"
+   ]
+  },
+  {
+   "rank": 47,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "mistralai/mistral-vibe",
@@ -4447,7 +4167,7 @@
    ]
   },
   {
-   "rank": 52,
+   "rank": 48,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "strelov1/freehire",
@@ -4519,9 +4239,406 @@
    ]
   },
   {
+   "rank": 49,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "mingzi206-gh/GemBridge",
+   "owner": "mingzi206-gh",
+   "name": "GemBridge",
+   "html_url": "https://github.com/mingzi206-gh/GemBridge",
+   "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+   "stars": 765,
+   "growth": 51.6,
+   "forks": 80,
+   "watchers": 0,
+   "language": "Python",
+   "topics": [
+    "ai-agents",
+    "antigravity",
+    "developer-tools",
+    "gemini",
+    "mcp",
+    "oauth2",
+    "sqlite",
+    "tailscale",
+    "tailscale-funnel"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-17T08:09:22Z",
+   "created_at": "2026-12-06T10:15:39Z",
+   "has_releases": true,
+   "utility_score": 69,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 18.6,
+    "popularity": 3.7
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:developer-tools"
+   ],
+   "category": "AI效率",
+   "one_liner": "让网页版 AI 直接读写本地代码",
+   "who_needs_it": [
+    "开发者"
+   ],
+   "ai_summary": true,
+   "intro": "在本机开一个桥梁服务，让网页版 Gemini、Claude 通过加密连接访问你电脑上的项目，并自动做存档点方便回退。开放本机给外网有风险，需谨慎设置权限。",
+   "uses": [
+    "用网页版 AI 改本地项目",
+    "不另买接口额度",
+    "改坏了一键回到存档点"
+   ]
+  },
+  {
+   "rank": 50,
+   "rank_change": "↑7",
+   "rank_delta": 7,
+   "full_name": "guruswarupa/PearUI",
+   "owner": "guruswarupa",
+   "name": "PearUI",
+   "html_url": "https://github.com/guruswarupa/PearUI",
+   "description": "The best of Mac, Linux and Windows, on your Windows PC.",
+   "stars": 403,
+   "growth": 15.7,
+   "forks": 22,
+   "watchers": 5,
+   "language": "C#",
+   "topics": [
+    "control-center",
+    "csharp",
+    "customization",
+    "desktop-customization",
+    "desktop-environment",
+    "dock",
+    "launcher",
+    "macos",
+    "macos-theme",
+    "menu-bar",
+    "open-source",
+    "productivity",
+    "ricing",
+    "spotlight-search",
+    "stage-manager",
+    "tiling-window-manager",
+    "window-manager",
+    "windows",
+    "windows-11",
+    "windows-shell"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-11T07:29:53Z",
+   "created_at": "2026-11-25T15:36:15Z",
+   "has_releases": true,
+   "utility_score": 69,
+   "score_detail": {
+    "activity": 18,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 16.1,
+    "popularity": 3.8
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:productivity"
+   ],
+   "category": "其他",
+   "one_liner": "让 Windows 用起来像 Mac 和 Linux",
+   "who_needs_it": [
+    "Windows 用户",
+    "桌面美化"
+   ],
+   "ai_summary": true,
+   "intro": "在现有 Windows 上叠加 Mac 的顶部菜单栏、程序坞、搜索、控制中心，以及 Linux 的快捷键和窗口平铺。免费开源，可完全还原。",
+   "uses": [
+    "换一套 Mac 风格桌面",
+    "用快捷键自动排列窗口"
+   ]
+  },
+  {
+   "rank": 51,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "ollama/ollama",
+   "owner": "ollama",
+   "name": "ollama",
+   "html_url": "https://github.com/ollama/ollama",
+   "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+   "stars": 190905,
+   "stars_period": 140,
+   "growth": 140.0,
+   "forks": 19757,
+   "watchers": 1069,
+   "language": "Go",
+   "topics": [
+    "deepseek",
+    "gemma",
+    "glm",
+    "go",
+    "golang",
+    "gpt-oss",
+    "llama",
+    "llm",
+    "llms",
+    "minimax",
+    "mistral",
+    "muse",
+    "ollama",
+    "qwen"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-21T04:34:54Z",
+   "created_at": "2023-06-26T19:39:32Z",
+   "has_releases": true,
+   "utility_score": 68,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 11.1,
+    "popularity": 9.6
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:go"
+   ],
+   "category": "AI效率",
+   "one_liner": "本地 AI 模型管理工具",
+   "who_needs_it": [
+    "AI 爱好者",
+    "开发者",
+    "研究人员"
+   ],
+   "ai_summary": true,
+   "intro": "Ollama 提供本地 AI 模型管理，支持多种模型如 Inkling、Kimi、GLM 等，保护隐私，方便开发者使用。",
+   "uses": [
+    "本地模型运行",
+    "AI 模型管理",
+    "隐私保护"
+   ]
+  },
+  {
+   "rank": 52,
+   "rank_change": "↓41",
+   "rank_delta": -41,
+   "full_name": "Graphify-Labs/graphify",
+   "owner": "Graphify-Labs",
+   "name": "graphify",
+   "html_url": "https://github.com/Graphify-Labs/graphify",
+   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+   "stars": 163300,
+   "growth": 3,
+   "forks": 15801,
+   "watchers": 446,
+   "language": "Python",
+   "topics": [
+    "ai-agents",
+    "antigravity",
+    "ast",
+    "claude-code",
+    "code-analysis",
+    "code-search",
+    "codex",
+    "cursor",
+    "developer-tools",
+    "gemini",
+    "graphify",
+    "graphrag",
+    "knowledge-graph",
+    "leiden",
+    "llm",
+    "mcp",
+    "openclaw",
+    "rag",
+    "skills",
+    "tree-sitter"
+   ],
+   "license": "Apache-2.0",
+   "archived": false,
+   "pushed_at": "2026-12-20T21:13:47Z",
+   "created_at": "2026-04-03T15:49:07Z",
+   "has_releases": true,
+   "utility_score": 68,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 3.0,
+    "popularity": 9.3
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:developer-tools"
+   ],
+   "category": "开发工具",
+   "one_liner": "把整个项目变成可查询的知识图谱",
+   "who_needs_it": [
+    "开发者",
+    "研究者"
+   ],
+   "ai_summary": true,
+   "intro": "一个编程 AI 技能：读取代码、文档、数据库结构、PDF 等，画出它们之间的关系图，之后 AI 查图就行，不用每次通读，省用量。",
+   "uses": [
+    "快速看懂陌生项目结构",
+    "找出模块之间的关联",
+    "让 AI 回答更省额度"
+   ]
+  },
+  {
    "rank": 53,
-   "rank_change": "↓49",
-   "rank_delta": -49,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "thedotmack/claude-mem",
+   "owner": "thedotmack",
+   "name": "claude-mem",
+   "html_url": "https://github.com/thedotmack/claude-mem",
+   "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+   "stars": 123633,
+   "stars_period": 144,
+   "growth": 144.0,
+   "forks": 10895,
+   "watchers": 376,
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "ai-memory",
+    "anthropic",
+    "artificial-intelligence",
+    "chromadb",
+    "claude",
+    "claude-agent-sdk",
+    "claude-agents",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "embeddings",
+    "long-term-memory",
+    "mem0",
+    "memory-engine",
+    "openmemory",
+    "rag",
+    "sqlite",
+    "supermemory"
+   ],
+   "license": "Apache-2.0",
+   "archived": false,
+   "pushed_at": "2026-12-21T05:35:46Z",
+   "created_at": "2025-08-31T20:50:03Z",
+   "has_releases": true,
+   "utility_score": 68,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 11.4,
+    "popularity": 9.2
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:typescript"
+   ],
+   "category": "AI效率",
+   "one_liner": "AI 代理会话记忆工具",
+   "who_needs_it": [
+    "AI 研究者",
+    "开发者",
+    "AI 代理用户"
+   ],
+   "ai_summary": true,
+   "intro": "Claude-Mem 为 AI 代理提供会话记忆功能，记录代理在会话中的行为，并在未来会话中注入相关上下文，提高效率。",
+   "uses": [
+    "AI 代理记忆",
+    "会话上下文保存",
+    "提高代理效率"
+   ]
+  },
+  {
+   "rank": 54,
+   "rank_change": "↓53",
+   "rank_delta": -53,
+   "full_name": "LewisOrton/tailremote",
+   "owner": "LewisOrton",
+   "name": "tailremote",
+   "html_url": "https://github.com/LewisOrton/tailremote",
+   "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "stars": 12541,
+   "growth": 9,
+   "forks": 1067,
+   "watchers": 23,
+   "language": "C",
+   "topics": [
+    "hevc",
+    "hyprland",
+    "linux",
+    "low-latency",
+    "macos",
+    "omarchy",
+    "remote-desktop",
+    "screen-sharing",
+    "self-hosted",
+    "tailscale",
+    "virtual-display",
+    "webrtc",
+    "windows"
+   ],
+   "license": "AGPL-3.0",
+   "archived": false,
+   "pushed_at": "2026-12-19T14:05:45Z",
+   "created_at": "2026-12-02T11:33:28Z",
+   "has_releases": true,
+   "utility_score": 68,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 9,
+    "cli": 0,
+    "growth": 5.4,
+    "popularity": 6.7
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "topic:self-hosted"
+   ],
+   "category": "网络调试",
+   "one_liner": "很小很快的远程桌面",
+   "who_needs_it": [
+    "远程办公",
+    "个人用户"
+   ],
+   "ai_summary": true,
+   "intro": "远程控制 Mac、Windows 电脑的工具，被控端仅约 0.5MB，通过 Tailscale（私有组网工具）或局域网连接，用浏览器就能看，主打低延迟。",
+   "uses": [
+    "在外用平板或手机操作家里电脑",
+    "低延迟远程办公"
+   ]
+  },
+  {
+   "rank": 55,
+   "rank_change": "↓51",
+   "rank_delta": -51,
    "full_name": "AienTech/dossier",
    "owner": "AienTech",
    "name": "dossier",
@@ -4581,135 +4698,6 @@
     "生成定制简历",
     "跟踪求职进度",
     "保护个人隐私"
-   ]
-  },
-  {
-   "rank": 54,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "51bodila/all-uncensored-ai",
-   "owner": "51bodila",
-   "name": "all-uncensored-ai",
-   "html_url": "https://github.com/51bodila/all-uncensored-ai",
-   "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-   "stars": 8279,
-   "growth": 784.0,
-   "forks": 900,
-   "watchers": 45,
-   "language": "Python",
-   "topics": [
-    "abliterated",
-    "cli",
-    "gguf",
-    "llm",
-    "local-ai",
-    "local-llm",
-    "offline-ai",
-    "ollama",
-    "privacy",
-    "python",
-    "self-hosted",
-    "uncensored",
-    "uncensored-ai"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-18T20:22:39Z",
-   "created_at": "2026-12-10T16:25:28Z",
-   "has_releases": false,
-   "utility_score": 69,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 0,
-    "docker": 9,
-    "cli": 9,
-    "growth": 24.5,
-    "popularity": 6.8,
-    "unverified": -15
-   },
-   "unverified": true,
-   "streak": 0,
-   "sources": [
-    "topic:cli",
-    "topic:self-hosted"
-   ],
-   "category": "AI效率",
-   "one_liner": "在自己电脑手机上跑不设限的本地 AI",
-   "who_needs_it": [
-    "本地AI爱好者"
-   ],
-   "ai_summary": true,
-   "intro": "一条命令检测设备、挑选合适模型并用 Ollama（本地模型运行工具）装好，离线免费、内容不上传。所选模型去掉了安全限制，回答可能错误或有害，需自行负责。",
-   "uses": [
-    "离线使用聊天 AI",
-    "按电脑配置选模型"
-   ]
-  },
-  {
-   "rank": 55,
-   "rank_change": "↓10",
-   "rank_delta": -10,
-   "full_name": "sherwinvishesh/Intelligent-Model-Router",
-   "owner": "sherwinvishesh",
-   "name": "Intelligent-Model-Router",
-   "html_url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
-   "description": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
-   "stars": 1108,
-   "growth": 33,
-   "forks": 157,
-   "watchers": 2,
-   "language": "Python",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "anthropic",
-    "claude",
-    "claude-code",
-    "cost-optimization",
-    "developer-tools",
-    "llm",
-    "llm-router",
-    "llmops",
-    "model-routing",
-    "modernbert",
-    "openai",
-    "prompt-classification",
-    "python"
-   ],
-   "license": "Apache-2.0",
-   "archived": false,
-   "pushed_at": "2026-12-15T22:07:07Z",
-   "created_at": "2026-11-25T20:49:21Z",
-   "has_releases": true,
-   "utility_score": 69,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 17.7,
-    "popularity": 4.5
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "topic:developer-tools"
-   ],
-   "category": "AI效率",
-   "one_liner": "智能路由AI模型，节省使用成本",
-   "who_needs_it": [
-    "AI开发者",
-    "企业用户",
-    "科研人员"
-   ],
-   "ai_summary": true,
-   "intro": "Intelligent Model Router 是一个免费开源的AI模型路由工具，根据提示内容自动选择最合适的AI模型，帮助用户节省成本，提高效率。",
-   "uses": [
-    "自动选择最经济的AI模型",
-    "优化AI使用成本",
-    "提高AI任务处理效率"
    ]
   },
   {
@@ -4782,202 +4770,63 @@
   },
   {
    "rank": 57,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "mingzi206-gh/GemBridge",
-   "owner": "mingzi206-gh",
-   "name": "GemBridge",
-   "html_url": "https://github.com/mingzi206-gh/GemBridge",
-   "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
-   "stars": 765,
-   "growth": 51.6,
-   "forks": 80,
-   "watchers": 0,
+   "rank_change": "↓41",
+   "rank_delta": -41,
+   "full_name": "yt-dlp/yt-dlp",
+   "owner": "yt-dlp",
+   "name": "yt-dlp",
+   "html_url": "https://github.com/yt-dlp/yt-dlp",
+   "description": "A feature-rich command-line audio/video downloader",
+   "stars": 217130,
+   "growth": 1,
+   "forks": 19273,
+   "watchers": 1004,
    "language": "Python",
    "topics": [
-    "ai-agents",
-    "antigravity",
-    "developer-tools",
-    "gemini",
-    "mcp",
-    "oauth2",
-    "sqlite",
-    "tailscale",
-    "tailscale-funnel"
+    "cli",
+    "downloader",
+    "python",
+    "sponsorblock",
+    "youtube-dl",
+    "youtube-downloader",
+    "yt-dlp"
    ],
-   "license": "MIT",
+   "license": "Unlicense",
    "archived": false,
-   "pushed_at": "2026-12-17T08:09:22Z",
-   "created_at": "2026-12-06T10:15:39Z",
+   "pushed_at": "2026-12-18T23:20:38Z",
+   "created_at": "2020-10-26T04:22:55Z",
    "has_releases": true,
-   "utility_score": 69,
+   "utility_score": 67,
    "score_detail": {
     "activity": 25,
     "license": 10,
     "release": 12,
     "docker": 0,
-    "cli": 0,
-    "growth": 18.6,
-    "popularity": 3.7
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "topic:developer-tools"
-   ],
-   "category": "AI效率",
-   "one_liner": "让网页版 AI 直接读写本地代码",
-   "who_needs_it": [
-    "开发者"
-   ],
-   "ai_summary": true,
-   "intro": "在本机开一个桥梁服务，让网页版 Gemini、Claude 通过加密连接访问你电脑上的项目，并自动做存档点方便回退。开放本机给外网有风险，需谨慎设置权限。",
-   "uses": [
-    "用网页版 AI 改本地项目",
-    "不另买接口额度",
-    "改坏了一键回到存档点"
-   ]
-  },
-  {
-   "rank": 58,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "ollama/ollama",
-   "owner": "ollama",
-   "name": "ollama",
-   "html_url": "https://github.com/ollama/ollama",
-   "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "stars": 190903,
-   "stars_period": 140,
-   "growth": 140.0,
-   "forks": 19757,
-   "watchers": 1069,
-   "language": "Go",
-   "topics": [
-    "deepseek",
-    "gemma",
-    "glm",
-    "go",
-    "golang",
-    "gpt-oss",
-    "llama",
-    "llm",
-    "llms",
-    "minimax",
-    "mistral",
-    "muse",
-    "ollama",
-    "qwen"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-21T04:34:54Z",
-   "created_at": "2023-06-26T19:39:32Z",
-   "has_releases": true,
-   "utility_score": 68,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 11.1,
+    "cli": 9,
+    "growth": 1.5,
     "popularity": 9.6
    },
    "unverified": false,
    "streak": 0,
    "sources": [
-    "trending:go"
+    "topic:cli"
    ],
-   "category": "AI效率",
-   "one_liner": "本地 AI 模型管理工具",
+   "category": "命令行工具",
+   "one_liner": "下载上千个网站的视频和音频",
    "who_needs_it": [
-    "AI 爱好者",
-    "开发者",
-    "研究人员"
+    "普通用户",
+    "收藏党"
    ],
    "ai_summary": true,
-   "intro": "Ollama 提供本地 AI 模型管理，支持多种模型如 Inkling、Kimi、GLM 等，保护隐私，方便开发者使用。",
+   "intro": "非常知名的命令行下载工具，支持 YouTube、B站等上千个网站，可选清晰度、提取音频、下载字幕。下载内容请遵守版权和网站规定。",
    "uses": [
-    "本地模型运行",
-    "AI 模型管理",
-    "隐私保护"
+    "保存视频离线看",
+    "只提取音频做播客或音乐",
+    "批量下载整个播放列表"
    ]
   },
   {
-   "rank": 59,
-   "rank_change": "NEW",
-   "rank_delta": null,
-   "full_name": "thedotmack/claude-mem",
-   "owner": "thedotmack",
-   "name": "claude-mem",
-   "html_url": "https://github.com/thedotmack/claude-mem",
-   "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-   "stars": 123634,
-   "stars_period": 144,
-   "growth": 144.0,
-   "forks": 10895,
-   "watchers": 376,
-   "language": "TypeScript",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "ai-memory",
-    "anthropic",
-    "artificial-intelligence",
-    "chromadb",
-    "claude",
-    "claude-agent-sdk",
-    "claude-agents",
-    "claude-code",
-    "claude-code-plugin",
-    "claude-skills",
-    "embeddings",
-    "long-term-memory",
-    "mem0",
-    "memory-engine",
-    "openmemory",
-    "rag",
-    "sqlite",
-    "supermemory"
-   ],
-   "license": "Apache-2.0",
-   "archived": false,
-   "pushed_at": "2026-12-21T05:35:46Z",
-   "created_at": "2025-08-31T20:50:03Z",
-   "has_releases": true,
-   "utility_score": 68,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 0,
-    "growth": 11.4,
-    "popularity": 9.2
-   },
-   "unverified": false,
-   "streak": 0,
-   "sources": [
-    "trending:typescript"
-   ],
-   "category": "AI效率",
-   "one_liner": "AI 代理会话记忆工具",
-   "who_needs_it": [
-    "AI 研究者",
-    "开发者",
-    "AI 代理用户"
-   ],
-   "ai_summary": true,
-   "intro": "Claude-Mem 为 AI 代理提供会话记忆功能，记录代理在会话中的行为，并在未来会话中注入相关上下文，提高效率。",
-   "uses": [
-    "AI 代理记忆",
-    "会话上下文保存",
-    "提高代理效率"
-   ]
-  },
-  {
-   "rank": 60,
+   "rank": 58,
    "rank_change": "NEW",
    "rank_delta": null,
    "full_name": "TauricResearch/TradingAgents",
@@ -4988,7 +4837,7 @@
    "stars": 126912,
    "stars_period": 102,
    "growth": 102.0,
-   "forks": 24217,
+   "forks": 24218,
    "watchers": 935,
    "language": "TypeScript",
    "topics": [
@@ -5033,6 +4882,124 @@
     "基于 AI 提供投资建议",
     "多语言支持金融研究"
    ]
+  },
+  {
+   "rank": 59,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "micro-editor/micro",
+   "owner": "micro-editor",
+   "name": "micro",
+   "html_url": "https://github.com/micro-editor/micro",
+   "description": "A modern and intuitive terminal-based text editor",
+   "stars": 30137,
+   "stars_period": 3,
+   "growth": 3.0,
+   "forks": 1426,
+   "watchers": 250,
+   "language": "Go",
+   "topics": [
+    "command-line",
+    "cross-platform",
+    "editor",
+    "go",
+    "golang",
+    "micro",
+    "terminal",
+    "text-editor"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-21T00:23:31Z",
+   "created_at": "2016-03-11T02:06:28Z",
+   "has_releases": true,
+   "utility_score": 67,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 9,
+    "growth": 3.1,
+    "popularity": 8.0
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:go"
+   ],
+   "category": "命令行工具",
+   "one_liner": "终端文本编辑器，易用且功能强大",
+   "who_needs_it": [
+    "开发者",
+    "系统管理员",
+    "终端用户"
+   ],
+   "ai_summary": true,
+   "intro": "micro 是一款现代化的终端文本编辑器，旨在易用且直观，同时充分利用现代终端的功能。它是一个单文件、自包含的静态二进制文件，无需依赖，可立即下载使用。micro 旨在成为 nano 编辑器的继任者，易于安装和使用，适合喜欢在终端工作或经常通过 SSH 编辑文件的人。",
+   "uses": [
+    "快速编辑文件",
+    "终端环境下的代码编写",
+    "SSH 远程文件编辑"
+   ]
+  },
+  {
+   "rank": 60,
+   "rank_change": "NEW",
+   "rank_delta": null,
+   "full_name": "livekit/agents",
+   "owner": "livekit",
+   "name": "agents",
+   "html_url": "https://github.com/livekit/agents",
+   "description": "A framework for building realtime voice AI agents 🤖🎙️📹 ",
+   "stars": 15917,
+   "stars_period": 81,
+   "growth": 81.0,
+   "forks": 4401,
+   "watchers": 103,
+   "language": "Python",
+   "topics": [
+    "agents",
+    "ai",
+    "openai",
+    "real-time",
+    "video",
+    "voice"
+   ],
+   "license": "Apache-2.0",
+   "archived": false,
+   "pushed_at": "2026-12-21T04:28:30Z",
+   "created_at": "2023-10-19T23:00:55Z",
+   "has_releases": true,
+   "utility_score": 67,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 12.1,
+    "popularity": 7.8
+   },
+   "unverified": false,
+   "streak": 0,
+   "sources": [
+    "trending:python"
+   ],
+   "category": "AI效率",
+   "one_liner": "构建实时语音 AI 代理框架",
+   "who_needs_it": [
+    "AI 开发者",
+    "语音工程师",
+    "实时应用开发者"
+   ],
+   "ai_summary": true,
+   "intro": "Agents 是一个用于构建实时、可编程参与者的框架，这些参与者可以在服务器上运行。使用它来创建能够看、听、理解的对话式、多模态语音代理。",
+   "uses": [
+    "构建语音 AI 应用",
+    "实时多模态交互",
+    "集成 STT 和 LLM"
+   ]
   }
  ],
  "weekly": [
@@ -5043,9 +5010,9 @@
    "name": "cinetic",
    "html_url": "https://github.com/Leonxlnx/cinetic",
    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-   "stars": 7355,
+   "stars": 7373,
    "stars_period": 3365,
-   "forks": 481,
+   "forks": 482,
    "watchers": 12,
    "language": "TypeScript",
    "topics": [
@@ -5082,7 +5049,7 @@
    "name": "anarlog",
    "html_url": "https://github.com/fastrepl/anarlog",
    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-   "stars": 11961,
+   "stars": 11964,
    "stars_period": 1152,
    "forks": 943,
    "watchers": 37,
@@ -5159,9 +5126,9 @@
    "name": "GNM",
    "html_url": "https://github.com/google/GNM",
    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-   "stars": 4705,
+   "stars": 4725,
    "stars_period": 1591,
-   "forks": 415,
+   "forks": 418,
    "watchers": 55,
    "language": "Python",
    "topics": [
@@ -5264,9 +5231,9 @@
    "name": "immich",
    "html_url": "https://github.com/immich-app/immich",
    "description": "High performance self-hosted photo and video management solution.",
-   "stars": 123137,
+   "stars": 123145,
    "stars_period": 847,
-   "forks": 7994,
+   "forks": 7995,
    "watchers": 390,
    "language": "TypeScript",
    "topics": [
@@ -5314,9 +5281,9 @@
    "name": "agentic-awesome-skills",
    "html_url": "https://github.com/sickn33/agentic-awesome-skills",
    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-   "stars": 52967,
+   "stars": 52975,
    "stars_period": 704,
-   "forks": 7651,
+   "forks": 7652,
    "watchers": 305,
    "language": "Python",
    "topics": [
@@ -5368,9 +5335,9 @@
    "name": "knolo-core",
    "html_url": "https://github.com/HiveForensics-AI/knolo-core",
    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-   "stars": 944,
+   "stars": 946,
    "stars_period": 348,
-   "forks": 338,
+   "forks": 339,
    "watchers": 62,
    "language": "JavaScript",
    "topics": [
@@ -5464,7 +5431,7 @@
    "name": "ds4",
    "html_url": "https://github.com/antirez/ds4",
    "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-   "stars": 25117,
+   "stars": 25120,
    "stars_period": 279,
    "forks": 2460,
    "watchers": 176,
@@ -5619,9 +5586,9 @@
    "name": "VoiceStudio",
    "html_url": "https://github.com/debpalash/VoiceStudio",
    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-   "stars": 131864,
+   "stars": 131887,
    "stars_period": 659,
-   "forks": 14839,
+   "forks": 14840,
    "watchers": 435,
    "language": "Python",
    "topics": [
@@ -5672,7 +5639,7 @@
    "name": "OpenHack",
    "html_url": "https://github.com/openhackai/OpenHack",
    "description": "The #1 Open Source Pentest Harness",
-   "stars": 3185,
+   "stars": 3190,
    "stars_period": 511,
    "forks": 566,
    "watchers": 11,
@@ -5714,9 +5681,9 @@
    "name": "harness2",
    "html_url": "https://github.com/google-research/harness2",
    "description": "",
-   "stars": 31161,
+   "stars": 31171,
    "stars_period": 352,
-   "forks": 3091,
+   "forks": 3093,
    "watchers": 138,
    "language": "Python",
    "topics": [],
@@ -5848,7 +5815,7 @@
    "name": "Claude-Red",
    "html_url": "https://github.com/SnailSploit/Claude-Red",
    "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-   "stars": 13087,
+   "stars": 13092,
    "stars_period": 188,
    "forks": 1852,
    "watchers": 94,
@@ -5888,7 +5855,7 @@
    "name": "jcode",
    "html_url": "https://github.com/1jehuang/jcode",
    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-   "stars": 23174,
+   "stars": 23178,
    "stars_period": 180,
    "forks": 2736,
    "watchers": 113,
@@ -6057,9 +6024,9 @@
    "name": "ag-ui",
    "html_url": "https://github.com/ag-ui-protocol/ag-ui",
    "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-   "stars": 23485,
+   "stars": 23489,
    "stars_period": 57,
-   "forks": 2070,
+   "forks": 2071,
    "watchers": 106,
    "language": "TypeScript",
    "topics": [
@@ -6167,10 +6134,10 @@
    "name": "cinetic",
    "html_url": "https://github.com/Leonxlnx/cinetic",
    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-   "stars": 7355,
+   "stars": 7373,
    "stars_period": 1369,
    "growth": 1369.0,
-   "forks": 481,
+   "forks": 482,
    "watchers": 12,
    "language": "TypeScript",
    "topics": [
@@ -6208,7 +6175,13 @@
     "独立开发者",
     "产品运营"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "一个给 AI 编程助手用的动画制作技能。你描述想要的片子，它帮忙写脚本、做动画、配音乐卡点，最后给你成片和可修改的源代码。",
+   "uses": [
+    "做产品发布宣传片",
+    "做功能演示、讲解动画",
+    "改代码就能重新出片，不用学剪辑软件"
+   ]
   },
   {
    "rank": 2,
@@ -6217,10 +6190,10 @@
    "name": "GNM",
    "html_url": "https://github.com/google/GNM",
    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-   "stars": 4705,
+   "stars": 4725,
    "stars_period": 1240,
    "growth": 1240.0,
-   "forks": 415,
+   "forks": 418,
    "watchers": 55,
    "language": "Python",
    "topics": [
@@ -6257,134 +6230,24 @@
     "计算机视觉",
     "AI研究"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "GNM是一个参数化人类模型和感知堆栈的开源生态系统，以GNM Head为起点。它用于创建逼真的3D人类模型，广泛应用于计算机视觉、计算机图形和生成式AI领域。",
+   "uses": [
+    "构建数字人",
+    "人类姿态估计",
+    "面部表情分析"
+   ]
   },
   {
    "rank": 3,
-   "full_name": "morluto/rea",
-   "owner": "morluto",
-   "name": "rea",
-   "html_url": "https://github.com/morluto/rea",
-   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "stars": 505882,
-   "growth": 911,
-   "forks": 120829,
-   "watchers": 1876,
-   "language": "TypeScript",
-   "topics": [
-    "agent-skills",
-    "ai",
-    "android",
-    "claude-code",
-    "cli",
-    "cpp",
-    "dsh-plugin",
-    "html",
-    "java",
-    "javascript",
-    "linux",
-    "mcp",
-    "nodejs",
-    "python",
-    "rea",
-    "react",
-    "rust",
-    "security",
-    "touhou",
-    "typescript"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-21T02:46:44Z",
-   "created_at": "2026-04-14T00:51:32Z",
-   "has_releases": true,
-   "utility_score": 82,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 15.7,
-    "popularity": 9.8
-   },
-   "unverified": false,
-   "sources": [
-    "topic:cli"
-   ],
-   "category": "安全",
-   "one_liner": "让 AI 拆解软件看它怎么实现的",
-   "who_needs_it": [
-    "逆向研究",
-    "开发者"
-   ],
-   "ai_summary": true
-  },
-  {
-   "rank": 4,
-   "full_name": "51bodila/all-uncensored-ai",
-   "owner": "51bodila",
-   "name": "all-uncensored-ai",
-   "html_url": "https://github.com/51bodila/all-uncensored-ai",
-   "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-   "stars": 8279,
-   "growth": 784.0,
-   "forks": 900,
-   "watchers": 45,
-   "language": "Python",
-   "topics": [
-    "abliterated",
-    "cli",
-    "gguf",
-    "llm",
-    "local-ai",
-    "local-llm",
-    "offline-ai",
-    "ollama",
-    "privacy",
-    "python",
-    "self-hosted",
-    "uncensored",
-    "uncensored-ai"
-   ],
-   "license": "MIT",
-   "archived": false,
-   "pushed_at": "2026-12-18T20:22:39Z",
-   "created_at": "2026-12-10T16:25:28Z",
-   "has_releases": false,
-   "utility_score": 69,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 0,
-    "docker": 9,
-    "cli": 9,
-    "growth": 24.5,
-    "popularity": 6.8,
-    "unverified": -15
-   },
-   "unverified": true,
-   "sources": [
-    "topic:cli",
-    "topic:self-hosted"
-   ],
-   "category": "AI效率",
-   "one_liner": "在自己电脑手机上跑不设限的本地 AI",
-   "who_needs_it": [
-    "本地AI爱好者"
-   ],
-   "ai_summary": true
-  },
-  {
-   "rank": 5,
    "full_name": "RitOnchain/opentick",
    "owner": "RitOnchain",
    "name": "opentick",
    "html_url": "https://github.com/RitOnchain/opentick",
    "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-   "stars": 1071,
-   "growth": 724.2,
-   "forks": 156,
+   "stars": 1072,
+   "growth": 721.1,
+   "forks": 157,
    "watchers": 7,
    "language": "HTML",
    "topics": [
@@ -6406,25 +6269,39 @@
     "docker": 9,
     "cli": 5,
     "growth": 24.3,
-    "popularity": 4.8,
+    "popularity": 4.9,
     "unverified": -15
    },
    "unverified": true,
    "sources": [
     "topic:self-hosted"
+   ],
+   "category": "自托管",
+   "one_liner": "轻量级自托管 TradingView 替代品",
+   "who_needs_it": [
+    "交易者",
+    "数据分析师",
+    "自托管用户"
+   ],
+   "ai_summary": true,
+   "intro": "OpenTick 是一个轻量级、自托管的、开源的 TradingView 替代品，使用 Anthropic 的 Rattle 编写。整个终端 UI 只有 130 KB，30 天的 4 个市场数据大约占用 8 MB 的 RAM，且无任何依赖。提供多种时间框架、指标、绘图工具、价格警报等功能，无需注册或 API 密钥。",
+   "uses": [
+    "自托管图表分析",
+    "终端界面交易",
+    "无依赖数据可视化"
    ]
   },
   {
-   "rank": 6,
+   "rank": 4,
    "full_name": "immich-app/immich",
    "owner": "immich-app",
    "name": "immich",
    "html_url": "https://github.com/immich-app/immich",
    "description": "High performance self-hosted photo and video management solution.",
-   "stars": 123137,
+   "stars": 123145,
    "stars_period": 682,
    "growth": 682.0,
-   "forks": 7994,
+   "forks": 7995,
    "watchers": 390,
    "language": "TypeScript",
    "topics": [
@@ -6447,7 +6324,7 @@
    ],
    "license": "AGPL-3.0",
    "archived": false,
-   "pushed_at": "2026-12-21T05:48:24Z",
+   "pushed_at": "2026-12-21T05:52:57Z",
    "created_at": "2022-02-03T15:56:27Z",
    "has_releases": true,
    "utility_score": 82,
@@ -6474,73 +6351,25 @@
     "NAS 用户",
     "家庭用户"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "Immich 是一个高性能的自托管照片和视频管理解决方案，提供备份、同步和访问功能，保护你的珍贵回忆。",
+   "uses": [
+    "备份照片和视频",
+    "自托管媒体库",
+    "多用户访问"
+   ]
   },
   {
-   "rank": 7,
-   "full_name": "LewisOrton/tailremote",
-   "owner": "LewisOrton",
-   "name": "tailremote",
-   "html_url": "https://github.com/LewisOrton/tailremote",
-   "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-   "stars": 12532,
-   "growth": 660,
-   "forks": 1067,
-   "watchers": 23,
-   "language": "C",
-   "topics": [
-    "hevc",
-    "hyprland",
-    "linux",
-    "low-latency",
-    "macos",
-    "omarchy",
-    "remote-desktop",
-    "screen-sharing",
-    "self-hosted",
-    "tailscale",
-    "virtual-display",
-    "webrtc",
-    "windows"
-   ],
-   "license": "AGPL-3.0",
-   "archived": false,
-   "pushed_at": "2026-12-19T14:05:45Z",
-   "created_at": "2026-12-02T11:33:28Z",
-   "has_releases": true,
-   "utility_score": 87,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 9,
-    "cli": 0,
-    "growth": 24.1,
-    "popularity": 6.7
-   },
-   "unverified": false,
-   "sources": [
-    "topic:self-hosted"
-   ],
-   "category": "网络调试",
-   "one_liner": "很小很快的远程桌面",
-   "who_needs_it": [
-    "远程办公",
-    "个人用户"
-   ],
-   "ai_summary": true
-  },
-  {
-   "rank": 8,
+   "rank": 5,
    "full_name": "HKUDS/Vibe-Trading",
    "owner": "HKUDS",
    "name": "Vibe-Trading",
    "html_url": "https://github.com/HKUDS/Vibe-Trading",
    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-   "stars": 41120,
+   "stars": 41123,
    "stars_period": 659,
    "growth": 659.0,
-   "forks": 6630,
+   "forks": 6632,
    "watchers": 178,
    "language": "Python",
    "topics": [
@@ -6581,19 +6410,25 @@
     "量化分析师",
     "金融科技爱好者"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "Vibe-Trading 是一个 AI 交易代理，通过算法和回测功能，帮助你进行交易决策，提升交易效率。",
+   "uses": [
+    "自动化交易",
+    "回测交易策略",
+    "分析市场数据"
+   ]
   },
   {
-   "rank": 9,
+   "rank": 6,
    "full_name": "debpalash/VoiceStudio",
    "owner": "debpalash",
    "name": "VoiceStudio",
    "html_url": "https://github.com/debpalash/VoiceStudio",
    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-   "stars": 131864,
+   "stars": 131887,
    "stars_period": 659,
    "growth": 659.0,
-   "forks": 14839,
+   "forks": 14840,
    "watchers": 435,
    "language": "Python",
    "topics": [
@@ -6637,10 +6472,24 @@
    "sources": [
     "trending",
     "trending:python"
+   ],
+   "category": "AI效率",
+   "one_liner": "本地语音克隆与设计工具",
+   "who_needs_it": [
+    "内容创作者",
+    "开发者",
+    "语言学习者"
+   ],
+   "ai_summary": true,
+   "intro": "VoiceStudio 是一个开源的本地语音工作室，支持语音克隆、设计、视频配音、听写、转录和有声书制作，覆盖646种语言。",
+   "uses": [
+    "语音克隆",
+    "视频配音",
+    "有声书制作"
    ]
   },
   {
-   "rank": 10,
+   "rank": 7,
    "full_name": "0x4m4/hexstrike-ai",
    "owner": "0x4m4",
    "name": "hexstrike-ai",
@@ -6700,19 +6549,25 @@
     "渗透测试",
     "安全研究"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "HexStrike AI MCP Agents是一个高级MCP服务器，允许AI代理（如Claude、GPT、Copilot等）自主运行150+网络安全工具，用于自动化渗透测试、漏洞发现和安全研究。",
+   "uses": [
+    "渗透测试",
+    "漏洞发现",
+    "安全研究"
+   ]
   },
   {
-   "rank": 11,
+   "rank": 8,
    "full_name": "sickn33/agentic-awesome-skills",
    "owner": "sickn33",
    "name": "agentic-awesome-skills",
    "html_url": "https://github.com/sickn33/agentic-awesome-skills",
    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-   "stars": 52967,
+   "stars": 52975,
    "stars_period": 613,
    "growth": 613.0,
-   "forks": 7651,
+   "forks": 7652,
    "watchers": 305,
    "language": "Python",
    "topics": [
@@ -6766,16 +6621,22 @@
     "后端开发",
     "自动化测试"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "Agentic Awesome Skills是一个包含3,823+可重用AI代理技能的库，支持Claude Code、Codex、Cursor和Gemini CLI。它帮助开发者轻松集成AI技能，提高开发效率。",
+   "uses": [
+    "自动化代码审查",
+    "数据库迁移规划",
+    "网站无障碍性审计"
+   ]
   },
   {
-   "rank": 12,
+   "rank": 9,
    "full_name": "google-gemini/gemini-skills",
    "owner": "google-gemini",
    "name": "gemini-skills",
    "html_url": "https://github.com/google-gemini/gemini-skills",
    "description": "Skills for the Gemini API, SDK and model/agent interactions",
-   "stars": 7491,
+   "stars": 7492,
    "stars_period": 564,
    "growth": 564.0,
    "forks": 742,
@@ -6810,16 +6671,21 @@
    "who_needs_it": [
     "用 Gemini 的开发者"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "谷歌提供的一组技能文件，补上 AI 模型训练时还不知道的新知识，让它写调用 Gemini（谷歌的 AI）的代码时不用过时写法。",
+   "uses": [
+    "装进编程助手，写 Gemini 调用代码更准",
+    "快速查最新用法和推荐做法"
+   ]
   },
   {
-   "rank": 13,
+   "rank": 10,
    "full_name": "fastrepl/anarlog",
    "owner": "fastrepl",
    "name": "anarlog",
    "html_url": "https://github.com/fastrepl/anarlog",
    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-   "stars": 11961,
+   "stars": 11964,
    "stars_period": 533,
    "growth": 533.0,
    "forks": 943,
@@ -6842,7 +6708,7 @@
    ],
    "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-21T05:50:02Z",
+   "pushed_at": "2026-12-21T06:01:32Z",
    "created_at": "2024-12-09T02:51:21Z",
    "has_releases": true,
    "utility_score": 78,
@@ -6867,16 +6733,22 @@
     "常开会的人",
     "重视隐私"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "开源的 AI 会议记事本，数据存在自己电脑上，不需要机器人加入会议，AI 密钥自带。可当 Granola（收费会议笔记软件）的替代品。",
+   "uses": [
+    "开会时记录并让 AI 整理纪要",
+    "敏感会议内容不上传第三方",
+    "用自己的 AI 账号省订阅费"
+   ]
   },
   {
-   "rank": 14,
+   "rank": 11,
    "full_name": "openhackai/OpenHack",
    "owner": "openhackai",
    "name": "OpenHack",
    "html_url": "https://github.com/openhackai/OpenHack",
    "description": "The #1 Open Source Pentest Harness",
-   "stars": 3185,
+   "stars": 3190,
    "stars_period": 511,
    "growth": 511.0,
    "forks": 566,
@@ -6912,19 +6784,33 @@
    "sources": [
     "trending",
     "trending:typescript"
+   ],
+   "category": "安全",
+   "one_liner": "本地 AI 安全扫描器",
+   "who_needs_it": [
+    "安全工程师",
+    "渗透测试员",
+    "开发者"
+   ],
+   "ai_summary": true,
+   "intro": "OpenHack 是一个本地 AI 安全扫描工具，用于审查源代码和授权测试的运行 Web 应用。支持在浏览器或终端中查看扫描结果。",
+   "uses": [
+    "代码安全审查",
+    "Web 应用渗透测试",
+    "本地安全扫描"
    ]
   },
   {
-   "rank": 15,
+   "rank": 12,
    "full_name": "gary23w/f-ck_data_brokers",
    "owner": "gary23w",
    "name": "f-ck_data_brokers",
    "html_url": "https://github.com/gary23w/f-ck_data_brokers",
    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "stars": 11053,
-   "growth": 451.1,
+   "growth": 451.0,
    "forks": 808,
-   "watchers": 81,
+   "watchers": 82,
    "language": "Python",
    "topics": [
     "ccpa",
@@ -6962,80 +6848,33 @@
    "unverified": true,
    "sources": [
     "topic:cli"
+   ],
+   "category": "安全",
+   "one_liner": "自动向数据经纪人发送删除请求",
+   "who_needs_it": [
+    "隐私关注者",
+    "数据保护者",
+    "普通用户"
+   ],
+   "ai_summary": true,
+   "intro": "f*ck_data_brokers.py 是一个免费、开源的 Python 脚本，代表用户向数据经纪人发送注销和删除请求。它运行在用户自己的计算机上，保护用户隐私，无需依赖，免费使用。",
+   "uses": [
+    "删除个人数据",
+    "遵守 CCPA 和 GDPR",
+    "保护隐私"
    ]
   },
   {
-   "rank": 16,
-   "full_name": "Graphify-Labs/graphify",
-   "owner": "Graphify-Labs",
-   "name": "graphify",
-   "html_url": "https://github.com/Graphify-Labs/graphify",
-   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-   "stars": 163297,
-   "growth": 391,
-   "forks": 15801,
-   "watchers": 446,
-   "language": "Python",
-   "topics": [
-    "ai-agents",
-    "antigravity",
-    "ast",
-    "claude-code",
-    "code-analysis",
-    "code-search",
-    "codex",
-    "cursor",
-    "developer-tools",
-    "gemini",
-    "graphify",
-    "graphrag",
-    "knowledge-graph",
-    "leiden",
-    "llm",
-    "mcp",
-    "openclaw",
-    "rag",
-    "skills",
-    "tree-sitter"
-   ],
-   "license": "Apache-2.0",
-   "archived": false,
-   "pushed_at": "2026-12-20T21:13:47Z",
-   "created_at": "2026-04-03T15:49:07Z",
-   "has_releases": true,
-   "utility_score": 80,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 14.2,
-    "popularity": 9.3
-   },
-   "unverified": false,
-   "sources": [
-    "topic:developer-tools"
-   ],
-   "category": "开发工具",
-   "one_liner": "把整个项目变成可查询的知识图谱",
-   "who_needs_it": [
-    "开发者",
-    "研究者"
-   ],
-   "ai_summary": true
-  },
-  {
-   "rank": 17,
+   "rank": 13,
    "full_name": "google-research/harness2",
    "owner": "google-research",
    "name": "harness2",
    "html_url": "https://github.com/google-research/harness2",
    "description": "",
-   "stars": 31161,
+   "stars": 31171,
    "stars_period": 352,
    "growth": 352.0,
-   "forks": 3091,
+   "forks": 3093,
    "watchers": 138,
    "language": "Python",
    "topics": [],
@@ -7059,19 +6898,33 @@
    "sources": [
     "trending",
     "trending:python"
+   ],
+   "category": "AI效率",
+   "one_liner": "优化开放世界中的递归代理系统",
+   "who_needs_it": [
+    "AI 研究者",
+    "代理系统开发者",
+    "高效能 AI 用户"
+   ],
+   "ai_summary": true,
+   "intro": "Harness² 是一个即插即用的框架，用于开放世界中的递归代理 harnessing。通过对比 Propose–Probe–Compose 步骤优化代理执行，支持并行和顺序递归。",
+   "uses": [
+    "提升 AI 代理在开放环境中的表现",
+    "优化代理执行效率",
+    "改进代理任务处理能力"
    ]
   },
   {
-   "rank": 18,
+   "rank": 14,
    "full_name": "tashfeenahmed/freellmapi",
    "owner": "tashfeenahmed",
    "name": "freellmapi",
    "html_url": "https://github.com/tashfeenahmed/freellmapi",
    "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-   "stars": 67585,
+   "stars": 67587,
    "stars_period": 337,
    "growth": 337.0,
-   "forks": 10269,
+   "forks": 10271,
    "watchers": 417,
    "language": "TypeScript",
    "topics": [],
@@ -7093,19 +6946,33 @@
    "unverified": false,
    "sources": [
     "trending:typescript"
+   ],
+   "category": "AI效率",
+   "one_liner": "聚合多个免费 LLM 提供商",
+   "who_needs_it": [
+    "AI 爱好者",
+    "开发者",
+    "研究人员"
+   ],
+   "ai_summary": true,
+   "intro": "FreeLLMAPI 聚合了 87 个免费 LLM 提供商的 1,313 个免费模型端点，通过一个 `/v1` API 提供智能路由和自动故障转移。",
+   "uses": [
+    "实验免费 LLM",
+    "聚合多个模型",
+    "智能路由请求"
    ]
   },
   {
-   "rank": 19,
+   "rank": 15,
    "full_name": "HiveForensics-AI/knolo-core",
    "owner": "HiveForensics-AI",
    "name": "knolo-core",
    "html_url": "https://github.com/HiveForensics-AI/knolo-core",
    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-   "stars": 944,
+   "stars": 946,
    "stars_period": 327,
    "growth": 327.0,
-   "forks": 338,
+   "forks": 339,
    "watchers": 62,
    "language": "JavaScript",
    "topics": [
@@ -7154,16 +7021,22 @@
     "知识管理",
     "安全研究"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "Knolo是一个开放框架，AI代理使用它来共享知识。它将知识打包成可移植、可验证的知识图像，支持本地优先、确定性搜索，无需向量数据库。",
+   "uses": [
+    "知识管理",
+    "AI代理协作",
+    "证据追踪"
+   ]
   },
   {
-   "rank": 20,
+   "rank": 16,
    "full_name": "NVIDIA/physicsnemo",
    "owner": "NVIDIA",
    "name": "physicsnemo",
    "html_url": "https://github.com/NVIDIA/physicsnemo",
    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-   "stars": 4342,
+   "stars": 4344,
    "stars_period": 325,
    "growth": 325.0,
    "forks": 921,
@@ -7209,17 +7082,23 @@
     "科研人员",
     "仿真工程师"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "英伟达开源的框架，用深度学习来学习流体、气象、结构等物理规律，训练好后算得比传统仿真快很多。",
+   "uses": [
+    "用 AI 模型代替耗时的流体/空气动力学计算",
+    "做天气气候类研究",
+    "科研中训练带物理约束的模型"
+   ]
   },
   {
-   "rank": 21,
+   "rank": 17,
    "full_name": "anomalyco/blood",
    "owner": "anomalyco",
    "name": "blood",
    "html_url": "https://github.com/anomalyco/blood",
    "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-   "stars": 2733,
-   "growth": 297.6,
+   "stars": 2735,
+   "growth": 297.5,
    "forks": 33,
    "watchers": 82,
    "language": null,
@@ -7251,81 +7130,33 @@
    "unverified": true,
    "sources": [
     "topic:cli"
+   ],
+   "category": "开发工具",
+   "one_liner": "安全系统编程语言，无 unsafe 语法",
+   "who_needs_it": [
+    "系统程序员",
+    "编译器开发者",
+    "安全开发者"
+   ],
+   "ai_summary": true,
+   "intro": "Blood 是一种安全的系统编程语言，具有零 unsafe 语法、类型化效果、所有权和值语义，并自带自托管编译器。它旨在提供高性能且安全的编程体验。",
+   "uses": [
+    "系统级编程",
+    "编译器开发",
+    "安全关键应用"
    ]
   },
   {
-   "rank": 22,
-   "full_name": "Ebony-Vinyl/dsh-our-free-model",
-   "owner": "Ebony-Vinyl",
-   "name": "dsh-our-free-model",
-   "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-   "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-   "stars": 100336,
-   "growth": 291,
-   "forks": 2921,
-   "watchers": 104,
-   "language": "JavaScript",
-   "topics": [
-    "ai-agents",
-    "ai-gateway",
-    "deepseek",
-    "deepseek-harness",
-    "desktop-app",
-    "dsh",
-    "dsh-plugin",
-    "extension-marketplace",
-    "llm",
-    "llm-gateway",
-    "local-ai",
-    "local-studio",
-    "macos",
-    "model-provider",
-    "model-router",
-    "openai-compatible",
-    "self-hosted",
-    "self-update",
-    "trae",
-    "windows-desktop"
-   ],
-   "license": "NOASSERTION",
-   "archived": false,
-   "pushed_at": "2026-12-21T05:49:40Z",
-   "created_at": "2026-09-24T16:17:19Z",
-   "has_releases": true,
-   "utility_score": 73,
-   "score_detail": {
-    "activity": 25,
-    "license": 5,
-    "release": 12,
-    "docker": 9,
-    "cli": 0,
-    "growth": 13.8,
-    "popularity": 8.3
-   },
-   "unverified": false,
-   "sources": [
-    "topic:self-hosted"
-   ],
-   "category": "AI效率",
-   "one_liner": "免费使用前沿 AI 模型",
-   "who_needs_it": [
-    "AI 爱好者",
-    "开发者",
-    "研究人员"
-   ],
-   "ai_summary": true
-  },
-  {
-   "rank": 23,
+   "rank": 18,
    "full_name": "kalil0321/reverse-api-engineer",
    "owner": "kalil0321",
    "name": "reverse-api-engineer",
    "html_url": "https://github.com/kalil0321/reverse-api-engineer",
    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-   "stars": 6492,
+   "stars": 6495,
    "stars_period": 277,
    "growth": 277.0,
-   "forks": 667,
+   "forks": 668,
    "watchers": 29,
    "language": "Python",
    "topics": [],
@@ -7347,104 +7178,70 @@
    "unverified": false,
    "sources": [
     "trending:python"
+   ],
+   "category": "开发工具",
+   "one_liner": "将网站转换为 API 客户端",
+   "who_needs_it": [
+    "开发者",
+    "数据分析师",
+    "自动化测试"
+   ],
+   "ai_summary": true,
+   "intro": "Reverse API Engineer 可以逆向工程任何网站，生成类型的 API 客户端，支持多种编程语言。",
+   "uses": [
+    "网站数据抓取",
+    "API 自动生成",
+    "网络分析"
    ]
   },
   {
-   "rank": 24,
-   "full_name": "yt-dlp/yt-dlp",
-   "owner": "yt-dlp",
-   "name": "yt-dlp",
-   "html_url": "https://github.com/yt-dlp/yt-dlp",
-   "description": "A feature-rich command-line audio/video downloader",
-   "stars": 217129,
-   "growth": 259,
-   "forks": 19273,
-   "watchers": 1004,
-   "language": "Python",
-   "topics": [
-    "cli",
-    "downloader",
-    "python",
-    "sponsorblock",
-    "youtube-dl",
-    "youtube-downloader",
-    "yt-dlp"
-   ],
-   "license": "Unlicense",
-   "archived": false,
-   "pushed_at": "2026-12-18T23:20:38Z",
-   "created_at": "2020-10-26T04:22:55Z",
-   "has_releases": true,
-   "utility_score": 78,
-   "score_detail": {
-    "activity": 25,
-    "license": 10,
-    "release": 12,
-    "docker": 0,
-    "cli": 9,
-    "growth": 12.7,
-    "popularity": 9.6
-   },
-   "unverified": false,
-   "sources": [
-    "topic:cli"
-   ],
-   "category": "命令行工具",
-   "one_liner": "下载上千个网站的视频和音频",
-   "who_needs_it": [
-    "普通用户",
-    "收藏党"
-   ],
-   "ai_summary": true
-  },
-  {
-   "rank": 25,
-   "full_name": "rustyardorg/rustyard",
-   "owner": "rustyardorg",
-   "name": "rustyard",
-   "html_url": "https://github.com/rustyardorg/rustyard",
-   "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-   "stars": 920,
-   "growth": 212,
-   "forks": 74,
-   "watchers": 3,
+   "rank": 19,
+   "full_name": "EL4CTEO/fast-anything",
+   "owner": "EL4CTEO",
+   "name": "fast-anything",
+   "html_url": "https://github.com/EL4CTEO/fast-anything",
+   "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+   "stars": 8095,
+   "growth": 273.1,
+   "forks": 648,
+   "watchers": 24,
    "language": "Rust",
    "topics": [
+    "agent-skills",
     "ai-agents",
-    "app-store",
+    "benchmark",
+    "claude-code",
+    "claude-code-plugin",
     "cli",
-    "cross-platform",
-    "desktop-app",
+    "codex",
     "developer-tools",
-    "iced",
-    "linux",
-    "macos",
     "mcp",
     "mcp-server",
-    "model-context-protocol",
-    "openapi",
-    "package-manager",
-    "registry",
-    "rest-api",
+    "memory-leak",
+    "optimization",
+    "performance",
+    "performance-testing",
+    "profiler",
+    "profiling",
+    "python",
+    "regression-testing",
     "rust",
-    "rust-alternatives",
-    "rust-apps",
-    "windows"
+    "typescript"
    ],
-   "license": "MIT",
+   "license": "Apache-2.0",
    "archived": false,
-   "pushed_at": "2026-12-20T18:58:10Z",
-   "created_at": "2026-12-14T13:17:13Z",
+   "pushed_at": "2026-12-21T00:30:13Z",
+   "created_at": "2026-11-21T14:40:27Z",
    "has_releases": true,
-   "utility_score": 82,
+   "utility_score": 85,
    "score_detail": {
     "activity": 25,
     "license": 10,
     "release": 12,
     "docker": 0,
     "cli": 9,
-    "growth": 21.6,
-    "popularity": 4.3
+    "growth": 22.2,
+    "popularity": 6.4
    },
    "unverified": false,
    "sources": [
@@ -7452,22 +7249,25 @@
     "topic:developer-tools"
    ],
    "category": "开发工具",
-   "one_liner": "为 Rust 应用提供开源应用商店和包管理器",
+   "one_liner": "找出程序哪里慢并证明改快了",
    "who_needs_it": [
-    "Rust 开发者",
-    "寻求跨平台应用",
-    "喜欢开源工具"
+    "开发者"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "给它一条跑得慢的命令，它分析耗时，在项目副本里试改，再给你看改动内容、节省的时间和内存代价，不直接动原文件。",
+   "uses": [
+    "优化慢的构建、测试或脚本",
+    "让 AI 助手做性能优化并拿数据验证"
+   ]
   },
   {
-   "rank": 26,
+   "rank": 20,
    "full_name": "antirez/ds4",
    "owner": "antirez",
    "name": "ds4",
    "html_url": "https://github.com/antirez/ds4",
    "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-   "stars": 25117,
+   "stars": 25120,
    "stars_period": 202,
    "growth": 202.0,
    "forks": 2460,
@@ -7501,16 +7301,22 @@
     "高性能计算",
     "模型优化"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "DwarfStar是一个为消费级硬件优化的原生推理引擎，支持DeepSeek V4 Flash、Mistral 5 Nano和Flash等大型语言模型，可在Metal、CUDA和ROCm上运行。",
+   "uses": [
+    "快速文本推理",
+    "图像生成",
+    "本地模型运行"
+   ]
   },
   {
-   "rank": 27,
+   "rank": 21,
    "full_name": "Anil-matcha/open-skydive",
    "owner": "Anil-matcha",
    "name": "open-skydive",
    "html_url": "https://github.com/Anil-matcha/open-skydive",
    "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
-   "stars": 4505,
+   "stars": 4508,
    "stars_period": 190,
    "growth": 190.0,
    "forks": 729,
@@ -7564,16 +7370,22 @@
     "开发者",
     "远程工作者"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "Open Skydive 是一个开源的语音和屏幕代理工具，你可以通过语音指令控制 Mac 完成各种任务，支持多种 AI 模型。",
+   "uses": [
+    "语音控制电脑",
+    "自动化日常任务",
+    "远程操作设备"
+   ]
   },
   {
-   "rank": 28,
+   "rank": 22,
    "full_name": "SnailSploit/Claude-Red",
    "owner": "SnailSploit",
    "name": "Claude-Red",
    "html_url": "https://github.com/SnailSploit/Claude-Red",
    "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-   "stars": 13087,
+   "stars": 13092,
    "stars_period": 188,
    "growth": 188.0,
    "forks": 1852,
@@ -7607,16 +7419,30 @@
    "sources": [
     "trending",
     "trending:python"
+   ],
+   "category": "安全",
+   "one_liner": "为 Claude 提供攻击安全技能",
+   "who_needs_it": [
+    "渗透测试员",
+    "安全研究员",
+    "红队演练"
+   ],
+   "ai_summary": true,
+   "intro": "claude-red 是一个精选的攻击安全技能库，为 Claude 技能系统设计。每个技能文件提供专家级方法，覆盖 SQLi 到 shellcode 等攻击面。",
+   "uses": [
+    "进行授权的渗透测试",
+    "漏洞赏金任务",
+    "安全研究"
    ]
   },
   {
-   "rank": 29,
+   "rank": 23,
    "full_name": "1jehuang/jcode",
    "owner": "1jehuang",
    "name": "jcode",
    "html_url": "https://github.com/1jehuang/jcode",
    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-   "stars": 23174,
+   "stars": 23178,
    "stars_period": 180,
    "growth": 180.0,
    "forks": 2736,
@@ -7656,19 +7482,33 @@
    "sources": [
     "trending",
     "trending:rust"
+   ],
+   "category": "开发工具",
+   "one_liner": "高效运行多 AI 代理开发工作流",
+   "who_needs_it": [
+    "AI 编码开发者",
+    "多代理工作流用户",
+    "高效开发者"
+   ],
+   "ai_summary": true,
+   "intro": "jcode 是用 Rust 编写的高性能编码代理 harness，专为重多代理开发工作流设计。支持并行运行多个代理，不占用过多内存。",
+   "uses": [
+    "并行运行多个 AI 编码代理",
+    "提高多代理开发效率",
+    "减少开发中的延迟"
    ]
   },
   {
-   "rank": 30,
+   "rank": 24,
    "full_name": "ardia-browser/ardia",
    "owner": "ardia-browser",
    "name": "ardia",
    "html_url": "https://github.com/ardia-browser/ardia",
    "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-   "stars": 5159,
+   "stars": 5161,
    "stars_period": 174,
    "growth": 174.0,
-   "forks": 672,
+   "forks": 673,
    "watchers": 7,
    "language": "Rust",
    "topics": [
@@ -7687,7 +7527,7 @@
    ],
    "license": "GPL-3.0",
    "archived": false,
-   "pushed_at": "2026-12-21T05:49:25Z",
+   "pushed_at": "2026-12-21T06:01:26Z",
    "created_at": "2026-06-19T19:56:08Z",
    "has_releases": true,
    "utility_score": 83,
@@ -7710,7 +7550,386 @@
     "普通上网用户",
     "效率党"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "基于 Chromium（谷歌浏览器同款内核）的开源浏览器，仿 Arc 侧边栏，内置 uBlock Origin 广告拦截，不内置 AI，可让你自己的 AI 助手用命令控制它。支持电脑和手机。",
+   "uses": [
+    "替代 Chrome 日常上网并拦广告",
+    "用侧边栏整理大量标签页",
+    "让 AI 助手帮你操作网页"
+   ]
+  },
+  {
+   "rank": 25,
+   "full_name": "yikart/AiToEarn",
+   "owner": "yikart",
+   "name": "AiToEarn",
+   "html_url": "https://github.com/yikart/AiToEarn",
+   "description": "Let's use AI to Earn!",
+   "stars": 30695,
+   "stars_period": 167,
+   "growth": 167.0,
+   "forks": 5243,
+   "watchers": 890,
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "auto-publish",
+    "codex-skills",
+    "douyin",
+    "douyin-api",
+    "dsh-plugin",
+    "electron-app",
+    "electron-react",
+    "kuaishou",
+    "kwai",
+    "mcp",
+    "mcp-server",
+    "published",
+    "shipinhao",
+    "tool",
+    "xiaohongshu"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-21T04:34:09Z",
+   "created_at": "2025-02-24T08:03:24Z",
+   "has_releases": true,
+   "utility_score": 70,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 13.8,
+    "popularity": 8.9
+   },
+   "unverified": false,
+   "sources": [
+    "trending:typescript"
+   ],
+   "category": "AI效率",
+   "one_liner": "用 AI 做内容、多平台发布赚钱",
+   "who_needs_it": [
+    "自媒体",
+    "一人公司"
+   ],
+   "ai_summary": true,
+   "intro": "帮个人创作者和企业用 AI 生成内容、一键分发到抖音、小红书、B站、TikTok、YouTube 等平台，并做互动和变现管理。能否赚钱取决于内容本身。",
+   "uses": [
+    "一条内容发到多个平台",
+    "让 AI 辅助选题和创作",
+    "用 Docker 自己部署一套"
+   ]
+  },
+  {
+   "rank": 26,
+   "full_name": "stencil-hq/tern",
+   "owner": "stencil-hq",
+   "name": "tern",
+   "html_url": "https://github.com/stencil-hq/tern",
+   "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+   "stars": 1913,
+   "growth": 155.7,
+   "forks": 166,
+   "watchers": 6,
+   "language": "Rust",
+   "topics": [
+    "ai-agents",
+    "cross-platform",
+    "developer-tools",
+    "gpu-rendering",
+    "remote-terminal",
+    "rust",
+    "terminal",
+    "terminal-emulator",
+    "terminal-multiplexer"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-21T05:25:08Z",
+   "created_at": "2026-12-08T23:15:03Z",
+   "has_releases": false,
+   "utility_score": 55,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 0,
+    "docker": 0,
+    "cli": 9,
+    "growth": 21.0,
+    "popularity": 5.0,
+    "unverified": -15
+   },
+   "unverified": true,
+   "sources": [
+    "topic:developer-tools"
+   ],
+   "category": "开发工具",
+   "one_liner": "多路复用终端，提升工作效率",
+   "who_needs_it": [
+    "开发者",
+    "系统管理员",
+    "远程工作者"
+   ],
+   "ai_summary": true,
+   "intro": "Tern 是一个多路复用终端，将工作空间与终端集成，由 Stencil Labs 开发。它支持多种平台，具有丰富的内置功能和命令，旨在提高开发者的工作效率。",
+   "uses": [
+    "提升多任务处理能力",
+    "集成开发环境",
+    "远程终端管理"
+   ]
+  },
+  {
+   "rank": 27,
+   "full_name": "warpdotdev/open-factory-spec",
+   "owner": "warpdotdev",
+   "name": "open-factory-spec",
+   "html_url": "https://github.com/warpdotdev/open-factory-spec",
+   "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+   "stars": 1730,
+   "growth": 152.7,
+   "forks": 130,
+   "watchers": 15,
+   "language": null,
+   "topics": [
+    "agentic-ai",
+    "ai-agents",
+    "coding-agents",
+    "developer-tools",
+    "factories-as-code",
+    "open-specification",
+    "software-factory"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-18T20:14:56Z",
+   "created_at": "2026-12-09T22:12:08Z",
+   "has_releases": false,
+   "utility_score": 46,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 0,
+    "docker": 0,
+    "cli": 0,
+    "growth": 20.9,
+    "popularity": 5.2,
+    "unverified": -15
+   },
+   "unverified": true,
+   "sources": [
+    "topic:developer-tools"
+   ],
+   "category": "开发工具",
+   "one_liner": "软件工厂的声明式规范",
+   "who_needs_it": [
+    "软件工程师",
+    "DevOps",
+    "项目经理"
+   ],
+   "ai_summary": true,
+   "intro": "Open Factory Spec 是一个开放的声明式规范，用于构建软件工厂。它定义了软件工厂的架构和行为，使团队能够协同工作，提高软件质量。",
+   "uses": [
+    "定义软件工厂架构",
+    "团队协作开发",
+    "自动化软件构建"
+   ]
+  },
+  {
+   "rank": 28,
+   "full_name": "thedotmack/claude-mem",
+   "owner": "thedotmack",
+   "name": "claude-mem",
+   "html_url": "https://github.com/thedotmack/claude-mem",
+   "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+   "stars": 123633,
+   "stars_period": 144,
+   "growth": 144.0,
+   "forks": 10895,
+   "watchers": 376,
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "ai-memory",
+    "anthropic",
+    "artificial-intelligence",
+    "chromadb",
+    "claude",
+    "claude-agent-sdk",
+    "claude-agents",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "embeddings",
+    "long-term-memory",
+    "mem0",
+    "memory-engine",
+    "openmemory",
+    "rag",
+    "sqlite",
+    "supermemory"
+   ],
+   "license": "Apache-2.0",
+   "archived": false,
+   "pushed_at": "2026-12-21T05:35:46Z",
+   "created_at": "2025-08-31T20:50:03Z",
+   "has_releases": true,
+   "utility_score": 68,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 11.4,
+    "popularity": 9.2
+   },
+   "unverified": false,
+   "sources": [
+    "trending:typescript"
+   ],
+   "category": "AI效率",
+   "one_liner": "AI 代理会话记忆工具",
+   "who_needs_it": [
+    "AI 研究者",
+    "开发者",
+    "AI 代理用户"
+   ],
+   "ai_summary": true,
+   "intro": "Claude-Mem 为 AI 代理提供会话记忆功能，记录代理在会话中的行为，并在未来会话中注入相关上下文，提高效率。",
+   "uses": [
+    "AI 代理记忆",
+    "会话上下文保存",
+    "提高代理效率"
+   ]
+  },
+  {
+   "rank": 29,
+   "full_name": "ollama/ollama",
+   "owner": "ollama",
+   "name": "ollama",
+   "html_url": "https://github.com/ollama/ollama",
+   "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+   "stars": 190905,
+   "stars_period": 140,
+   "growth": 140.0,
+   "forks": 19757,
+   "watchers": 1069,
+   "language": "Go",
+   "topics": [
+    "deepseek",
+    "gemma",
+    "glm",
+    "go",
+    "golang",
+    "gpt-oss",
+    "llama",
+    "llm",
+    "llms",
+    "minimax",
+    "mistral",
+    "muse",
+    "ollama",
+    "qwen"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-21T04:34:54Z",
+   "created_at": "2023-06-26T19:39:32Z",
+   "has_releases": true,
+   "utility_score": 68,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 11.1,
+    "popularity": 9.6
+   },
+   "unverified": false,
+   "sources": [
+    "trending:go"
+   ],
+   "category": "AI效率",
+   "one_liner": "本地 AI 模型管理工具",
+   "who_needs_it": [
+    "AI 爱好者",
+    "开发者",
+    "研究人员"
+   ],
+   "ai_summary": true,
+   "intro": "Ollama 提供本地 AI 模型管理，支持多种模型如 Inkling、Kimi、GLM 等，保护隐私，方便开发者使用。",
+   "uses": [
+    "本地模型运行",
+    "AI 模型管理",
+    "隐私保护"
+   ]
+  },
+  {
+   "rank": 30,
+   "full_name": "Rover1218/PixelPerch",
+   "owner": "Rover1218",
+   "name": "PixelPerch",
+   "html_url": "https://github.com/Rover1218/PixelPerch",
+   "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+   "stars": 1760,
+   "growth": 127.1,
+   "forks": 160,
+   "watchers": 8,
+   "language": "Rust",
+   "topics": [
+    "customization",
+    "desktop-app",
+    "direct2d",
+    "dock",
+    "dynamic-island",
+    "notch",
+    "notch-app",
+    "open-source",
+    "productivity",
+    "ricing",
+    "rust",
+    "taskbar",
+    "taskbar-replacement",
+    "windows",
+    "windows-11",
+    "windows-customization"
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-19T15:23:28Z",
+   "created_at": "2026-12-07T09:36:26Z",
+   "has_releases": true,
+   "utility_score": 73,
+   "score_detail": {
+    "activity": 25,
+    "license": 10,
+    "release": 12,
+    "docker": 0,
+    "cli": 0,
+    "growth": 20.5,
+    "popularity": 5.1
+   },
+   "unverified": false,
+   "sources": [
+    "topic:productivity"
+   ],
+   "category": "其他",
+   "one_liner": "给 Windows 11 加灵动岛和玻璃程序坞",
+   "who_needs_it": [
+    "Windows 用户",
+    "桌面美化"
+   ],
+   "ai_summary": true,
+   "intro": "一个很小的桌面美化软件：屏幕顶部出现类似苹果“灵动岛”的浮岛，底部换成毛玻璃风格的程序坞代替任务栏，含音乐、日历、文件暂存、剪贴板等。",
+   "uses": [
+    "美化 Windows 桌面",
+    "在顶部快速控制音乐、看日程",
+    "临时存放文件和剪贴内容"
+   ]
   }
  ],
  "acclaimed": [
@@ -7721,8 +7940,8 @@
    "name": "rea",
    "html_url": "https://github.com/morluto/rea",
    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "stars": 505882,
-   "growth": 911,
+   "stars": 505894,
+   "growth": 12,
    "forks": 120829,
    "watchers": 1876,
    "language": "TypeScript",
@@ -7750,17 +7969,17 @@
    ],
    "license": "MIT",
    "archived": false,
-   "pushed_at": "2026-12-21T02:46:44Z",
+   "pushed_at": "2026-12-21T05:59:24Z",
    "created_at": "2026-04-14T00:51:32Z",
    "has_releases": true,
-   "utility_score": 82,
+   "utility_score": 71,
    "score_detail": {
     "activity": 25,
     "license": 10,
     "release": 12,
     "docker": 0,
     "cli": 9,
-    "growth": 15.7,
+    "growth": 5.6,
     "popularity": 9.8
    },
    "unverified": false,
@@ -7773,7 +7992,13 @@
     "逆向研究",
     "开发者"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "逆向分析工具：问你的编程 AI 某个应用、游戏或网站的功能是怎么做的，它能分析到程序底层，给出证据，还能照着思路做一版。注意版权和使用条款。",
+   "uses": [
+    "研究某个功能的实现原理",
+    "分析可疑程序",
+    "对比软件新旧版本改了什么"
+   ]
   },
   {
    "rank": 2,
@@ -7782,9 +8007,9 @@
    "name": "ECC",
    "html_url": "https://github.com/affaan-m/ECC",
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "stars": 325850,
+   "stars": 325857,
    "growth": 0.0,
-   "forks": 47627,
+   "forks": 47628,
    "watchers": 1584,
    "language": "JavaScript",
    "topics": [
@@ -7816,6 +8041,20 @@
    "sources": [
     "topic:developer-tools",
     "topic:productivity"
+   ],
+   "category": "AI效率",
+   "one_liner": "AI 代理性能优化系统",
+   "who_needs_it": [
+    "AI 研究者",
+    "开发者",
+    "数据科学家"
+   ],
+   "ai_summary": true,
+   "intro": "ECC 是一个 AI 代理性能优化系统，提供技能、本能、记忆、安全和研究优先开发等功能，适用于 Claude Code、Codex、Opencode、Cursor 等。",
+   "uses": [
+    "优化 AI 代理性能",
+    "提升开发效率",
+    "增强 AI 代理能力"
    ]
   },
   {
@@ -7825,8 +8064,8 @@
    "name": "n8n",
    "html_url": "https://github.com/n8n-io/n8n",
    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-   "stars": 214810,
-   "growth": 98,
+   "stars": 214809,
+   "growth": 0.0,
    "forks": 61912,
    "watchers": 1201,
    "language": "TypeScript",
@@ -7854,17 +8093,17 @@
    ],
    "license": "NOASSERTION",
    "archived": false,
-   "pushed_at": "2026-12-21T05:49:41Z",
+   "pushed_at": "2026-12-21T06:01:25Z",
    "created_at": "2019-06-22T09:24:21Z",
    "has_releases": true,
-   "utility_score": 80,
+   "utility_score": 70,
    "score_detail": {
     "activity": 25,
     "license": 5,
     "release": 12,
     "docker": 9,
     "cli": 9,
-    "growth": 10.2,
+    "growth": 0.0,
     "popularity": 9.7
    },
    "unverified": false,
@@ -7879,7 +8118,13 @@
     "效率党",
     "开发者"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "知名的工作流自动化平台，用画布把各种应用串起来，可接上千种服务和 AI，也能写代码，支持自己部署。许可为“公平代码”，商用转售有限制。",
+   "uses": [
+    "收到邮件自动整理并通知",
+    "定时抓数据生成报表",
+    "搭建能办事的 AI 助手"
+   ]
   },
   {
    "rank": 4,
@@ -7888,7 +8133,7 @@
    "name": "awesome-selfhosted",
    "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
    "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-   "stars": 348274,
+   "stars": 348276,
    "growth": 0.0,
    "forks": 16232,
    "watchers": 3423,
@@ -7921,6 +8166,20 @@
    "unverified": false,
    "sources": [
     "topic:self-hosted"
+   ],
+   "category": "运维部署",
+   "one_liner": "自托管自由软件网络服务和应用列表",
+   "who_needs_it": [
+    "系统管理员",
+    "隐私关注者",
+    "自由软件爱好者"
+   ],
+   "ai_summary": true,
+   "intro": "Awesome-Selfhosted 是一个自由软件网络服务和应用列表，可以在自己的服务器上托管。它提供了丰富的自托管选项，支持隐私保护和自由软件原则。",
+   "uses": [
+    "自托管网络服务",
+    "隐私保护应用",
+    "自由软件部署"
    ]
   },
   {
@@ -7959,7 +8218,7 @@
    ],
    "license": "NOASSERTION",
    "archived": false,
-   "pushed_at": "2026-12-21T05:37:31Z",
+   "pushed_at": "2026-12-21T05:54:21Z",
    "created_at": "2023-03-16T09:21:07Z",
    "has_releases": true,
    "utility_score": 61,
@@ -7975,6 +8234,20 @@
    "unverified": false,
    "sources": [
     "topic:self-hosted"
+   ],
+   "category": "AI效率",
+   "one_liner": "AI 代理构建、部署和管理平台",
+   "who_needs_it": [
+    "AI 研究者",
+    "内容创作者",
+    "企业运营"
+   ],
+   "ai_summary": true,
+   "intro": "AutoGPT 是一个强大的平台，允许用户创建、部署和管理连续的 AI 代理，自动化复杂的工作流程。它支持自托管和云托管选项。",
+   "uses": [
+    "自动化研究工作",
+    "内容创作和销售",
+    "运营管理"
    ]
   },
   {
@@ -8025,6 +8298,20 @@
    "sources": [
     "topic:cli",
     "topic:productivity"
+   ],
+   "category": "命令行工具",
+   "one_liner": "增强 Zsh 配置和功能",
+   "who_needs_it": [
+    "开发者",
+    "系统管理员",
+    "终端用户"
+   ],
+   "ai_summary": true,
+   "intro": "Oh My Zsh 是一个社区驱动的框架，用于管理你的 Zsh 配置。它提供数百个插件和主题，自动更新，让终端使用更便捷。",
+   "uses": [
+    "安装和配置 Zsh",
+    "使用插件增强终端功能",
+    "应用主题美化终端"
    ]
   },
   {
@@ -8067,6 +8354,20 @@
    "unverified": false,
    "sources": [
     "trending:typescript"
+   ],
+   "category": "开发工具",
+   "one_liner": "构建现代 Web 应用",
+   "who_needs_it": [
+    "前端开发者",
+    "全栈开发者",
+    "Web 应用开发者"
+   ],
+   "ai_summary": true,
+   "intro": "Angular 是一个用于构建移动和桌面 Web 应用的开发平台，使用 TypeScript/JavaScript 等语言。它提供强大的工具和框架，帮助开发者高效构建应用。",
+   "uses": [
+    "创建单页应用",
+    "开发复杂 Web 项目",
+    "利用 TypeScript 提高代码质量"
    ]
   },
   {
@@ -8076,8 +8377,8 @@
    "name": "yt-dlp",
    "html_url": "https://github.com/yt-dlp/yt-dlp",
    "description": "A feature-rich command-line audio/video downloader",
-   "stars": 217129,
-   "growth": 259,
+   "stars": 217130,
+   "growth": 1,
    "forks": 19273,
    "watchers": 1004,
    "language": "Python",
@@ -8095,14 +8396,14 @@
    "pushed_at": "2026-12-18T23:20:38Z",
    "created_at": "2020-10-26T04:22:55Z",
    "has_releases": true,
-   "utility_score": 78,
+   "utility_score": 67,
    "score_detail": {
     "activity": 25,
     "license": 10,
     "release": 12,
     "docker": 0,
     "cli": 9,
-    "growth": 12.7,
+    "growth": 1.5,
     "popularity": 9.6
    },
    "unverified": false,
@@ -8115,7 +8416,13 @@
     "普通用户",
     "收藏党"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "非常知名的命令行下载工具，支持 YouTube、B站等上千个网站，可选清晰度、提取音频、下载字幕。下载内容请遵守版权和网站规定。",
+   "uses": [
+    "保存视频离线看",
+    "只提取音频做播客或音乐",
+    "批量下载整个播放列表"
+   ]
   },
   {
    "rank": 9,
@@ -8124,7 +8431,7 @@
    "name": "ollama",
    "html_url": "https://github.com/ollama/ollama",
    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "stars": 190903,
+   "stars": 190905,
    "stars_period": 140,
    "growth": 140.0,
    "forks": 19757,
@@ -8164,6 +8471,20 @@
    "unverified": false,
    "sources": [
     "trending:go"
+   ],
+   "category": "AI效率",
+   "one_liner": "本地 AI 模型管理工具",
+   "who_needs_it": [
+    "AI 爱好者",
+    "开发者",
+    "研究人员"
+   ],
+   "ai_summary": true,
+   "intro": "Ollama 提供本地 AI 模型管理，支持多种模型如 Inkling、Kimi、GLM 等，保护隐私，方便开发者使用。",
+   "uses": [
+    "本地模型运行",
+    "AI 模型管理",
+    "隐私保护"
    ]
   },
   {
@@ -8173,7 +8494,7 @@
    "name": "open-webui",
    "html_url": "https://github.com/open-webui/open-webui",
    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-   "stars": 161614,
+   "stars": 161613,
    "growth": 0.0,
    "forks": 23433,
    "watchers": 686,
@@ -8213,6 +8534,20 @@
    "unverified": false,
    "sources": [
     "topic:self-hosted"
+   ],
+   "category": "AI效率",
+   "one_liner": "提供用户友好的 AI 接口",
+   "who_needs_it": [
+    "AI 爱好者",
+    "开发者",
+    "研究人员"
+   ],
+   "ai_summary": true,
+   "intro": "Open WebUI 是一个易于使用的 AI 接口，支持本地和云端模型，可以通过 Ollama 和 OpenAI API 连接，适合需要离线使用 AI 的场景。",
+   "uses": [
+    "本地运行 AI 模型",
+    "集成 OpenAI API",
+    "创建离线 AI 应用"
    ]
   },
   {
@@ -8225,7 +8560,7 @@
    "stars": 126912,
    "stars_period": 102,
    "growth": 102.0,
-   "forks": 24217,
+   "forks": 24218,
    "watchers": 935,
    "language": "TypeScript",
    "topics": [
@@ -8254,6 +8589,20 @@
    "unverified": false,
    "sources": [
     "trending:typescript"
+   ],
+   "category": "AI效率",
+   "one_liner": "自动化金融研究分析",
+   "who_needs_it": [
+    "金融分析师",
+    "投资者",
+    "研究人员"
+   ],
+   "ai_summary": true,
+   "intro": "TradingAgents 是一个用于金融研究的智能代理工具，通过 AI 自动分析金融市场数据，提供投资建议和报告。它支持多种 AI 模型，并能自动引用数据来源。",
+   "uses": [
+    "自动生成市场分析报告",
+    "基于 AI 提供投资建议",
+    "多语言支持金融研究"
    ]
   },
   {
@@ -8263,7 +8612,7 @@
    "name": "sherlock",
    "html_url": "https://github.com/sherlock-project/sherlock",
    "description": "Hunt down social media accounts by username across social networks",
-   "stars": 123696,
+   "stars": 123698,
    "growth": 0.0,
    "forks": 14026,
    "watchers": 1543,
@@ -8304,6 +8653,20 @@
    "unverified": false,
    "sources": [
     "topic:cli"
+   ],
+   "category": "网络调试",
+   "one_liner": "跨社交网络查找账号",
+   "who_needs_it": [
+    "安全研究员",
+    "侦探",
+    "开发者"
+   ],
+   "ai_summary": true,
+   "intro": "Sherlock 是一个命令行工具，用于通过用户名跨社交网络查找账号。它支持多种平台，帮助用户快速找到目标账号。",
+   "uses": [
+    "查找社交媒体账号",
+    "信息收集",
+    "数字取证"
    ]
   },
   {
@@ -8313,9 +8676,9 @@
    "name": "ponytail",
    "html_url": "https://github.com/DietrichGebert/ponytail",
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "stars": 217334,
+   "stars": 217339,
    "growth": 0.0,
-   "forks": 12809,
+   "forks": 12810,
    "watchers": 494,
    "language": "JavaScript",
    "topics": [
@@ -8348,6 +8711,20 @@
    "unverified": false,
    "sources": [
     "topic:developer-tools"
+   ],
+   "category": "AI效率",
+   "one_liner": "优化 AI 代理代码生成",
+   "who_needs_it": [
+    "AI 开发者",
+    "开发者",
+    "研究人员"
+   ],
+   "ai_summary": true,
+   "intro": "Ponytail 是一个工具，让 AI 代理像资深开发者一样思考，生成更简洁、高效的代码。它注重代码质量和安全性，适合需要 AI 生成代码的场景。",
+   "uses": [
+    "生成高效代码",
+    "优化 AI 代理逻辑",
+    "提高代码安全性"
    ]
   },
   {
@@ -8357,8 +8734,8 @@
    "name": "graphify",
    "html_url": "https://github.com/Graphify-Labs/graphify",
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-   "stars": 163297,
-   "growth": 391,
+   "stars": 163300,
+   "growth": 3,
    "forks": 15801,
    "watchers": 446,
    "language": "Python",
@@ -8389,14 +8766,14 @@
    "pushed_at": "2026-12-20T21:13:47Z",
    "created_at": "2026-04-03T15:49:07Z",
    "has_releases": true,
-   "utility_score": 80,
+   "utility_score": 68,
    "score_detail": {
     "activity": 25,
     "license": 10,
     "release": 12,
     "docker": 0,
     "cli": 9,
-    "growth": 14.2,
+    "growth": 3.0,
     "popularity": 9.3
    },
    "unverified": false,
@@ -8409,7 +8786,13 @@
     "开发者",
     "研究者"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "一个编程 AI 技能：读取代码、文档、数据库结构、PDF 等，画出它们之间的关系图，之后 AI 查图就行，不用每次通读，省用量。",
+   "uses": [
+    "快速看懂陌生项目结构",
+    "找出模块之间的关联",
+    "让 AI 回答更省额度"
+   ]
   },
   {
    "rank": 15,
@@ -8418,7 +8801,7 @@
    "name": "excalidraw",
    "html_url": "https://github.com/excalidraw/excalidraw",
    "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-   "stars": 137741,
+   "stars": 137743,
    "growth": 0.0,
    "forks": 16692,
    "watchers": 531,
@@ -8450,6 +8833,20 @@
    "unverified": false,
    "sources": [
     "topic:productivity"
+   ],
+   "category": "开发工具",
+   "one_liner": "手绘风格图表绘制工具",
+   "who_needs_it": [
+    "设计师",
+    "开发者",
+    "团队协作"
+   ],
+   "ai_summary": true,
+   "intro": "Excalidraw 是一个开源的虚拟手绘风格白板，用于绘制手绘风格的图表、线框图等。它支持协作和端到端加密，可以创建美观的手绘风格图表。",
+   "uses": [
+    "绘制手绘风格图表",
+    "团队协作绘图",
+    "创建线框图"
    ]
   },
   {
@@ -8491,6 +8888,20 @@
    "unverified": false,
    "sources": [
     "topic:cli"
+   ],
+   "category": "AI效率",
+   "one_liner": "终端AI代理工具",
+   "who_needs_it": [
+    "开发者",
+    "AI爱好者",
+    "运维"
+   ],
+   "ai_summary": true,
+   "intro": "Gemini CLI 是一个开源的AI代理工具，将Gemini的强大功能直接带入你的终端。它可以查询和编辑大型代码库，生成新应用，自动化操作任务。",
+   "uses": [
+    "代码库查询",
+    "自动化任务",
+    "生成新应用"
    ]
   },
   {
@@ -8500,10 +8911,10 @@
    "name": "VoiceStudio",
    "html_url": "https://github.com/debpalash/VoiceStudio",
    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-   "stars": 131864,
+   "stars": 131887,
    "stars_period": 659,
    "growth": 659.0,
-   "forks": 14839,
+   "forks": 14840,
    "watchers": 435,
    "language": "Python",
    "topics": [
@@ -8547,6 +8958,20 @@
    "sources": [
     "trending",
     "trending:python"
+   ],
+   "category": "AI效率",
+   "one_liner": "本地语音克隆与设计工具",
+   "who_needs_it": [
+    "内容创作者",
+    "开发者",
+    "语言学习者"
+   ],
+   "ai_summary": true,
+   "intro": "VoiceStudio 是一个开源的本地语音工作室，支持语音克隆、设计、视频配音、听写、转录和有声书制作，覆盖646种语言。",
+   "uses": [
+    "语音克隆",
+    "视频配音",
+    "有声书制作"
    ]
   },
   {
@@ -8590,6 +9015,20 @@
    "unverified": false,
    "sources": [
     "topic:developer-tools"
+   ],
+   "category": "开发工具",
+   "one_liner": "浏览器自动化控制工具",
+   "who_needs_it": [
+    "开发者",
+    "测试工程师",
+    "自动化"
+   ],
+   "ai_summary": true,
+   "intro": "Puppeteer 是一个Node.js库，提供高级API来控制Chrome和Firefox。它可以生成截图和PDF，爬取SPA，自动化表单提交和UI测试。",
+   "uses": [
+    "生成截图和PDF",
+    "自动化UI测试",
+    "爬取SPA"
    ]
   },
   {
@@ -8632,6 +9071,20 @@
    "unverified": false,
    "sources": [
     "trending:go"
+   ],
+   "category": "文档转换",
+   "one_liner": "快速网站构建框架",
+   "who_needs_it": [
+    "开发者",
+    "博主",
+    "文档作者"
+   ],
+   "ai_summary": true,
+   "intro": "Hugo 是世界上最快的网站构建框架，用于生成静态网站。它快速、灵活，支持多种主题和插件，适合快速构建个人博客、文档网站等。",
+   "uses": [
+    "构建静态网站",
+    "生成文档网站",
+    "快速发布博客"
    ]
   },
   {
@@ -8641,7 +9094,7 @@
    "name": "OpenHands",
    "html_url": "https://github.com/OpenHands/OpenHands",
    "description": "🙌 OpenHands: AI-Driven Development",
-   "stars": 95972,
+   "stars": 95973,
    "growth": 0.0,
    "forks": 12915,
    "watchers": 508,
@@ -8676,6 +9129,20 @@
    "sources": [
     "topic:cli",
     "topic:developer-tools"
+   ],
+   "category": "AI效率",
+   "one_liner": "AI驱动开发工具",
+   "who_needs_it": [
+    "开发者",
+    "AI爱好者",
+    "运维"
+   ],
+   "ai_summary": true,
+   "intro": "OpenHands 是一个AI驱动的开发工具，提供自托管开发者控制中心，用于编码代理和自动化。它支持多种AI代理，可以运行在本地、远程和云后端。",
+   "uses": [
+    "自动化开发任务",
+    "生成报告",
+    "分解GitHub问题"
    ]
   },
   {
@@ -8685,7 +9152,7 @@
    "name": "claude-mem",
    "html_url": "https://github.com/thedotmack/claude-mem",
    "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-   "stars": 123634,
+   "stars": 123633,
    "stars_period": 144,
    "growth": 144.0,
    "forks": 10895,
@@ -8731,6 +9198,20 @@
    "unverified": false,
    "sources": [
     "trending:typescript"
+   ],
+   "category": "AI效率",
+   "one_liner": "AI 代理会话记忆工具",
+   "who_needs_it": [
+    "AI 研究者",
+    "开发者",
+    "AI 代理用户"
+   ],
+   "ai_summary": true,
+   "intro": "Claude-Mem 为 AI 代理提供会话记忆功能，记录代理在会话中的行为，并在未来会话中注入相关上下文，提高效率。",
+   "uses": [
+    "AI 代理记忆",
+    "会话上下文保存",
+    "提高代理效率"
    ]
   },
   {
@@ -8740,7 +9221,7 @@
    "name": "Agent-Reach",
    "html_url": "https://github.com/Panniantong/Agent-Reach",
    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-   "stars": 122547,
+   "stars": 122553,
    "growth": 0.0,
    "forks": 11131,
    "watchers": 366,
@@ -8782,6 +9263,20 @@
    "unverified": false,
    "sources": [
     "topic:cli"
+   ],
+   "category": "AI效率",
+   "one_liner": "让AI Agent搜索和阅读互联网上它够不着的平台",
+   "who_needs_it": [
+    "AI开发者",
+    "数据分析师",
+    "研究人员"
+   ],
+   "ai_summary": true,
+   "intro": "Agent Reach是一款命令行工具，让AI Agent能够搜索和阅读互联网上它通常够不着的平台，如Twitter、Reddit、YouTube、小红书等，无需API费用。",
+   "uses": [
+    "为AI Agent提供互联网搜索和阅读能力",
+    "让AI Agent访问需要登录的平台和内容",
+    "获取视频字幕和语音转文字"
    ]
   },
   {
@@ -8836,6 +9331,20 @@
    "unverified": false,
    "sources": [
     "topic:self-hosted"
+   ],
+   "category": "运维部署",
+   "one_liner": "全栈可观测性解决方案，实时监控系统和应用",
+   "who_needs_it": [
+    "系统管理员",
+    "运维工程师",
+    "开发人员"
+   ],
+   "ai_summary": true,
+   "intro": "Netdata是一个全栈可观测性平台，提供实时监控系统和应用的工具，包括指标、日志、追踪、流量、拓扑等，支持多种集成和云服务。",
+   "uses": [
+    "实时监控系统性能和健康状态",
+    "收集和分析系统指标和日志",
+    "提供应用性能监控和数字体验监控"
    ]
   },
   {
@@ -8890,6 +9399,20 @@
    "unverified": false,
    "sources": [
     "topic:cli"
+   ],
+   "category": "开发工具",
+   "one_liner": "AI低代码平台，快速构建复杂业务系统",
+   "who_needs_it": [
+    "Java开发者",
+    "企业应用开发者",
+    "AI应用开发者"
+   ],
+   "ai_summary": true,
+   "intro": "JeecgBoot是一个AI低代码平台，提供权限、多租户、工作流、报表等通用能力，支持AI生成业务差异部分，快速构建复杂业务系统。",
+   "uses": [
+    "快速开发企业级应用",
+    "生成前后端代码和建表SQL",
+    "构建AI应用和智能知识库"
    ]
   },
   {
@@ -8936,6 +9459,20 @@
    "unverified": false,
    "sources": [
     "trending:typescript"
+   ],
+   "category": "命令行工具",
+   "one_liner": "开源安全团队协作通讯平台",
+   "who_needs_it": [
+    "团队协作",
+    "企业通讯",
+    "政府机构"
+   ],
+   "ai_summary": true,
+   "intro": "Rocket.Chat是一个开源、安全的团队协作通讯平台，支持实时对话、文件共享、视频通话等功能，适用于需要高数据保护的组织。",
+   "uses": [
+    "团队实时通讯",
+    "客户或公民沟通",
+    "安全的数据保护"
    ]
   },
   {
@@ -8945,10 +9482,10 @@
    "name": "immich",
    "html_url": "https://github.com/immich-app/immich",
    "description": "High performance self-hosted photo and video management solution.",
-   "stars": 123137,
+   "stars": 123145,
    "stars_period": 682,
    "growth": 682.0,
-   "forks": 7994,
+   "forks": 7995,
    "watchers": 390,
    "language": "TypeScript",
    "topics": [
@@ -8971,7 +9508,7 @@
    ],
    "license": "AGPL-3.0",
    "archived": false,
-   "pushed_at": "2026-12-21T05:48:24Z",
+   "pushed_at": "2026-12-21T05:52:57Z",
    "created_at": "2022-02-03T15:56:27Z",
    "has_releases": true,
    "utility_score": 82,
@@ -8998,7 +9535,13 @@
     "NAS 用户",
     "家庭用户"
    ],
-   "ai_summary": true
+   "ai_summary": true,
+   "intro": "Immich 是一个高性能的自托管照片和视频管理解决方案，提供备份、同步和访问功能，保护你的珍贵回忆。",
+   "uses": [
+    "备份照片和视频",
+    "自托管媒体库",
+    "多用户访问"
+   ]
   },
   {
    "rank": 27,
@@ -9007,7 +9550,7 @@
    "name": "uptime-kuma",
    "html_url": "https://github.com/louislam/uptime-kuma",
    "description": "A fancy self-hosted monitoring tool",
-   "stars": 95761,
+   "stars": 95760,
    "growth": 0.0,
    "forks": 9000,
    "watchers": 345,
@@ -9044,6 +9587,20 @@
    "unverified": false,
    "sources": [
     "topic:self-hosted"
+   ],
+   "category": "网络调试",
+   "one_liner": "自托管监控工具，实时监控系统状态",
+   "who_needs_it": [
+    "系统管理员",
+    "运维工程师",
+    "开发者"
+   ],
+   "ai_summary": true,
+   "intro": "Uptime Kuma是一个易于使用的自托管监控工具，提供HTTP(s)、TCP、Websocket等服务的监控，支持多种通知服务和多语言。",
+   "uses": [
+    "监控系统可用性和性能",
+    "实时接收系统状态通知",
+    "自定义监控和状态页面"
    ]
   },
   {
@@ -9075,7 +9632,7 @@
    ],
    "license": "NOASSERTION",
    "archived": false,
-   "pushed_at": "2026-12-21T05:51:03Z",
+   "pushed_at": "2026-12-21T06:01:35Z",
    "created_at": "2021-04-14T00:48:17Z",
    "has_releases": true,
    "utility_score": 60,
@@ -9091,6 +9648,20 @@
    "unverified": false,
    "sources": [
     "trending:rust"
+   ],
+   "category": "开发工具",
+   "one_liner": "快速 JavaScript 运行时和打包工具",
+   "who_needs_it": [
+    "前端开发",
+    "全栈开发",
+    "Node.js 用户"
+   ],
+   "ai_summary": true,
+   "intro": "Bun 是一个快速、易用的 JavaScript 运行时和打包工具，集成了测试运行器和包管理器，适合开发全栈应用。",
+   "uses": [
+    "快速开发 JavaScript 应用",
+    "替代 Node.js 进行开发",
+    "高效运行和打包代码"
    ]
   },
   {
@@ -9138,6 +9709,20 @@
    "unverified": false,
    "sources": [
     "topic:self-hosted"
+   ],
+   "category": "文档转换",
+   "one_liner": "随时随地编辑 PDF 文件",
+   "who_needs_it": [
+    "文档编辑者",
+    "企业用户",
+    "开发者"
+   ],
+   "ai_summary": true,
+   "intro": "Stirling PDF 是一个开源的 PDF 编辑平台，支持在桌面、浏览器或自托管服务器上编辑、签名、合并和转换 PDF 文件。",
+   "uses": [
+    "编辑 PDF 文件",
+    "合并和拆分 PDF",
+    "自动化 PDF 处理"
    ]
   },
   {
@@ -9147,10 +9732,10 @@
    "name": "freellmapi",
    "html_url": "https://github.com/tashfeenahmed/freellmapi",
    "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-   "stars": 67585,
+   "stars": 67587,
    "stars_period": 337,
    "growth": 337.0,
-   "forks": 10269,
+   "forks": 10271,
    "watchers": 417,
    "language": "TypeScript",
    "topics": [],
@@ -9172,6 +9757,20 @@
    "unverified": false,
    "sources": [
     "trending:typescript"
+   ],
+   "category": "AI效率",
+   "one_liner": "聚合多个免费 LLM 提供商",
+   "who_needs_it": [
+    "AI 爱好者",
+    "开发者",
+    "研究人员"
+   ],
+   "ai_summary": true,
+   "intro": "FreeLLMAPI 聚合了 87 个免费 LLM 提供商的 1,313 个免费模型端点，通过一个 `/v1` API 提供智能路由和自动故障转移。",
+   "uses": [
+    "实验免费 LLM",
+    "聚合多个模型",
+    "智能路由请求"
    ]
   }
  ],
