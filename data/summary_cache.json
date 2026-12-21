@@ -15,6 +15,22 @@
    "安全研究"
   ]
  },
+ "1jehuang/jcode": {
+  "category": "开发工具",
+  "fp": "3af3de27c9",
+  "intro": "jcode 是用 Rust 编写的高性能编码代理 harness，专为重多代理开发工作流设计。支持并行运行多个代理，不占用过多内存。",
+  "one_liner": "高效运行多 AI 代理开发工作流",
+  "uses": [
+   "并行运行多个 AI 编码代理",
+   "提高多代理开发效率",
+   "减少开发中的延迟"
+  ],
+  "who_needs_it": [
+   "AI 编码开发者",
+   "多代理工作流用户",
+   "高效开发者"
+  ]
+ },
  "51bodila/all-uncensored-ai": {
   "category": "AI效率",
   "fp": "59e03a7755",
@@ -439,6 +455,38 @@
    "桌面美化"
   ]
  },
+ "SnailSploit/Claude-Red": {
+  "category": "安全",
+  "fp": "4a3a58b6cb",
+  "intro": "claude-red 是一个精选的攻击安全技能库，为 Claude 技能系统设计。每个技能文件提供专家级方法，覆盖 SQLi 到 shellcode 等攻击面。",
+  "one_liner": "为 Claude 提供攻击安全技能",
+  "uses": [
+   "进行授权的渗透测试",
+   "漏洞赏金任务",
+   "安全研究"
+  ],
+  "who_needs_it": [
+   "渗透测试员",
+   "安全研究员",
+   "红队演练"
+  ]
+ },
+ "TauricResearch/TradingAgents": {
+  "category": "AI效率",
+  "fp": "58cddc38c4",
+  "intro": "TradingAgents 是一个用于金融研究的智能代理工具，通过 AI 自动分析金融市场数据，提供投资建议和报告。它支持多种 AI 模型，并能自动引用数据来源。",
+  "one_liner": "自动化金融研究分析",
+  "uses": [
+   "自动生成市场分析报告",
+   "基于 AI 提供投资建议",
+   "多语言支持金融研究"
+  ],
+  "who_needs_it": [
+   "金融分析师",
+   "投资者",
+   "研究人员"
+  ]
+ },
  "Tencent/LoopForge": {
   "category": "开发工具",
   "fp": "d32c7ff68b",
@@ -479,6 +527,22 @@
   ],
   "who_needs_it": [
    "不习惯 Win11 的人"
+  ]
+ },
+ "ag-ui-protocol/ag-ui": {
+  "category": "开发工具",
+  "fp": "30a3bb3c0f",
+  "intro": "AG-UI 是一个开放的协议，标准izes AI 代理如何连接到用户界面应用。它用双向事件流替代了自定义接线，支持 Web、移动、终端或 Slack。",
+  "one_liner": "让 AI 代理轻松接入前端应用",
+  "uses": [
+   "构建支持 AI 代理的 Web 应用",
+   "将 AI 代理集成到移动应用",
+   "在终端中运行 AI 代理"
+  ],
+  "who_needs_it": [
+   "前端开发",
+   "AI 项目开发者",
+   "全栈开发者"
   ]
  },
  "agnogad/ohmyrust": {
@@ -614,6 +678,22 @@
    "运维团队"
   ]
  },
+ "chen9965/shift": {
+  "category": "开发工具",
+  "fp": "4455d80297",
+  "intro": "Shift 是一个开源的代码代理 harness，支持并行运行竞争补丁，独立设计测试，并在 Git 工作树中比较差异。",
+  "one_liner": "并行运行代码代理",
+  "uses": [
+   "并行代码测试",
+   "代理集成",
+   "代码比较"
+  ],
+  "who_needs_it": [
+   "后端开发",
+   "前端开发",
+   "测试工程师"
+  ]
+ },
  "chu0119/Pojun": {
   "category": "安全",
   "fp": "270ad1e895",
@@ -630,6 +710,22 @@
    "红队成员"
   ]
  },
+ "cline/cline": {
+  "category": "开发工具",
+  "fp": "618a779ab3",
+  "intro": "Cline 是一个自主编码代理，可以作为 SDK、IDE 扩展或 CLI 助手，提供交互式聊天和完全无头模式。",
+  "one_liner": "集成 AI 编码代理",
+  "uses": [
+   "代码生成",
+   "命令执行",
+   "项目自动化"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI 爱好者",
+   "自动化工程师"
+  ]
+ },
  "commaai/openpilot": {
   "category": "其他",
   "fp": "8371b9bb43",
@@ -642,6 +738,22 @@
   "who_needs_it": [
    "汽车改装爱好者",
    "机器人开发者"
+  ]
+ },
+ "dagucloud/dagu": {
+  "category": "运维部署",
+  "fp": "a466585c0b",
+  "intro": "Dagu 是一款本地优先的工作流引擎，用于操作和内部自动化，支持声明式 YAML 格式，运行在 Linux、macOS 和 Windows 上，无需外部数据库。",
+  "one_liner": "团队工作流编排工具",
+  "uses": [
+   "编排复杂工作流",
+   "自动化任务调度",
+   "集成多种任务"
+  ],
+  "who_needs_it": [
+   "运维",
+   "开发者",
+   "自动化爱好者"
   ]
  },
  "danieldaeschle/rusty-teams": {
@@ -669,6 +781,22 @@
   ],
   "who_needs_it": [
    "重度AI编程用户"
+  ]
+ },
+ "debpalash/VoiceStudio": {
+  "category": "AI效率",
+  "fp": "78dea20c4d",
+  "intro": "VoiceStudio 是一个开源的本地语音工作室，支持语音克隆、设计、视频配音、听写、转录和有声书制作，覆盖646种语言。",
+  "one_liner": "本地语音克隆与设计工具",
+  "uses": [
+   "语音克隆",
+   "视频配音",
+   "有声书制作"
+  ],
+  "who_needs_it": [
+   "内容创作者",
+   "开发者",
+   "语言学习者"
   ]
  },
  "degenview/degenview": {
@@ -807,6 +935,22 @@
    "后端开发"
   ]
  },
+ "google-gemini/gemini-api-cli": {
+  "category": "开发工具",
+  "fp": "a4b4207eb9",
+  "intro": "Gemini API CLI 是一个实验性的命令行工具，允许用户通过标准 shell 命令连接 Gemini API，为各种代理提供模型和托管代理能力。",
+  "one_liner": "通过命令行使用 Gemini API",
+  "uses": [
+   "集成 Gemini 模型",
+   "代理任务自动化",
+   "文件分析与管理"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI 爱好者",
+   "研究人员"
+  ]
+ },
  "google-gemini/gemini-skills": {
   "category": "AI效率",
   "fp": "8e4a5959ff",
@@ -818,6 +962,22 @@
   ],
   "who_needs_it": [
    "用 Gemini 的开发者"
+  ]
+ },
+ "google-research/harness2": {
+  "category": "AI效率",
+  "fp": "da39a3ee5e",
+  "intro": "Harness² 是一个即插即用的框架，用于开放世界中的递归代理 harnessing。通过对比 Propose–Probe–Compose 步骤优化代理执行，支持并行和顺序递归。",
+  "one_liner": "优化开放世界中的递归代理系统",
+  "uses": [
+   "提升 AI 代理在开放环境中的表现",
+   "优化代理执行效率",
+   "改进代理任务处理能力"
+  ],
+  "who_needs_it": [
+   "AI 研究者",
+   "代理系统开发者",
+   "高效能 AI 用户"
   ]
  },
  "google/GNM": {
@@ -922,6 +1082,22 @@
   "who_needs_it": [
    "AI编程用户",
    "团队"
+  ]
+ },
+ "kalil0321/reverse-api-engineer": {
+  "category": "开发工具",
+  "fp": "be7178bc0b",
+  "intro": "Reverse API Engineer 可以逆向工程任何网站，生成类型的 API 客户端，支持多种编程语言。",
+  "one_liner": "将网站转换为 API 客户端",
+  "uses": [
+   "网站数据抓取",
+   "API 自动生成",
+   "网络分析"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "数据分析师",
+   "自动化测试"
   ]
  },
  "kedacore/keda": {
@@ -1059,6 +1235,22 @@
    "开发者"
   ]
  },
+ "mistralai/mistral-vibe": {
+  "category": "AI效率",
+  "fp": "7baec30623",
+  "intro": "Mistral Vibe 是一个开源的终端代码代理，通过描述需求自动编辑代码和运行命令，适合需要在终端进行代码操作的开发者。",
+  "one_liner": "终端代码代理",
+  "uses": [
+   "代码编辑",
+   "终端自动化",
+   "AI 代码辅助"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI 爱好者",
+   "终端用户"
+  ]
+ },
  "morluto/rea": {
   "category": "安全",
   "fp": "7df82db89d",
@@ -1087,6 +1279,22 @@
   "who_needs_it": [
    "运营",
    "效率党",
+   "开发者"
+  ]
+ },
+ "navidrome/navidrome": {
+  "category": "自托管",
+  "fp": "44861c8607",
+  "intro": "Navidrome 是一款开源的基于网络的音乐集合服务器和流媒体播放器，让你能从任何浏览器或移动设备上听音乐，就像个人 Spotify 一样。",
+  "one_liner": "搭建个人音乐流媒体服务",
+  "uses": [
+   "搭建个人音乐流媒体",
+   "跨设备访问音乐",
+   "免费音乐服务"
+  ],
+  "who_needs_it": [
+   "音乐爱好者",
+   "自托管用户",
    "开发者"
   ]
  },
@@ -1120,6 +1328,22 @@
    "开发者"
   ]
  },
+ "ollama/ollama": {
+  "category": "AI效率",
+  "fp": "155dd87635",
+  "intro": "Ollama 提供本地 AI 模型管理，支持多种模型如 Inkling、Kimi、GLM 等，保护隐私，方便开发者使用。",
+  "one_liner": "本地 AI 模型管理工具",
+  "uses": [
+   "本地模型运行",
+   "AI 模型管理",
+   "隐私保护"
+  ],
+  "who_needs_it": [
+   "AI 爱好者",
+   "开发者",
+   "研究人员"
+  ]
+ },
  "openai/plugins": {
   "category": "AI效率",
   "fp": "f2fe637f60",
@@ -1133,6 +1357,22 @@
   "who_needs_it": [
    "Codex 用户",
    "插件开发者"
+  ]
+ },
+ "openhackai/OpenHack": {
+  "category": "安全",
+  "fp": "3e9e0629b7",
+  "intro": "OpenHack 是一个本地 AI 安全扫描工具，用于审查源代码和授权测试的运行 Web 应用。支持在浏览器或终端中查看扫描结果。",
+  "one_liner": "本地 AI 安全扫描器",
+  "uses": [
+   "代码安全审查",
+   "Web 应用渗透测试",
+   "本地安全扫描"
+  ],
+  "who_needs_it": [
+   "安全工程师",
+   "渗透测试员",
+   "开发者"
   ]
  },
  "pascalorg/editor": {
@@ -1191,6 +1431,22 @@
   ],
   "who_needs_it": [
    "想用AI代办的人"
+  ]
+ },
+ "qier222/YesPlayMusic": {
+  "category": "开发工具",
+  "fp": "3d9c84c483",
+  "intro": "YesPlayMusic 是一款开源跨平台桌面音乐播放器，支持 macOS、Windows 和 Linux，具有插件支持，界面简洁，能整合本地音乐库和插件源。",
+  "one_liner": "统一管理你的音乐播放器",
+  "uses": [
+   "播放本地音乐",
+   "通过插件扩展功能",
+   "跨平台使用"
+  ],
+  "who_needs_it": [
+   "音乐爱好者",
+   "开发者",
+   "跨平台用户"
   ]
  },
  "rustyardorg/rustyard": {
@@ -1269,6 +1525,22 @@
    "前端开发"
   ]
  },
+ "shadijhade/glint": {
+  "category": "前端UI",
+  "fp": "87226ff337",
+  "intro": "Glint 是一款快速的原生 Windows 文件探索器，具有文件夹即时打开、文件夹大小显示、即时搜索、磁盘使用图等功能，使用 Rust 编写。",
+  "one_liner": "快速原生文件探索器",
+  "uses": [
+   "快速文件搜索",
+   "查看文件夹大小",
+   "高效文件管理"
+  ],
+  "who_needs_it": [
+   "Windows 用户",
+   "开发者",
+   "文件管理爱好者"
+  ]
+ },
  "shanraisshan/claude-code-best-practice": {
   "category": "学习资源",
   "fp": "676b1ecaa5",
@@ -1344,6 +1616,22 @@
    "开发团队"
   ]
  },
+ "strelov1/freehire": {
+  "category": "其他",
+  "fp": "c1cb9a0121",
+  "intro": "Freehire 是一个开源的技术职位搜索引擎，直接从公司职业页面抓取职位信息，提供无中介的职位搜索服务。",
+  "one_liner": "开源技术职位搜索引擎",
+  "uses": [
+   "职位搜索",
+   "公司职位抓取",
+   "无中介职位信息"
+  ],
+  "who_needs_it": [
+   "求职者",
+   "HR",
+   "招聘经理"
+  ]
+ },
  "tailscale/tailscale": {
   "category": "网络调试",
   "fp": "2981e711c5",
@@ -1357,6 +1645,38 @@
    "普通用户",
    "运维",
    "NAS 玩家"
+  ]
+ },
+ "tashfeenahmed/freellmapi": {
+  "category": "AI效率",
+  "fp": "36d253abf5",
+  "intro": "FreeLLMAPI 聚合了 87 个免费 LLM 提供商的 1,313 个免费模型端点，通过一个 `/v1` API 提供智能路由和自动故障转移。",
+  "one_liner": "聚合多个免费 LLM 提供商",
+  "uses": [
+   "实验免费 LLM",
+   "聚合多个模型",
+   "智能路由请求"
+  ],
+  "who_needs_it": [
+   "AI 爱好者",
+   "开发者",
+   "研究人员"
+  ]
+ },
+ "thedotmack/claude-mem": {
+  "category": "AI效率",
+  "fp": "0746c8f49f",
+  "intro": "Claude-Mem 为 AI 代理提供会话记忆功能，记录代理在会话中的行为，并在未来会话中注入相关上下文，提高效率。",
+  "one_liner": "AI 代理会话记忆工具",
+  "uses": [
+   "AI 代理记忆",
+   "会话上下文保存",
+   "提高代理效率"
+  ],
+  "who_needs_it": [
+   "AI 研究者",
+   "开发者",
+   "AI 代理用户"
   ]
  },
  "tobi/qmd": {
@@ -1506,6 +1826,22 @@
   "who_needs_it": [
    "普通用户",
    "收藏党"
+  ]
+ },
+ "zzet/gortex": {
+  "category": "开发工具",
+  "fp": "3bff736097",
+  "intro": "Gortex 是一个高效的代码智能引擎，为 AI 代理和 IDE 提供代码图分析。它支持多语言，通过 CLI、MCP Server 和 Web UI 暴露代码索引，默认支持多仓库。",
+  "one_liner": "快速代码图分析工具",
+  "uses": [
+   "代码结构分析",
+   "AI 代理支持",
+   "多语言代码支持"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI 研究者",
+   "代码分析"
   ]
  }
 }
