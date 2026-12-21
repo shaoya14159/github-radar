@@ -197,7 +197,7 @@ def main() -> int:
         return 1
     cache: dict = load_json(CACHE_FILE, {})
 
-    items = latest.get("trending", []) + latest.get("practical", []) + latest.get("weekly", [])
+    items = [it for k in ("trending", "practical", "weekly", "rising", "acclaimed") for it in latest.get(k, [])]
     unique = {it["full_name"]: it for it in items}
     todo = [it for name, it in unique.items()
             if name not in cache or cache[name].get("fp") != fingerprint(it) or not cache[name].get("intro")]
