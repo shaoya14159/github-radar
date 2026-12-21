@@ -1005,6 +1005,22 @@
    "开发者"
   ]
  },
+ "erick-hj010/muse-self-guide": {
+  "category": "AI效率",
+  "fp": "a53f08bc9f",
+  "intro": "Muse Self Guide 是一个技能，让 Muse 智能体自动盘点现状、逐个确认、逐步落地任务，并推荐安装可选技能，实现每日自升级。",
+  "one_liner": "将Muse智能体变成个人班子，自动化任务管理",
+  "uses": [
+   "自动化任务管理",
+   "个人助理配置",
+   "技能自动化部署"
+  ],
+  "who_needs_it": [
+   "AI爱好者",
+   "个人效率提升",
+   "开发者"
+  ]
+ },
  "erkamyaman/sleepytoken": {
   "category": "AI效率",
   "fp": "76d5b2d717",
@@ -1983,6 +1999,22 @@
   ],
   "who_needs_it": [
    "小开发团队"
+  ]
+ },
+ "shy3130/tick-stock-panel": {
+  "category": "开发工具",
+  "fp": "1f90e7ae5b",
+  "intro": "Tick Stock Panel 是一个自托管、零运维的A股量化工作台，支持策略定制、个股分析和复盘，可自由接入第三方数据源和个性化扩展数据。",
+  "one_liner": "A股量化研究工作台，自建策略+监控+回测",
+  "uses": [
+   "量化策略开发",
+   "股票数据分析",
+   "回测与监控"
+  ],
+  "who_needs_it": [
+   "量化分析师",
+   "金融研究员",
+   "开发者"
   ]
  },
  "sickn33/agentic-awesome-skills": {
