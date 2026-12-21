@@ -101,6 +101,15 @@ def daily_growth(it: dict) -> float:
     return 0.0
 
 
+def reputation(it: dict) -> float:
+    """口碑综合分：Star、Fork、Watch 取对数后加权（Watch 未知时按 Star 的 1/20 估算）。"""
+    stars = it.get("stars") or 0
+    w = it.get("watchers")
+    if w is None:
+        w = stars / 20
+    return 0.4 * math.log10(1 + stars) + 0.35 * math.log10(1 + (it.get("forks") or 0)) + 0.25 * math.log10(1 + w)
+
+
 def score(it: dict) -> tuple[int, dict]:
     detail: dict[str, float] = {}
 
@@ -128,8 +137,12 @@ def score(it: dict) -> tuple[int, dict]:
     relative = 10 * min(1.0, (g / stars) / 0.02)  # 一天涨 2% 即满分
     detail["growth"] = round(absolute + relative, 1)
 
-    # 人气底分 10：10 万 Star 满分
-    detail["popularity"] = round(10 * min(1.0, math.log10(stars) / 5), 1)
+    # 人气底分 10：Star 4（10 万满分）+ Fork 3（1 万满分）+ Watch 3（3000 满分）；Watch 未知时按 Star 比例估算
+    star_part = min(1.0, math.log10(stars) / 5)
+    fork_part = min(1.0, math.log10(1 + (it.get("forks") or 0)) / 4)
+    w = it.get("watchers")
+    watch_part = star_part if w is None else min(1.0, math.log10(1 + w) / math.log10(3001))
+    detail["popularity"] = round(4 * star_part + 3 * fork_part + 3 * watch_part, 1)
 
     # 新项目观察期：创建不足 30 天又没发布过版本，扣分并标记（has_releases 为 None 表示未知，不扣）
     it["unverified"] = is_unverified(it)
@@ -166,7 +179,7 @@ def diversify(items: list[dict], cache: dict) -> list[dict]:
 
 # ---------------------------------------------------------------- 历史：连续上榜与本周榜
 HISTORY_KEYS = ["rank", "full_name", "owner", "name", "html_url", "description", "stars", "stars_period",
-                "forks", "language", "topics", "license", "utility_score", "unverified"]
+                "forks", "watchers", "language", "topics", "license", "utility_score", "unverified"]
 
 
 def update_history(history: dict, date: str, trending: list[dict], stale: bool) -> dict:
@@ -209,7 +222,7 @@ def weekly_board(history: dict, date: str) -> list[dict]:
 # ---------------------------------------------------------------- 输出
 PUBLIC_KEYS = [
     "rank", "rank_change", "rank_delta", "full_name", "owner", "name", "html_url", "description",
-    "stars", "stars_period", "forks", "language", "topics", "license", "archived", "pushed_at",
+    "stars", "stars_period", "growth", "forks", "watchers", "language", "topics", "license", "archived", "pushed_at",
     "created_at", "has_releases", "utility_score", "score_detail", "unverified", "streak", "days_on_board", "best_rank", "sources", "stale",
     "category", "one_liner", "who_needs_it", "ai_summary",
 ]
@@ -274,7 +287,20 @@ def main() -> int:
         it["streak"] = streak(history, it["full_name"], date)
     weekly = weekly_board(history, date)
 
-    for it in trending + practical + weekly:
+    # 新星榜（日均新增星星最多）与口碑榜（Star/Fork/Watch 综合最高），都沿用噪音过滤
+    for it in pool.values():
+        it["growth"] = round(daily_growth(it), 1)
+    rising = sorted((dict(it) for it in filtered if it["growth"] > 0), key=lambda x: x["growth"], reverse=True)[:30]
+    acclaimed = sorted((dict(it) for it in filtered), key=reputation, reverse=True)[:30]
+    for board in (rising, acclaimed):
+        for i, it in enumerate(board, 1):
+            it["rank"] = i
+            for k in ("rank_change", "rank_delta", "stale"):
+                it.pop(k, None)
+    for it in trending + practical:
+        it["growth"] = round(daily_growth(it), 1)
+
+    for it in trending + practical + weekly + rising + acclaimed:
         attach_cached_summary(it, cache)
 
     notice = None
@@ -298,6 +324,8 @@ def main() -> int:
         "trending": [public(it) for it in trending],
         "practical": [public(it) for it in practical],
         "weekly": [public(it) for it in weekly],
+        "rising": [public(it) for it in rising],
+        "acclaimed": [public(it) for it in acclaimed],
         "history_days": len(history),
     }
     LATEST_FILE.write_text(json.dumps(latest, ensure_ascii=False, indent=1), encoding="utf-8")

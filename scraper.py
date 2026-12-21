@@ -192,6 +192,7 @@ def normalize_api_repo(d: dict) -> dict:
         "description": d.get("description") or "",
         "stars": d.get("stargazers_count", 0),
         "forks": d.get("forks_count", 0),
+        "watchers": d.get("subscribers_count"),  # 仅 /repos 接口有；搜索接口没有，后面补
         "language": d.get("language"),
         "topics": d.get("topics") or [],
         "license": lic.get("spdx_id") or lic.get("name"),
@@ -239,6 +240,15 @@ def enrich(item: dict) -> dict:
         if k in item:
             merged[k] = item[k]
     return merged
+
+
+def fill_watchers(item: dict) -> None:
+    """搜索接口不返回 Watch 数，额度够时单独补一次；失败保持 None（未知）。"""
+    if item.get("watchers") is not None:
+        return
+    data = api_get(f"/repos/{item['full_name']}")
+    if data:
+        item["watchers"] = data.get("subscribers_count")
 
 
 def check_releases(item: dict) -> None:
@@ -358,6 +368,7 @@ def main() -> int:
     # 5) Release 检查（额度够才做）
     for it in sorted(candidates.values(), key=lambda x: (x.get("rank") is None, -x.get("stars", 0))):
         check_releases(it)
+        fill_watchers(it)
 
     for name, it in candidates.items():
         it["stars_prev"] = prev_stars.get(name)

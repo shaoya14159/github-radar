@@ -179,6 +179,8 @@ a{color:inherit}
       <button class="gr-tab gr-on" data-tab="trending" role="tab">今日热榜<span class="gr-tab-count" id="grCntT"></span></button>
       <button class="gr-tab" data-tab="practical" role="tab">高实用精选<span class="gr-tab-count" id="grCntP"></span></button>
       <button class="gr-tab" data-tab="weekly" role="tab">本周榜<span class="gr-tab-count" id="grCntW"></span></button>
+      <button class="gr-tab" data-tab="rising" role="tab">新星榜<span class="gr-tab-count" id="grCntR"></span></button>
+      <button class="gr-tab" data-tab="acclaimed" role="tab">口碑榜<span class="gr-tab-count" id="grCntA"></span></button>
       <button class="gr-tab" data-tab="fav" role="tab">我的收藏<span class="gr-tab-count" id="grCntF"></span></button>
     </div>
     <label class="gr-search">
@@ -191,6 +193,9 @@ a{color:inherit}
       <option value="rank">按榜单排名</option>
       <option value="score">按实用分</option>
       <option value="stars">按总 Star</option>
+      <option value="growth">按日均新增 Star</option>
+      <option value="forks">按 Fork 复刻数</option>
+      <option value="watchers">按 Watch 关注数</option>
     </select>
   </nav>
 
@@ -264,7 +269,7 @@ a{color:inherit}
   function source() {
     if (state.tab === "fav") {
       // 优先用最新数据；项目掉出榜单后用收藏时保存的那份
-      const now = new Map(["weekly", "practical", "trending"].flatMap((k) => state.data[k] || []).map((x) => [x.full_name, x]));
+      const now = new Map(["weekly", "rising", "acclaimed", "practical", "trending"].flatMap((k) => state.data[k] || []).map((x) => [x.full_name, x]));
       return Object.values(favs).reverse().map((x) => ({ ...(now.get(x.full_name) || x), rank: null, rank_change: null }));
     }
     const all = state.data[state.tab] || [];
@@ -284,7 +289,10 @@ a{color:inherit}
       return hay.includes(q);
     });
     if (state.sort === "score") arr = [...arr].sort((a, b) => (b.utility_score || 0) - (a.utility_score || 0));
-    if (state.sort === "stars") arr = [...arr].sort((a, b) => (b.stars || 0) - (a.stars || 0));
+    if (["stars", "growth", "forks", "watchers"].includes(state.sort)) {
+      const k = state.sort;
+      arr = [...arr].sort((a, b) => (b[k] || 0) - (a[k] || 0));
+    }
     return arr;
   }
 
@@ -313,7 +321,10 @@ a{color:inherit}
         ${state.tab === "fav" ? "" : `<button type="button" class="gr-act" data-act="hide">${hidden[it.full_name] ? "恢复显示" : "不感兴趣"}</button>`}
       </div>
       <div class="gr-foot">
-        <span title="总 Star">★ ${fmt(it.stars)}</span>${today}${lang}
+        <span title="总 Star（收藏数）">★ ${fmt(it.stars)}</span>${today}
+        ${it.growth && !it.stars_period ? `<span title="日均新增 Star">📈 ${fmt(Math.round(it.growth))}/天</span>` : ""}
+        <span title="Fork 复刻数">⑂ ${fmt(it.forks || 0)}</span>
+        ${it.watchers != null ? `<span title="Watch 关注数">👁 ${fmt(it.watchers)}</span>` : ""}${lang}
         <span class="gr-score" title="实用分（0-100）">实用分
           <span class="gr-bar"><i style="width:${score}%;background:${scoreColor(score)}"></i></span>
           <b style="color:${scoreColor(score)}">${score}</b></span>
@@ -343,6 +354,8 @@ a{color:inherit}
       trending: "GitHub Trending 原始排名，已剔除归档项目",
       practical: "按实用分挑选：维护活跃、有协议、有发布版本、增长快",
       weekly: `最近 7 天上过热榜的项目，按上榜天数排序（目前积累了 ${Math.min(state.data?.history_days || 0, 7)} 天）`,
+      rising: "日均新增 Star 最多的项目，正在快速走红",
+      acclaimed: "按 Star、Fork、Watch 综合排序的口碑项目",
       fav: "收藏只保存在当前浏览器，换设备或清除浏览数据后会丢失",
     }[state.tab];
     if (state.firstPaint) { state.firstPaint = false; setTimeout(() => grid.classList.remove("gr-anim"), 1200); }
@@ -384,6 +397,7 @@ a{color:inherit}
       `<div class="gr-stat"><div class="gr-stat-ico">${i}</div><div><div class="gr-stat-num">${n}</div><div class="gr-stat-label">${l}</div></div></div>`).join("");
     $("grCntT").textContent = t.length; $("grCntP").textContent = p.length;
     $("grCntW").textContent = (d.weekly || []).length;
+    $("grCntR").textContent = (d.rising || []).length; $("grCntA").textContent = (d.acclaimed || []).length;
   }
 
   // ---------- 事件 ----------
