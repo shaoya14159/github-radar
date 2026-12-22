@@ -122,6 +122,22 @@
    "开发者"
   ]
  },
+ "Christ9038/Ydisks-Xianyu-Helper": {
+  "category": "命令行工具",
+  "fp": "3b21b2944d",
+  "intro": "Ydisks Xianyu Helper 是一个基于 Go 和 React 构建的闲鱼多账号自动发货、消息回复系统，适用于闲鱼平台自动化操作。",
+  "one_liner": "闲鱼多账号自动发货",
+  "uses": [
+   "闲鱼自动发货",
+   "消息自动回复",
+   "多账号管理"
+  ],
+  "who_needs_it": [
+   "电商卖家",
+   "闲鱼用户",
+   "自动化爱好者"
+  ]
+ },
  "CloakHQ/CloakBrowser": {
   "category": "网络调试",
   "fp": "98de4d60b7",
@@ -397,17 +413,67 @@
   ]
  },
  "LewisOrton/tailremote": {
-  "category": "网络调试",
-  "fp": "171999a18f",
-  "intro": "远程控制 Mac、Windows 电脑的工具，被控端仅约 0.5MB，通过 Tailscale（私有组网工具）或局域网连接，用浏览器就能看，主打低延迟。",
-  "one_liner": "很小很快的远程桌面",
+  "category": "运维部署",
+  "fp": "838bc54373",
+  "intro": "基于Tailscale和LAN的超低延迟远程桌面工具，支持macOS、Windows和Linux，提供流畅的远程体验。",
+  "one_liner": "高速远程桌面",
   "uses": [
-   "在外用平板或手机操作家里电脑",
-   "低延迟远程办公"
+   "远程工作",
+   "远程协作",
+   "远程管理"
   ],
   "who_needs_it": [
-   "远程办公",
-   "个人用户"
+   "远程工作者",
+   "系统管理员",
+   "运维工程师"
+  ]
+ },
+ "MengTo/Skills": {
+  "category": "开发工具",
+  "fp": "eaa79ff847",
+  "intro": "为设计师和开发者提供的AI编码技能库，使用Codex、Claude等AI工具构建应用和游戏。",
+  "one_liner": "AI编码技能库",
+  "uses": [
+   "AI辅助编码",
+   "游戏开发",
+   "应用开发"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "设计师",
+   "游戏开发者"
+  ]
+ },
+ "NVIDIA/NOCA": {
+  "category": "AI效率",
+  "fp": "56a09f1e22",
+  "intro": "NVIDIA开源计算机代理，用于研究AI代理在隔离目标机器上的安全计算机使用，支持桌面、浏览器和终端工作流程。",
+  "one_liner": "AI安全计算机代理",
+  "uses": [
+   "AI安全研究",
+   "计算机使用分析",
+   "实验运行"
+  ],
+  "who_needs_it": [
+   "AI研究员",
+   "安全专家",
+   "开发者"
+  ]
+ },
+ "NVIDIA/garak": {
+  "category": "安全",
+  "fp": "5b20db9b26",
+  "intro": "Garak 是一个LLM漏洞扫描器，用于检查基于LLM的应用程序是否可以被使其以我们不希望的方式失败。它包含超过190个探测，覆盖幻觉、数据泄露、提示注入、错误信息生成、毒性生成、越狱等弱点。",
+  "one_liner": "检测LLM应用漏洞",
+  "uses": [
+   "扫描LLM应用漏洞",
+   "提高应用安全性",
+   "进行安全评估"
+  ],
+  "who_needs_it": [
+   "安全专家",
+   "开发者",
+   "运维人员"
   ]
  },
  "NVIDIA/physicsnemo": {
@@ -457,6 +523,22 @@
    "研究人员"
   ]
  },
+ "Pouzor/homelable": {
+  "category": "运维部署",
+  "fp": "3c9b4ab018",
+  "intro": "Homelable 是一个自托管基础设施可视化解决方案，提供网络/ zigbee/ zwave 扫描功能和实时状态监控，帮助管理和文档化家庭实验室。",
+  "one_liner": "家庭实验室基础设施可视化",
+  "uses": [
+   "家庭实验室管理",
+   "设备监控",
+   "网络扫描"
+  ],
+  "who_needs_it": [
+   "NAS 玩家",
+   "家庭网络爱好者",
+   "运维爱好者"
+  ]
+ },
  "Project-HAMi/HAMi": {
   "category": "运维部署",
   "fp": "1e2560ebb0",
@@ -485,6 +567,22 @@
   "who_needs_it": [
    "AI开发者",
    "研究人员",
+   "企业用户"
+  ]
+ },
+ "RinDig/icm-architect": {
+  "category": "开发工具",
+  "fp": "67e0af12db",
+  "intro": "icm-architect 是一个代理技能，可将任何流程、想法或问题设计为ICM工作空间，或重构现有文件夹为ICM格式。",
+  "one_liner": "ICM工作空间架构设计",
+  "uses": [
+   "设计ICM工作空间",
+   "重构现有文件夹",
+   "多代理协作"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI研究者",
    "企业用户"
   ]
  },
@@ -521,18 +619,19 @@
   ]
  },
  "Rover1218/PixelPerch": {
-  "category": "其他",
-  "fp": "23bc7cbdc5",
-  "intro": "一个很小的桌面美化软件：屏幕顶部出现类似苹果“灵动岛”的浮岛，底部换成毛玻璃风格的程序坞代替任务栏，含音乐、日历、文件暂存、剪贴板等。",
-  "one_liner": "给 Windows 11 加灵动岛和玻璃程序坞",
+  "category": "前端UI",
+  "fp": "8d3018d5c5",
+  "intro": "为Windows 11和10设计的动态岛和玻璃 dock，支持音乐、日历、文件架等功能，轻量级Rust编写",
+  "one_liner": "Windows动态岛和玻璃 dock 替代任务栏",
   "uses": [
-   "美化 Windows 桌面",
-   "在顶部快速控制音乐、看日程",
-   "临时存放文件和剪贴内容"
+   "桌面环境定制",
+   "任务栏功能扩展",
+   "系统界面美化"
   ],
   "who_needs_it": [
-   "Windows 用户",
-   "桌面美化"
+   "Windows用户",
+   "桌面美化爱好者",
+   "开发者"
   ]
  },
  "Significant-Gravitas/AutoGPT": {
@@ -641,6 +740,22 @@
    "不习惯 Win11 的人"
   ]
  },
+ "ZhuLinsen/daily_stock_analysis": {
+  "category": "AI效率",
+  "fp": "8f35b4a214",
+  "intro": "基于AI大模型的股票分析系统，每日自动分析并推送决策看板，支持多市场数据和多平台推送。",
+  "one_liner": "多市场股票智能分析",
+  "uses": [
+   "自动股票分析",
+   "多市场数据聚合",
+   "决策看板推送"
+  ],
+  "who_needs_it": [
+   "投资者",
+   "分析师",
+   "金融从业者"
+  ]
+ },
  "affaan-m/ECC": {
   "category": "AI效率",
   "fp": "ac439f9c8b",
@@ -744,6 +859,38 @@
   ],
   "who_needs_it": [
    "开发者"
+  ]
+ },
+ "anomalyco/rune": {
+  "category": "开发工具",
+  "fp": "b63904cbbf",
+  "intro": "Rune 是一个用于macOS、Windows、Linux、iOS、Android和Web的原生GPU渲染的Rust UI框架，具有自己的渲染器、文本、布局和弹簧。每个应用程序都可以以无头方式运行，因此代理可以渲染到PNG，转储元素树并使用脚本输入来驱动它。",
+  "one_liner": "原生GPU渲染的Rust UI框架",
+  "uses": [
+   "创建跨平台UI",
+   "提高UI渲染性能",
+   "开发无头应用程序"
+  ],
+  "who_needs_it": [
+   "UI开发者",
+   "Rust开发者",
+   "跨平台应用开发者"
+  ]
+ },
+ "anthropics/claude-code": {
+  "category": "开发工具",
+  "fp": "8531f673ac",
+  "intro": "Claude Code 是一款终端编码工具，能理解你的代码库，通过自然语言命令执行常规任务、解释复杂代码和处理 Git 工作流，帮助你更快编码。",
+  "one_liner": "通过自然语言命令提升编码效率",
+  "uses": [
+   "自动化编码任务",
+   "解释复杂代码",
+   "管理 Git 工作流"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "程序员",
+   "团队协作"
   ]
  },
  "antirez/ds4": {
@@ -852,6 +999,38 @@
    "安全研究员",
    "开发者",
    "运维团队"
+  ]
+ },
+ "bookorbit/bookorbit": {
+  "category": "自托管",
+  "fp": "8424eef81f",
+  "intro": "开源自托管电子书、PDF、有声读物和漫画库，支持跨设备阅读进度同步，内置元数据管理和AI阅读助手",
+  "one_liner": "自托管电子书和有声读物管理平台",
+  "uses": [
+   "个人电子书管理",
+   "家庭图书馆搭建",
+   "有声读物播放"
+  ],
+  "who_needs_it": [
+   "阅读爱好者",
+   "图书馆管理员",
+   "数字内容开发者"
+  ]
+ },
+ "can1357/oh-my-pi": {
+  "category": "开发工具",
+  "fp": "f792059060",
+  "intro": "AI编程代理，内置IDE功能，支持60+提供商和31种内置工具，适用于代码辅助和自动化开发",
+  "one_liner": "AI编程助手，集成IDE功能",
+  "uses": [
+   "代码自动补全",
+   "编程任务自动化",
+   "代码审查辅助"
+  ],
+  "who_needs_it": [
+   "程序员",
+   "开发者",
+   "技术团队"
   ]
  },
  "chen9965/shift": {
@@ -975,6 +1154,22 @@
    "语言学习者"
   ]
  },
+ "deepseek-ai/3FS": {
+  "category": "运维部署",
+  "fp": "e45044f265",
+  "intro": "Fire-Flyer File System (3FS) 是一个高性能分布式文件系统，设计用于解决AI训练和推理工作负载的挑战。它利用现代SSD和RDMA网络提供共享存储层，简化分布式应用的开发。",
+  "one_liner": "高性能分布式文件系统",
+  "uses": [
+   "AI训练和推理",
+   "提高存储性能",
+   "简化分布式应用开发"
+  ],
+  "who_needs_it": [
+   "AI研究员",
+   "运维工程师",
+   "系统管理员"
+  ]
+ },
  "degenview/degenview": {
   "category": "数据处理",
   "fp": "cb9907f035",
@@ -1036,6 +1231,22 @@
    "独立开发者"
   ]
  },
+ "etcd-io/etcd": {
+  "category": "开发工具",
+  "fp": "abace31173",
+  "intro": "etcd 是一个分布式可靠键值存储，用于保存分布式系统最关键的数据。它简单、安全、快速且可靠，使用 Raft 算法管理高可用复制日志。",
+  "one_liner": "分布式系统关键数据存储",
+  "uses": [
+   "配置中心",
+   "服务发现",
+   "分布式协调"
+  ],
+  "who_needs_it": [
+   "后端开发",
+   "运维",
+   "系统架构师"
+  ]
+ },
  "eugenioenko/ttt": {
   "category": "开发工具",
   "fp": "7be8f19c27",
@@ -1066,6 +1277,22 @@
    "设计师",
    "开发者",
    "团队协作"
+  ]
+ },
+ "fabio-rovai/open-ontologies": {
+  "category": "数据处理",
+  "fp": "21c7bb68ab",
+  "intro": "开源Rust工具，支持生产本体变更规划、应用和回滚，提供影响范围报告和可验证证明",
+  "one_liner": "生产本体变更管理工具",
+  "uses": [
+   "知识图谱管理",
+   "本体变更审计",
+   "数据一致性保障"
+  ],
+  "who_needs_it": [
+   "数据科学家",
+   "AI研究员",
+   "企业数据管理"
   ]
  },
  "fastrepl/anarlog": {
@@ -1112,6 +1339,22 @@
    "隐私关注者",
    "数据保护者",
    "普通用户"
+  ]
+ },
+ "getarcaneapp/arcane": {
+  "category": "开发工具",
+  "fp": "c5285455c6",
+  "intro": "Arcane 是一个现代 Docker 管理工具，设计用于简化 Docker 和 Docker Compose 的使用，提供更友好的管理体验。",
+  "one_liner": "现代 Docker 管理",
+  "uses": [
+   "Docker 管理",
+   "Docker Compose",
+   "容器编排"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "运维",
+   "DevOps 工程师"
   ]
  },
  "getopenpost/openpost": {
@@ -1280,6 +1523,38 @@
    "桌面美化"
   ]
  },
+ "henjicc/say-it": {
+  "category": "AI效率",
+  "fp": "49bbf2c3e4",
+  "intro": "SayIt 是一款免费开源的桌面端AI语音工具，支持离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对。",
+  "one_liner": "开源AI语音工具",
+  "uses": [
+   "语音听写和润色",
+   "悬浮球和选区改写",
+   "字幕校对和会议记录"
+  ],
+  "who_needs_it": [
+   "内容创作者",
+   "开发者",
+   "研究人员"
+  ]
+ },
+ "hi-harness/hi-harness": {
+  "category": "AI效率",
+  "fp": "aecbdf6cff",
+  "intro": "将现有Harness转换为个人代理，记住目标并主动跟进，提高工作效率。",
+  "one_liner": "个人代理助手",
+  "uses": [
+   "个人助理",
+   "任务管理",
+   "主动提醒"
+  ],
+  "who_needs_it": [
+   "个人用户",
+   "效率追求者",
+   "开发者"
+  ]
+ },
  "hoppscotch/hoppscotch": {
   "category": "开发工具",
   "fp": "de60e0d14d",
@@ -1419,6 +1694,22 @@
    "开发者"
   ]
  },
+ "lcy362/agnes-video-generator": {
+  "category": "AI效率",
+  "fp": "efe18fb318",
+  "intro": "开源自托管AI视频生成器，将文本或图片转为4-12秒720P短片，支持多镜头故事和免费TTS旁白字幕，无需订阅、水印或GPU",
+  "one_liner": "免费AI视频生成器，文本或图片转720P短片",
+  "uses": [
+   "快速生成宣传视频",
+   "制作教育内容短片",
+   "创意视频原型设计"
+  ],
+  "who_needs_it": [
+   "内容创作者",
+   "教育工作者",
+   "营销人员"
+  ]
+ },
  "livekit/agents": {
   "category": "AI效率",
   "fp": "7bf3ec69fd",
@@ -1526,6 +1817,22 @@
    "终端用户"
   ]
  },
+ "microsoft/agent-governance-toolkit": {
+  "category": "AI效率",
+  "fp": "4dd4657f10",
+  "intro": "Agent Governance Toolkit 提供策略执行、零信任身份、执行沙箱化和可靠性工程，用于自主 AI 代理，覆盖 OWASP Agentic Top 10。",
+  "one_liner": "AI 代理治理工具",
+  "uses": [
+   "AI 代理安全",
+   "策略管理",
+   "执行监控"
+  ],
+  "who_needs_it": [
+   "AI 开发者",
+   "安全专家",
+   "研究员"
+  ]
+ },
  "mingzi206-gh/GemBridge": {
   "category": "AI效率",
   "fp": "e9af7223e1",
@@ -1553,6 +1860,22 @@
   "who_needs_it": [
    "AI团队",
    "开发者"
+  ]
+ },
+ "misakano7545/workbuddy2api-panel": {
+  "category": "开发工具",
+  "fp": "34eb99b15e",
+  "intro": "WorkBuddy2API Panel 将腾讯CodeBuddy账号转换为OpenAI兼容API的多账号网关，提供Web管理面板和自动完成任务中心任务。",
+  "one_liner": "腾讯WorkBuddy多账号网关",
+  "uses": [
+   "多账号API管理",
+   "自动完成任务",
+   "Web管理面板"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI爱好者",
+   "企业用户"
   ]
  },
  "mistralai/mistral-vibe": {
@@ -1817,6 +2140,22 @@
    "想用AI代办的人"
   ]
  },
+ "prometheus/prometheus": {
+  "category": "运维部署",
+  "fp": "d8c2db1ad0",
+  "intro": "Prometheus 是一个系统和服务监控系统，收集配置目标的时间序列数据，评估规则表达式，显示结果，并在指定条件触发警报。",
+  "one_liner": "监控系统和服务的时间序列数据库",
+  "uses": [
+   "监控系统状态",
+   "收集时间序列数据",
+   "触发系统警报"
+  ],
+  "who_needs_it": [
+   "系统管理员",
+   "运维工程师",
+   "开发者"
+  ]
+ },
  "puppeteer/puppeteer": {
   "category": "开发工具",
   "fp": "16f95c7278",
@@ -1849,6 +2188,22 @@
    "跨平台用户"
   ]
  },
+ "qixing-jk/all-api-hub": {
+  "category": "AI效率",
+  "fp": "2692e87f25",
+  "intro": "All API Hub 是一个AI资产管理中心，提供余额/用量看板、自动签到、密钥一键使用、价格对比等功能，简化AI账号管理。",
+  "one_liner": "一站式AI账号管理",
+  "uses": [
+   "管理多个AI账号",
+   "自动签到和刷新",
+   "价格对比和健康检查"
+  ],
+  "who_needs_it": [
+   "AI开发者",
+   "研究人员",
+   "企业用户"
+  ]
+ },
  "rustyardorg/rustyard": {
   "category": "开发工具",
   "fp": "3504a3f61c",
@@ -1863,6 +2218,22 @@
    "Rust 开发者",
    "寻求跨平台应用",
    "喜欢开源工具"
+  ]
+ },
+ "scenario-labs/skills": {
+  "category": "AI效率",
+  "fp": "325d381894",
+  "intro": "Scenario Agent Skills 教授AI编码代理（如Claude Code、Cursor、Codex等）如何通过Scenario MCP创建生产级内容，包括图像、视频、音频、纹理、天空盒、3D资产和自定义训练模型。",
+  "one_liner": "从AI代理获取生产级内容",
+  "uses": [
+   "创建游戏艺术内容",
+   "生成3D模型",
+   "提高内容创作效率"
+  ],
+  "who_needs_it": [
+   "游戏开发者",
+   "艺术家",
+   "内容创作者"
   ]
  },
  "seaweedfs/seaweedfs": {
@@ -2019,18 +2390,18 @@
  },
  "sickn33/agentic-awesome-skills": {
   "category": "AI效率",
-  "fp": "16896945c8",
-  "intro": "Agentic Awesome Skills是一个包含3,823+可重用AI代理技能的库，支持Claude Code、Codex、Cursor和Gemini CLI。它帮助开发者轻松集成AI技能，提高开发效率。",
-  "one_liner": "提供可重用的AI代理技能",
+  "fp": "e9532c9414",
+  "intro": "Agentic Awesome Skills 是一个包含3,899+可安装技能的库，用于AI编码代理。每个技能文件为代理提供可重复的方式来处理任务，如审查拉取请求或规划数据库迁移。",
+  "one_liner": "提供大量可重用的AI代理技能",
   "uses": [
-   "自动化代码审查",
-   "数据库迁移规划",
-   "网站无障碍性审计"
+   "为AI代理提供技能",
+   "提高编码效率",
+   "自动化重复任务"
   ],
   "who_needs_it": [
-   "AI开发",
-   "后端开发",
-   "自动化测试"
+   "AI开发者",
+   "自动化爱好者",
+   "程序员"
   ]
  },
  "stablyai/orca": {
@@ -2078,6 +2449,22 @@
    "求职者",
    "HR",
    "招聘经理"
+  ]
+ },
+ "syncthing/syncthing": {
+  "category": "其他",
+  "fp": "598a3be099",
+  "intro": "Syncthing 是一款开源的持续文件同步程序，能在两台或多台计算机之间同步文件，确保数据安全、易用且自动运行。",
+  "one_liner": "实现文件在多设备间持续同步",
+  "uses": [
+   "跨设备文件同步",
+   "个人数据备份",
+   "团队文件共享"
+  ],
+  "who_needs_it": [
+   "个人用户",
+   "团队协作",
+   "数据安全需求者"
   ]
  },
  "tailscale/tailscale": {
@@ -2290,6 +2677,22 @@
   "who_needs_it": [
    "普通用户",
    "收藏党"
+  ]
+ },
+ "zeroclaw-labs/zeroclaw": {
+  "category": "AI效率",
+  "fp": "f33ad9d5dd",
+  "intro": "ZeroClaw 是一个快速、小巧的AI个人助手基础设施，可在任何操作系统和平台上部署。它让你拥有自己的AI代理、数据和运行机器。",
+  "one_liner": "自主AI助手，全平台部署",
+  "uses": [
+   "本地AI助手运行",
+   "多平台集成",
+   "自定义AI任务"
+  ],
+  "who_needs_it": [
+   "AI爱好者",
+   "开发者",
+   "研究人员"
   ]
  },
  "zzet/gortex": {
