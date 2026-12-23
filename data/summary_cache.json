@@ -122,6 +122,22 @@
    "开发者"
   ]
  },
+ "BaaRai/ARTEX": {
+  "category": "安全",
+  "fp": "7295c0e904",
+  "intro": "ARTEX 是一个自托管的 AI 自动化渗透测试平台，支持多种攻击工具和证据追踪。它通过 LLM 驱动，提供详细的测试结果和审计追踪。",
+  "one_liner": "AI 自动化渗透测试系统，自托管且模型无关",
+  "uses": [
+   "渗透测试",
+   "安全评估",
+   "漏洞挖掘"
+  ],
+  "who_needs_it": [
+   "安全研究员",
+   "渗透测试员",
+   "运维团队"
+  ]
+ },
  "Christ9038/Ydisks-Xianyu-Helper": {
   "category": "命令行工具",
   "fp": "3b21b2944d",
@@ -183,6 +199,22 @@
   "who_needs_it": [
    "开发者",
    "安全团队"
+  ]
+ },
+ "DayuanJiang/PecoFence": {
+  "category": "开发工具",
+  "fp": "46bf7cd431",
+  "intro": "PecoFence 是一个免费开源的桌面整理工具，类似 Stardock Fences，提供玻璃围栏、实时文件夹、标签等功能，支持 AI 配置。",
+  "one_liner": "Windows 桌面整理工具",
+  "uses": [
+   "桌面文件整理",
+   "项目隔离",
+   "AI 自动布局"
+  ],
+  "who_needs_it": [
+   "Windows 用户",
+   "开发者",
+   "设计师"
   ]
  },
  "DietrichGebert/ponytail": {
@@ -366,6 +398,22 @@
    "开发者",
    "AI研究员",
    "软件工程师"
+  ]
+ },
+ "Jakubantalik/transitions.dev": {
+  "category": "前端UI",
+  "fp": "09ba463f1c",
+  "intro": "Transitions.dev 是一个交互式集合，包含可重用的 CSS 过渡效果。每个卡片展示不同的交互模式，并提供可复制的 CSS 代码片段。",
+  "one_liner": "UI 动效库，提供 43+ 精制过渡效果",
+  "uses": [
+   "网站动效",
+   "UI 设计",
+   "交互原型"
+  ],
+  "who_needs_it": [
+   "前端开发者",
+   "UI 设计师",
+   "产品经理"
   ]
  },
  "JuliusBrussee/caveman": {
@@ -568,6 +616,22 @@
    "AI开发者",
    "研究人员",
    "企业用户"
+  ]
+ },
+ "Ray-lea/Argus": {
+  "category": "开发工具",
+  "fp": "cc5dec9ee8",
+  "intro": "Argus 是一个现代的 Windows 任务管理器，用 Rust 和 GPUI Kit 构建，提供更快的页面切换和排序，以及丰富的性能监控功能。",
+  "one_liner": "提升 Windows 任务管理器效率",
+  "uses": [
+   "快速查看和结束进程",
+   "监控 CPU、内存和磁盘性能",
+   "回溯历史性能数据"
+  ],
+  "who_needs_it": [
+   "Windows 用户",
+   "系统管理员",
+   "开发者"
   ]
  },
  "RinDig/icm-architect": {
@@ -801,6 +865,22 @@
    "Rust 开发者"
   ]
  },
+ "alibaba/open-code-review": {
+  "category": "开发工具",
+  "fp": "8cafd66df6",
+  "intro": "Open Code Review是一个AI-powered code review CLI tool，帮助开发者识别代码缺陷，提供精确的行级评论和内置的多语言规则集。",
+  "one_liner": "AI驱动的代码审查工具，提升代码质量",
+  "uses": [
+   "自动化代码审查",
+   "提升代码质量",
+   "集成Git工作流"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "团队管理",
+   "质量保证"
+  ]
+ },
  "angular/angular": {
   "category": "开发工具",
   "fp": "bd2cc0b27b",
@@ -953,6 +1033,22 @@
   "who_needs_it": [
    "运维",
    "数据工程师"
+  ]
+ },
+ "armanlife/arman-vpn-client": {
+  "category": "安全",
+  "fp": "0da802532b",
+  "intro": "Arman VPN 是一个免费的 VPN 客户端，支持 Android、Windows、macOS 和 Linux，通过 Mozilla 服务器提供安全连接，无广告。",
+  "one_liner": "基于 Firefox 账户的免费 VPN 客户端",
+  "uses": [
+   "安全上网",
+   "隐私保护",
+   "跨平台使用"
+  ],
+  "who_needs_it": [
+   "隐私关注者",
+   "远程工作者",
+   "普通用户"
   ]
  },
  "awesome-selfhosted/awesome-selfhosted": {
@@ -1111,6 +1207,22 @@
    "自动化爱好者"
   ]
  },
+ "dani-garcia/vaultwarden": {
+  "category": "安全",
+  "fp": "be13343b7b",
+  "intro": "Vaultwarden 是一个用 Rust 编写的 Bitwarden 兼容服务器，适用于自托管部署，提供安全可靠的密码管理服务。",
+  "one_liner": "轻量级密码管理服务器",
+  "uses": [
+   "自托管密码管理",
+   "团队密码共享",
+   "安全可靠的密码存储"
+  ],
+  "who_needs_it": [
+   "安全意识强的用户",
+   "团队协作需求者",
+   "开发者"
+  ]
+ },
  "danieldaeschle/rusty-teams": {
   "category": "其他",
   "fp": "e122310b61",
@@ -1198,6 +1310,38 @@
   "who_needs_it": [
    "自媒体",
    "开发者"
+  ]
+ },
+ "earendil-works/pi": {
+  "category": "AI效率",
+  "fp": "c054e48f47",
+  "intro": "Pi 是一个极简、可扩展的代理框架，让你自定义工作流。通过扩展、技能、提示模板和主题定制 Pi，并作为 Pi 包分享。Pi 提供强大的默认设置，但跳过子代理和计划模式。",
+  "one_liner": "AI 工具箱，统一 LLM API 和代理循环",
+  "uses": [
+   "交互式使用",
+   "自动化任务",
+   "构建应用程序"
+  ],
+  "who_needs_it": [
+   "AI 开发者",
+   "开发者",
+   "研究人员"
+  ]
+ },
+ "elie222/rakazo": {
+  "category": "AI效率",
+  "fp": "a33df577ea",
+  "intro": "Rakazo 是一个开源的 Grok Bot 替代品，支持自定义模型和沙盒，可在本地运行，提供高度可定制的 AI 代理服务。",
+  "one_liner": "自托管 AI 代理，高度可定制",
+  "uses": [
+   "自托管 AI 代理服务",
+   "高度可定制的 AI 任务分配",
+   "多平台支持（Web、桌面、移动）"
+  ],
+  "who_needs_it": [
+   "AI 爱好者",
+   "开发者",
+   "智能家居用户"
   ]
  },
  "erick-hj010/muse-self-guide": {
@@ -1339,6 +1483,22 @@
    "隐私关注者",
    "数据保护者",
    "普通用户"
+  ]
+ },
+ "gelenmedya/rustyfiles": {
+  "category": "开发工具",
+  "fp": "9dea365d5a",
+  "intro": "Rustyfiles 是一个用 Rust 编写的快速文件管理器，支持标签、双面板、压缩文件预览等功能，适用于 Windows 和 macOS。",
+  "one_liner": "快速文件管理器，永不卡顿",
+  "uses": [
+   "高效文件浏览和管理",
+   "快速复制和移动文件",
+   "压缩文件预览和解压"
+  ],
+  "who_needs_it": [
+   "Windows 和 ",
+   "文件管理爱好者",
+   "开发者"
   ]
  },
  "getarcaneapp/arcane": {
@@ -1495,6 +1655,22 @@
    "AI研究"
   ]
  },
+ "google/skills": {
+  "category": "AI效率",
+  "fp": "c60bde9a4a",
+  "intro": "Agent Skills for Google products and technologies，帮助用户更高效地使用Google Cloud等服务，提供多种技能和工具。",
+  "one_liner": "提升Google产品和技术使用效率",
+  "uses": [
+   "自动化Google Cloud任务",
+   "提升开发效率",
+   "集成Google服务"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "云服务用户",
+   "IT管理员"
+  ]
+ },
  "grapedjuice/ytm-rs": {
   "category": "其他",
   "fp": "1e8db10771",
@@ -1521,6 +1697,22 @@
   "who_needs_it": [
    "Windows 用户",
    "桌面美化"
+  ]
+ },
+ "hacksider/Deep-Live-Cam": {
+  "category": "AI效率",
+  "fp": "6af57e968f",
+  "intro": "Deep-Live-Cam 是一款实时人脸替换和视频深度伪造工具，只需一张图片即可实现。它为 AI 生成媒体行业提供生产力工具，并内置检查防止不适当内容处理。",
+  "one_liner": "实时人脸替换和一键视频深度伪造",
+  "uses": [
+   "动画制作",
+   "内容创作",
+   "虚拟形象设计"
+  ],
+  "who_needs_it": [
+   "艺术家",
+   "内容创作者",
+   "设计师"
   ]
  },
  "henjicc/say-it": {
@@ -1629,6 +1821,22 @@
    "Java开发者",
    "企业应用开发者",
    "AI应用开发者"
+  ]
+ },
+ "juanfont/headscale": {
+  "category": "自托管",
+  "fp": "53e1cd13fd",
+  "intro": "HeadScale 是一个开源的 Tailscale 控制服务器实现，允许你在自己的服务器上运行 Tailscale 网络，提供类似 Tailscale 的 VPN 功能，支持 Wireguard 协议。",
+  "one_liner": "开源自托管 Tailscale 控制服务器",
+  "uses": [
+   "搭建私有网络",
+   "远程访问控制",
+   "多设备安全连接"
+  ],
+  "who_needs_it": [
+   "网络管理员",
+   "开发者",
+   "IT 专业人员"
   ]
  },
  "kalil0321/reverse-api-engineer": {
@@ -1957,6 +2165,22 @@
    "开发人员"
   ]
  },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "category": "AI效率",
+  "fp": "e9e68e6295",
+  "intro": "UI UX Pro Max是一个AI skill，提供设计智能，帮助用户在多个平台和框架上构建专业的UI/UX。",
+  "one_liner": "AI驱动的UI/UX设计工具，提升设计效率",
+  "uses": [
+   "自动化UI设计",
+   "提升设计效率",
+   "集成AI工具"
+  ],
+  "who_needs_it": [
+   "设计师",
+   "UI/UX开发者",
+   "产品经理"
+  ]
+ },
  "nimbra-mail/desktop": {
   "category": "其他",
   "fp": "9fc5947118",
@@ -2220,6 +2444,38 @@
    "喜欢开源工具"
   ]
  },
+ "ruvnet/RuView": {
+  "category": "AI效率",
+  "fp": "a33348ba99",
+  "intro": "RuView 通过 WiFi 信号检测人、测量呼吸和心率、追踪移动，无需摄像头或可穿戴设备，支持主流智能家居生态系统。",
+  "one_liner": "用 WiFi 检测人和生命体征",
+  "uses": [
+   "智能家居环境监测",
+   "无视频监控人员活动",
+   "生命体征远程监测"
+  ],
+  "who_needs_it": [
+   "智能家居爱好者",
+   "健康监测需求者",
+   "物联网开发者"
+  ]
+ },
+ "sansan0/TrendRadar": {
+  "category": "数据处理",
+  "fp": "f8c1861e21",
+  "intro": "TrendRadar 是一个 AI 驱动的舆情监控工具，聚合多平台热点，支持 RSS 订阅和定时网络搜索，提供智能筛选和警报功能。",
+  "one_liner": "AI 驱动的舆情监控工具",
+  "uses": [
+   "热点追踪",
+   "舆情分析",
+   "智能筛选信息"
+  ],
+  "who_needs_it": [
+   "市场分析师",
+   "内容创作者",
+   "研究人员"
+  ]
+ },
  "scenario-labs/skills": {
   "category": "AI效率",
   "fp": "325d381894",
@@ -2390,18 +2646,18 @@
  },
  "sickn33/agentic-awesome-skills": {
   "category": "AI效率",
-  "fp": "e9532c9414",
-  "intro": "Agentic Awesome Skills 是一个包含3,899+可安装技能的库，用于AI编码代理。每个技能文件为代理提供可重复的方式来处理任务，如审查拉取请求或规划数据库迁移。",
-  "one_liner": "提供大量可重用的AI代理技能",
+  "fp": "f16a9d9e62",
+  "intro": "Agentic Awesome Skills是一个包含3,913+可重用AI agent技能的库，支持Claude Code、Codex、Cursor和Gemini CLI，帮助开发者自动化编程任务。",
+  "one_liner": "提供丰富的AI技能库，提升编程效率",
   "uses": [
-   "为AI代理提供技能",
-   "提高编码效率",
-   "自动化重复任务"
+   "自动化代码审查",
+   "提升开发效率",
+   "集成AI工具"
   ],
   "who_needs_it": [
-   "AI开发者",
-   "自动化爱好者",
-   "程序员"
+   "开发者",
+   "AI爱好者",
+   "编程爱好者"
   ]
  },
  "stablyai/orca": {
@@ -2514,6 +2770,22 @@
    "AI 代理用户"
   ]
  },
+ "tianma-if/edgeever": {
+  "category": "其他",
+  "fp": "f7acb1f0df",
+  "intro": "EdgeEver 是一个 AI 驱动的笔记和知识库应用，提供丰富的笔记功能如表格、白板、思维导图等，支持多平台同步，完全免费。",
+  "one_liner": "AI 驱动的笔记和知识库应用",
+  "uses": [
+   "个人笔记管理",
+   "团队知识共享",
+   "AI 辅助写作"
+  ],
+  "who_needs_it": [
+   "学生",
+   "研究人员",
+   "内容创作者"
+  ]
+ },
  "tobi/qmd": {
   "category": "命令行工具",
   "fp": "5431e08e7b",
@@ -2560,6 +2832,22 @@
    "研究者"
   ]
  },
+ "twbs/bootstrap": {
+  "category": "前端UI",
+  "fp": "5c15b3a33b",
+  "intro": "Bootstrap是最受欢迎的HTML、CSS和JavaScript框架，用于开发响应式、移动优先的Web项目，提供丰富的组件和工具。",
+  "one_liner": "流行的前端框架，快速开发响应式网站",
+  "uses": [
+   "开发响应式网站",
+   "快速构建UI",
+   "集成前端项目"
+  ],
+  "who_needs_it": [
+   "前端开发者",
+   "Web设计师",
+   "全栈开发者"
+  ]
+ },
  "unitycatalog/unitycatalog": {
   "category": "数据处理",
   "fp": "ac75d44e73",
@@ -2573,6 +2861,22 @@
   "who_needs_it": [
    "数据工程师",
    "企业数据团队"
+  ]
+ },
+ "vitejs/vite": {
+  "category": "开发工具",
+  "fp": "581b92b4c0",
+  "intro": "Vite 是一个下一代前端构建工具，提供即时服务器启动、极速热模块替换和丰富的功能。它通过插件 API 和 JavaScript API 实现高度可扩展性。",
+  "one_liner": "下一代前端工具，极速开发体验",
+  "uses": [
+   "前端开发",
+   "快速原型",
+   "生产环境构建"
+  ],
+  "who_needs_it": [
+   "前端开发者",
+   "全栈开发者",
+   "Web 开发者"
   ]
  },
  "vllm-project/vllm-ascend": {
