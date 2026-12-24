@@ -914,18 +914,18 @@
  },
  "anomalyco/blood": {
   "category": "开发工具",
-  "fp": "08e741beb4",
-  "intro": "Blood 是一种安全的系统编程语言，具有零 unsafe 语法、类型化效果、所有权和值语义，并自带自托管编译器。它旨在提供高性能且安全的编程体验。",
-  "one_liner": "安全系统编程语言，无 unsafe 语法",
+  "fp": "a0992af04a",
+  "intro": "Blood 是一种系统编程语言，用于构建任何东西。它编译成原生代码和 WebAssembly，具有内存安全性和结构化并发特性。",
+  "one_liner": "极速语言构建任何东西",
   "uses": [
-   "系统级编程",
-   "编译器开发",
-   "安全关键应用"
+   "构建系统级应用",
+   "开发高性能工具",
+   "创建编译型语言项目"
   ],
   "who_needs_it": [
-   "系统程序员",
-   "编译器开发者",
-   "安全开发者"
+   "系统开发者",
+   "编译器爱好者",
+   "性能追求者"
   ]
  },
  "anomalyco/opencode": {
@@ -987,6 +987,54 @@
    "AI开发",
    "高性能计算",
    "模型优化"
+  ]
+ },
+ "apache/kafka": {
+  "category": "数据处理",
+  "fp": "96a3b6b018",
+  "intro": "Apache Kafka 是一个开源的分布式事件流平台，用于构建高性能的数据管道、流分析和关键任务应用。它支持高吞吐量和低延迟的数据处理。",
+  "one_liner": "分布式事件流平台",
+  "uses": [
+   "构建实时数据管道",
+   "处理大规模事件流",
+   "集成不同系统间的数据"
+  ],
+  "who_needs_it": [
+   "数据工程师",
+   "系统架构师",
+   "大数据开发者"
+  ]
+ },
+ "apache/superset": {
+  "category": "开发工具",
+  "fp": "5ef25f9177",
+  "intro": "Apache Superset 是一个数据可视化和探索平台，帮助用户轻松创建交互式仪表板，展示数据。",
+  "one_liner": "让数据分析更直观",
+  "uses": [
+   "创建数据仪表板",
+   "数据探索和分析",
+   "可视化数据关系"
+  ],
+  "who_needs_it": [
+   "数据分析师",
+   "BI 工程师",
+   "业务决策者"
+  ]
+ },
+ "appwrite/appwrite": {
+  "category": "开发工具",
+  "fp": "76e4785a7e",
+  "intro": "Appwrite 是一个开源的后端即服务平台，提供认证、数据库、存储、函数等服务，帮助开发者快速构建和扩展应用。",
+  "one_liner": "提供一站式后端服务",
+  "uses": [
+   "快速构建 Web 和移动应用",
+   "集成用户认证和授权",
+   "实时数据同步"
+  ],
+  "who_needs_it": [
+   "全栈开发者",
+   "移动应用开发者",
+   "初创企业"
   ]
  },
  "aquasecurity/trivy": {
@@ -1081,6 +1129,22 @@
    "Telegram 重度用户"
   ]
  },
+ "beenuar/AiSOC": {
+  "category": "安全",
+  "fp": "e4a235772d",
+  "intro": "AiSOC 是一个开源的 AI 安全操作中心，提供威胁融合、LLM 代理分类、MITRE ATT&CK 调查和每一步可重放的决策记录。",
+  "one_liner": "开源 AI 安全操作中心",
+  "uses": [
+   "安全威胁检测",
+   "AI 代理审计",
+   "事件响应管理"
+  ],
+  "who_needs_it": [
+   "安全专家",
+   "蓝队成员",
+   "网络安全工程师"
+  ]
+ },
  "betterleaks/betterleaks": {
   "category": "安全",
   "fp": "53b8cf8507",
@@ -1095,6 +1159,22 @@
    "安全研究员",
    "开发者",
    "运维团队"
+  ]
+ },
+ "biomejs/biome": {
+  "category": "开发工具",
+  "fp": "0282cb7f74",
+  "intro": "Biome 是一个用于 Web 项目的工具链，提供代码格式化和检查功能，可通过命令行和 LSP 使用。",
+  "one_liner": "代码格式化和检查工具",
+  "uses": [
+   "JavaScript 代码格式化",
+   "TypeScript 代码检查",
+   "CSS 代码格式化"
+  ],
+  "who_needs_it": [
+   "前端开发",
+   "后端开发",
+   "全栈开发"
   ]
  },
  "bookorbit/bookorbit": {
@@ -1159,6 +1239,22 @@
    "安全研究员",
    "渗透测试员",
    "红队成员"
+  ]
+ },
+ "cli/cli": {
+  "category": "命令行工具",
+  "fp": "7d926ad937",
+  "intro": "GitHub CLI 是 GitHub 的官方命令行工具，它将拉取请求、问题和其它 GitHub 概念带到你正在工作的终端中，与 `git` 和代码并肩工作。",
+  "one_liner": "在终端上管理 GitHub 事务",
+  "uses": [
+   "提交拉取请求",
+   "管理 GitHub 问题",
+   "查看仓库信息"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "GitHub 用户",
+   "团队协作者"
   ]
  },
  "cline/cline": {
@@ -1312,6 +1408,22 @@
    "开发者"
   ]
  },
+ "dmlc/xgboost": {
+  "category": "其他",
+  "fp": "92533ef7c3",
+  "intro": "XGBoost 是一个可扩展、便携式和分布式梯度提升库，支持多种编程语言和分布式环境，适用于大规模数据集。",
+  "one_liner": "高效分布式梯度提升库",
+  "uses": [
+   "数据预测",
+   "机器学习模型训练",
+   "大数据处理"
+  ],
+  "who_needs_it": [
+   "数据科学家",
+   "机器学习工程师",
+   "数据分析师"
+  ]
+ },
  "earendil-works/pi": {
   "category": "AI效率",
   "fp": "c054e48f47",
@@ -1326,6 +1438,22 @@
    "AI 开发者",
    "开发者",
    "研究人员"
+  ]
+ },
+ "electron/electron": {
+  "category": "前端UI",
+  "fp": "af6443272e",
+  "intro": "Electron 是一个使用JavaScript、HTML和CSS构建跨平台桌面应用的框架，基于Node.js和Chromium，支持多种操作系统。",
+  "one_liner": "构建跨平台桌面应用",
+  "uses": [
+   "桌面应用开发",
+   "跨平台应用",
+   "富客户端应用"
+  ],
+  "who_needs_it": [
+   "前端开发者",
+   "桌面应用开发者",
+   "全栈开发者"
   ]
  },
  "elie222/rakazo": {
@@ -1375,6 +1503,22 @@
    "独立开发者"
   ]
  },
+ "eslint/eslint": {
+  "category": "开发工具",
+  "fp": "60b9b57cf8",
+  "intro": "ESLint 是一个用于识别和报告JavaScript代码中问题的工具，支持自定义规则和插件，帮助开发者编写高质量代码。",
+  "one_liner": "JavaScript代码静态分析工具",
+  "uses": [
+   "代码规范检查",
+   "代码质量提升",
+   "团队代码审查"
+  ],
+  "who_needs_it": [
+   "JavaScript",
+   "前端开发者",
+   "全栈开发者"
+  ]
+ },
  "etcd-io/etcd": {
   "category": "开发工具",
   "fp": "abace31173",
@@ -1405,6 +1549,22 @@
    "终端用户",
    "Go 开发者",
    "寻求高效编码工具"
+  ]
+ },
+ "evanw/esbuild": {
+  "category": "开发工具",
+  "fp": "0ef5c6857e",
+  "intro": "esbuild 是一个极速的 JavaScript 构建工具，通过高效的算法和零缓存机制，显著提升构建速度。",
+  "one_liner": "极速构建 JavaScript 应用",
+  "uses": [
+   "前端项目构建和打包",
+   "JavaScript 和 CSS 等资源优化",
+   "实时开发环境"
+  ],
+  "who_needs_it": [
+   "前端开发者",
+   "全栈开发者",
+   "构建工具开发者"
   ]
  },
  "excalidraw/excalidraw": {
@@ -1532,6 +1692,22 @@
    "运营人员"
   ]
  },
+ "go-gitea/gitea": {
+  "category": "自托管",
+  "fp": "bcc32d74a9",
+  "intro": "Gitea 是一个自托管的、全功能的软件开发服务，包括 Git 托管、代码管理、代码审查、问题跟踪、项目看板、维基、团队协作、包注册和 CI/CD。它使用 Go 语言编写，支持多种平台和架构。",
+  "one_liner": "轻松搭建全功能代码托管服务",
+  "uses": [
+   "搭建私有代码仓库",
+   "进行代码审查",
+   "实现 CI/CD 流程"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "小型团队",
+   "自托管用户"
+  ]
+ },
  "go-vikunja/vikunja": {
   "category": "自托管",
   "fp": "b9381f8f94",
@@ -1576,6 +1752,22 @@
    "开发者",
    "博主",
    "文档作者"
+  ]
+ },
+ "golang/go": {
+  "category": "开发工具",
+  "fp": "fc44386776",
+  "intro": "Go 是一种开源编程语言，易于构建简单、可靠且高效的软件。它支持多种操作系统和架构，拥有强大的社区支持。",
+  "one_liner": "构建高效可靠的软件",
+  "uses": [
+   "Web开发",
+   "系统编程",
+   "微服务架构"
+  ],
+  "who_needs_it": [
+   "后端开发",
+   "系统管理员",
+   "全栈开发者"
   ]
  },
  "google-gemini/gemini-api-cli": {
@@ -1671,6 +1863,22 @@
    "IT管理员"
   ]
  },
+ "grafana/grafana": {
+  "category": "网络调试",
+  "fp": "b71f78a21b",
+  "intro": "Grafana 是一个开放的数据可视化和监控平台，支持多种数据源，帮助用户实时查看和分析系统性能。",
+  "one_liner": "监控和可视化系统数据",
+  "uses": [
+   "系统监控",
+   "日志分析",
+   "性能可视化"
+  ],
+  "who_needs_it": [
+   "运维工程师",
+   "系统管理员",
+   "开发者"
+  ]
+ },
  "grapedjuice/ytm-rs": {
   "category": "其他",
   "fp": "1e8db10771",
@@ -1763,6 +1971,22 @@
    "测试工程师"
   ]
  },
+ "huggingface/transformers": {
+  "category": "开发工具",
+  "fp": "e6e1bd72a8",
+  "intro": "Transformers 是用于文本、视觉、音频和多模态模型的机器学习模型定义框架，支持推理和训练。",
+  "one_liner": "机器学习模型定义框架",
+  "uses": [
+   "定义和训练模型",
+   "进行文本和图像处理",
+   "部署机器学习模型"
+  ],
+  "who_needs_it": [
+   "机器学习工程师",
+   "数据科学家",
+   "AI 研究者"
+  ]
+ },
  "hyscaler/HyScribe": {
   "category": "自托管",
   "fp": "c03d9a4657",
@@ -1791,6 +2015,22 @@
    "摄影爱好者",
    "NAS 用户",
    "家庭用户"
+  ]
+ },
+ "istio/istio": {
+  "category": "运维部署",
+  "fp": "4fa0fb0cac",
+  "intro": "Istio 是一个开源服务网格，提供服务连接、安全、控制和观察功能，无需修改服务代码。",
+  "one_liner": "服务网格工具",
+  "uses": [
+   "服务间通信安全",
+   "服务监控",
+   "故障注入"
+  ],
+  "who_needs_it": [
+   "运维工程师",
+   "DevOps",
+   "系统管理员"
   ]
  },
  "itsthecsguy/ratchet": {
@@ -1871,6 +2111,22 @@
    "云原生开发者"
   ]
  },
+ "keycloak/keycloak": {
+  "category": "开发工具",
+  "fp": "201592122c",
+  "intro": "Keycloak 是一个开源的身份和访问管理解决方案，提供用户认证、授权、用户管理等功能，适用于现代应用和服务。",
+  "one_liner": "简化身份认证和访问管理",
+  "uses": [
+   "企业级应用的身份管理",
+   "单点登录和社交登录集成",
+   "API 访问控制"
+  ],
+  "who_needs_it": [
+   "后端开发",
+   "安全专家",
+   "系统管理员"
+  ]
+ },
  "krishnassh/gophertube": {
   "category": "命令行工具",
   "fp": "846e421727",
@@ -1885,6 +2141,22 @@
    "命令行用户",
    "开发者",
    "科技爱好者"
+  ]
+ },
+ "kubernetes/kubernetes": {
+  "category": "运维部署",
+  "fp": "dc64963dd8",
+  "intro": "Kubernetes（K8s）是一个开源系统，用于跨多个主机管理容器化应用。它提供基本机制，用于部署、维护和扩展应用。",
+  "one_liner": "容器化应用调度和管理",
+  "uses": [
+   "微服务部署",
+   "应用自动化管理",
+   "容器编排"
+  ],
+  "who_needs_it": [
+   "运维工程师",
+   "DevOps 工程师",
+   "系统管理员"
   ]
  },
  "langgenius/dify": {
@@ -2057,17 +2329,18 @@
  },
  "mirabase/mirabase": {
   "category": "AI效率",
-  "fp": "561e954b5b",
-  "intro": "让团队和多个 AI 助手共用一份带版本的文件、知识和长期记忆，每次任务只挑相关内容喂给 AI，并标明出处。",
-  "one_liner": "给 AI 助手建共享资料库和记忆",
+  "fp": "b030156c3b",
+  "intro": "Mirabase 是一个开源的上下文系统，为 AI 代理提供精确的上下文。它将版本化文件、可搜索知识和长期记忆转换为每个任务的引用上下文包。",
+  "one_liner": "AI 代理精确上下文管理",
   "uses": [
-   "让 AI 记住项目背景不用反复解释",
-   "多个助手共享资料",
-   "回答可追溯来源"
+   "提升 AI 代理效率",
+   "管理项目上下文",
+   "优化 AI 代理性能"
   ],
   "who_needs_it": [
-   "AI团队",
-   "开发者"
+   "AI 研究者",
+   "数据科学家",
+   "机器学习工程师"
   ]
  },
  "misakano7545/workbuddy2api-panel": {
@@ -2102,6 +2375,54 @@
    "终端用户"
   ]
  },
+ "mlflow/mlflow": {
+  "category": "AI效率",
+  "fp": "b231667e22",
+  "intro": "MLflow 是一个开源的AI工程平台，用于管理代理、大语言模型和机器学习模型。它帮助团队调试、评估、监控和优化生产级的AI应用。",
+  "one_liner": "管理AI模型和数据的平台",
+  "uses": [
+   "跟踪和优化AI模型",
+   "管理AI应用的数据和访问权限",
+   "自托管AI工程平台"
+  ],
+  "who_needs_it": [
+   "AI工程师",
+   "数据科学家",
+   "机器学习团队"
+  ]
+ },
+ "moby/moby": {
+  "category": "开发工具",
+  "fp": "a41e9ba69d",
+  "intro": "Moby 项目是一个开源的容器生态系统协作项目，提供一系列工具组件，用于组装自定义的基于容器的系统。它旨在让容器爱好者和专业人士能够实验和交流想法。",
+  "one_liner": "构建自定义容器系统",
+  "uses": [
+   "构建容器镜像",
+   "管理容器注册中心",
+   "使用编排工具"
+  ],
+  "who_needs_it": [
+   "容器开发者",
+   "系统管理员",
+   "DevOps 工程师"
+  ]
+ },
+ "mongodb/mongo": {
+  "category": "其他",
+  "fp": "a7e8b76470",
+  "intro": "MongoDB 是一个基于文档的 NoSQL 数据库，适用于存储大规模数据。它支持灵活的数据模型，易于扩展，适用于各种应用场景。",
+  "one_liner": "提供高性能的 NoSQL 数据库服务",
+  "uses": [
+   "网站和移动应用的数据存储",
+   "大数据分析和处理",
+   "实时数据应用"
+  ],
+  "who_needs_it": [
+   "后端开发",
+   "数据库管理员",
+   "大数据开发者"
+  ]
+ },
  "morluto/rea": {
   "category": "安全",
   "fp": "7df82db89d",
@@ -2115,6 +2436,22 @@
   "who_needs_it": [
    "逆向研究",
    "开发者"
+  ]
+ },
+ "mrdoob/three.js": {
+  "category": "前端UI",
+  "fp": "e21f3bde38",
+  "intro": "Three.js 是一个基于 WebGL 的 JavaScript 3D 库，用于创建和显示 3D 图形，适用于网页和移动应用。",
+  "one_liner": "创建交互式 3D 场景",
+  "uses": [
+   "构建 3D 网页应用",
+   "虚拟现实和增强现实体验",
+   "数据可视化"
+  ],
+  "who_needs_it": [
+   "前端开发者",
+   "游戏开发者",
+   "数据可视化专家"
   ]
  },
  "n8n-io/n8n": {
@@ -2131,6 +2468,22 @@
    "运营",
    "效率党",
    "开发者"
+  ]
+ },
+ "nautechsystems/nautilus_trader": {
+  "category": "开发工具",
+  "fp": "3694677efd",
+  "intro": "nautilus_trader 是一个 Rust 编写的生产级交易引擎，具有确定性事件驱动架构，支持多种交易类型。",
+  "one_liner": "高性能交易引擎",
+  "uses": [
+   "算法交易",
+   "加密货币交易",
+   "股票和期货交易"
+  ],
+  "who_needs_it": [
+   "交易开发者",
+   "金融科技",
+   "量化分析师"
   ]
  },
  "navidrome/navidrome": {
@@ -2364,6 +2717,22 @@
    "想用AI代办的人"
   ]
  },
+ "podman-container-tools/podman": {
+  "category": "命令行工具",
+  "fp": "7d7c7a4dbf",
+  "intro": "Podman 是一个用于管理 OCI 容器和 Pod 的工具，它允许用户在 Linux 系统上运行容器，也可以在 Mac 和 Windows 系统上使用。Podman 基于 libpod 库，提供 API 用于管理容器、Pod、容器镜像和卷。",
+  "one_liner": "管理 OCI 容器和 Pod",
+  "uses": [
+   "创建和管理容器",
+   "挂载容器卷",
+   "运行容器 Pod"
+  ],
+  "who_needs_it": [
+   "容器开发者",
+   "系统管理员",
+   "DevOps 工程师"
+  ]
+ },
  "prometheus/prometheus": {
   "category": "运维部署",
   "fp": "d8c2db1ad0",
@@ -2396,6 +2765,38 @@
    "自动化"
   ]
  },
+ "pydantic/pydantic": {
+  "category": "开发工具",
+  "fp": "5c62abedf1",
+  "intro": "Pydantic 是一个使用Python类型提示进行数据验证的工具。它快速且可扩展，与代码检查工具和IDE兼容，帮助定义和验证数据结构。",
+  "one_liner": "使用Python类型提示进行数据验证",
+  "uses": [
+   "验证API请求数据",
+   "确保数据模型的一致性",
+   "简化数据校验逻辑"
+  ],
+  "who_needs_it": [
+   "后端开发",
+   "数据工程师",
+   "Python开发者"
+  ]
+ },
+ "python/cpython": {
+  "category": "开发工具",
+  "fp": "38c43b6842",
+  "intro": "CPython 是 Python 编程语言的标准实现，广泛用于各种应用开发。",
+  "one_liner": "Python 编程语言",
+  "uses": [
+   "编写 Python 脚本",
+   "开发 Web 应用",
+   "进行数据分析"
+  ],
+  "who_needs_it": [
+   "Python 开发者",
+   "数据科学家",
+   "开发者"
+  ]
+ },
  "qier222/YesPlayMusic": {
   "category": "开发工具",
   "fp": "3d9c84c483",
@@ -2426,6 +2827,38 @@
    "AI开发者",
    "研究人员",
    "企业用户"
+  ]
+ },
+ "rust-lang/rust": {
+  "category": "开发工具",
+  "fp": "057cdc3284",
+  "intro": "Rust 是一种高性能、内存安全的编程语言，适合构建可靠和高效的软件。",
+  "one_liner": "高性能编程语言",
+  "uses": [
+   "系统编程",
+   "Web 开发",
+   "嵌入式系统"
+  ],
+  "who_needs_it": [
+   "系统开发者",
+   "嵌入式开发者",
+   "全栈开发"
+  ]
+ },
+ "rustdesk/rustdesk": {
+  "category": "其他",
+  "fp": "17db62c24a",
+  "intro": "RustDesk 是一个开源的远程桌面应用，设计用于自托管，作为 TeamViewer 的替代品。它使用 Rust 语言编写，注重安全和隐私。",
+  "one_liner": "安全自托管的远程桌面应用",
+  "uses": [
+   "远程访问和控制电脑",
+   "安全地连接到远程服务器",
+   "家庭办公室协作"
+  ],
+  "who_needs_it": [
+   "远程工作者",
+   "IT 专业人员",
+   "家庭用户"
   ]
  },
  "rustyardorg/rustyard": {
@@ -2646,18 +3079,66 @@
  },
  "sickn33/agentic-awesome-skills": {
   "category": "AI效率",
-  "fp": "f16a9d9e62",
-  "intro": "Agentic Awesome Skills是一个包含3,913+可重用AI agent技能的库，支持Claude Code、Codex、Cursor和Gemini CLI，帮助开发者自动化编程任务。",
-  "one_liner": "提供丰富的AI技能库，提升编程效率",
+  "fp": "283b1851c7",
+  "intro": "Agentic Awesome Skills 提供超过 3,925 个可重用的 AI 代理技能，帮助 Claude Code、Codex、Cursor 和 Gemini CLI 实现自动化编码和任务处理。",
+  "one_liner": "AI 代理技能库提升编码效率",
   "uses": [
    "自动化代码审查",
-   "提升开发效率",
-   "集成AI工具"
+   "数据库迁移规划",
+   "网站无障碍性审计"
   ],
   "who_needs_it": [
-   "开发者",
-   "AI爱好者",
-   "编程爱好者"
+   "AI 开发者",
+   "自动化工程师",
+   "程序员"
+  ]
+ },
+ "sirkirby/unifi-mcp": {
+  "category": "自托管",
+  "fp": "6c66cd4401",
+  "intro": "Unifi-MCP 是一个自托管的 Model Context Protocol (MCP) 服务器，将 UniFi 网络控制器转换为丰富的交互工具。",
+  "one_liner": "UniFi 网络控制中心",
+  "uses": [
+   "网络设备管理",
+   "家庭自动化",
+   "网络监控"
+  ],
+  "who_needs_it": [
+   "网络管理员",
+   "NAS 玩家",
+   "运维"
+  ]
+ },
+ "solidjs/solid": {
+  "category": "前端UI",
+  "fp": "2b303fab6d",
+  "intro": "Solid 是一个声明式的JavaScript库，用于构建用户界面。它通过编译模板到真实DOM节点并使用细粒度反应来更新它们，提供高效的UI开发体验。",
+  "one_liner": "高效灵活的JavaScript UI库",
+  "uses": [
+   "构建高性能Web应用",
+   "创建响应式用户界面",
+   "简化组件状态管理"
+  ],
+  "who_needs_it": [
+   "前端开发者",
+   "JavaScript",
+   "UI设计师"
+  ]
+ },
+ "spf13/cobra": {
+  "category": "命令行工具",
+  "fp": "1d80817e8b",
+  "intro": "Cobra 是一个用于创建强大现代命令行应用的库，提供子命令、标志和自动补全等功能。",
+  "one_liner": "Go 语言的现代命令行应用框架",
+  "uses": [
+   "开发 Go CLI 应用",
+   "创建命令行工具",
+   "生成命令行帮助文档"
+  ],
+  "who_needs_it": [
+   "Go 开发者",
+   "命令行工具开发者",
+   "全栈开发"
   ]
  },
  "stablyai/orca": {
@@ -2705,6 +3186,38 @@
    "求职者",
    "HR",
    "招聘经理"
+  ]
+ },
+ "supabase/supabase": {
+  "category": "自托管",
+  "fp": "c24aa16a80",
+  "intro": "Supabase 提供一个托管 Postgres 数据库的平台，帮助开发者快速构建 Web、移动和 AI 应用。",
+  "one_liner": "简化 Postgres 数据库应用开发",
+  "uses": [
+   "Web 应用开发",
+   "移动应用后端",
+   "AI 数据存储"
+  ],
+  "who_needs_it": [
+   "后端开发",
+   "移动开发者",
+   "AI 研究者"
+  ]
+ },
+ "sveltejs/svelte": {
+  "category": "前端UI",
+  "fp": "c1f37486c6",
+  "intro": "Svelte 是一种新的Web开发方式，它是一个编译器，将声明式组件转换为高效的JavaScript，以手术方式更新DOM。它简化了前端开发流程。",
+  "one_liner": "简化Web开发的编译器",
+  "uses": [
+   "构建现代Web应用",
+   "优化DOM操作性能",
+   "减少前端代码复杂性"
+  ],
+  "who_needs_it": [
+   "前端开发者",
+   "JavaScript",
+   "Web设计师"
   ]
  },
  "syncthing/syncthing": {
@@ -2863,6 +3376,21 @@
    "企业数据团队"
   ]
  },
+ "vercel-labs/skills": {
+  "category": "开发工具",
+  "fp": "618aa067db",
+  "intro": "skills CLI 用于 open agent 技能生态系统，发现可重用的代理指令，支持多种 AI 模型。",
+  "one_liner": "管理 AI 代理技能",
+  "uses": [
+   "添加和查找 AI 技能",
+   "运行和更新技能"
+  ],
+  "who_needs_it": [
+   "AI 开发者",
+   "开发者",
+   "数据科学家"
+  ]
+ },
  "vitejs/vite": {
   "category": "开发工具",
   "fp": "581b92b4c0",
@@ -2877,6 +3405,22 @@
    "前端开发者",
    "全栈开发者",
    "Web 开发者"
+  ]
+ },
+ "vllm-project/vllm": {
+  "category": "AI效率",
+  "fp": "833a9f89cd",
+  "intro": "vLLM 是一个快速、易用且内存高效的LLM推理和serving引擎，支持多种优化技术，适用于大规模语言模型部署。",
+  "one_liner": "高效LLM推理和 serving 引擎",
+  "uses": [
+   "LLM推理",
+   "模型服务",
+   "高效计算"
+  ],
+  "who_needs_it": [
+   "AI开发者",
+   "数据科学家",
+   "研究人员"
   ]
  },
  "vllm-project/vllm-ascend": {
@@ -2938,6 +3482,22 @@
    "内容创作者",
    "技术文档编写者",
    "教育工作者"
+  ]
+ },
+ "xuliang2024/lowb": {
+  "category": "其他",
+  "fp": "a487e997b8",
+  "intro": "lowb.cc 聚合 1400+ 卡网和 39000+ 商品报价，对比 ChatGPT、Claude 等的最低价和价格历史。",
+  "one_liner": "比较 AI 订阅和 API 价格",
+  "uses": [
+   "追踪 AI 账号价格",
+   "监控 API 中转站可用率",
+   "使用 AI Agent 采购"
+  ],
+  "who_needs_it": [
+   "AI 用户",
+   "开发者",
+   "企业采购"
   ]
  },
  "yetone/magpie": {
