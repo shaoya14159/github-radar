@@ -138,6 +138,22 @@
    "运维团队"
   ]
  },
+ "BerriAI/litellm": {
+  "category": "开发工具",
+  "fp": "2d82ef8f11",
+  "intro": "litellm 是一个高性能的 AI 网关，支持多种 LLM API，提供成本跟踪、安全防护、负载均衡和日志记录等功能。它使用 Rust 核心和 Python SDK，帮助开发者轻松集成和管理 AI 服务。",
+  "one_liner": "快速、轻量级 AI 网关",
+  "uses": [
+   "集成多个 LLM API",
+   "成本跟踪和安全防护",
+   "高效管理 AI 服务"
+  ],
+  "who_needs_it": [
+   "AI 开发者",
+   "后端开发",
+   "数据科学家"
+  ]
+ },
  "Christ9038/Ydisks-Xianyu-Helper": {
   "category": "命令行工具",
   "fp": "3b21b2944d",
@@ -260,6 +276,22 @@
    "AI 爱好者",
    "开发者",
    "研究人员"
+  ]
+ },
+ "Effect-TS/effect": {
+  "category": "开发工具",
+  "fp": "b0f1215758",
+  "intro": "Effect 是一个全面的生态系统，用于在 TypeScript 中构建可靠的生产级软件。它结合了丰富的标准库、强大的运行时和不断增长的应用程序框架，所有这些都围绕单一的、可组合的编程模型构建。从日常数据转换到分布式系统，Effect 为您提供处理每个规模复杂性的工具。",
+  "one_liner": "TypeScript 构建生产级应用",
+  "uses": [
+   "构建 HTTP API",
+   "开发命令行工具",
+   "创建用户界面"
+  ],
+  "who_needs_it": [
+   "TypeScript",
+   "后端开发",
+   "全栈开发者"
   ]
  },
  "FortoGraphy/prism-download-manager": {
@@ -777,6 +809,38 @@
    "技术负责人"
   ]
  },
+ "Thysrael/Horizon": {
+  "category": "AI效率",
+  "fp": "ec2d88a895",
+  "intro": "Horizon是一个AI驱动的新闻雷达，每天生成英文和中文简报。它聚合、过滤和去重信息，将值得阅读的内容带到你面前。",
+  "one_liner": "AI新闻雷达每日简报",
+  "uses": [
+   "每日新闻摘要",
+   "个性化内容推荐",
+   "社区讨论"
+  ],
+  "who_needs_it": [
+   "新闻爱好者",
+   "研究人员",
+   "普通用户"
+  ]
+ },
+ "Vincentwei1021/video-shotcraft": {
+  "category": "其他",
+  "fp": "e56dcc7436",
+  "intro": "video-shotcraft 是一个 AI 视频技能，适用于 Claude Code & Codex，使用 Remotion 生成电影般的、可编辑的产品推广。它提供 124 个拍摄配方卡片和 150 个运动预览，支持节拍同步、声音设计和 Motion Workbench，并支持 JianYing（CapCut CN）导出。",
+  "one_liner": "AI 视频技能，生成可编辑的产品推广",
+  "uses": [
+   "生成产品推广视频",
+   "编辑和定制视频内容",
+   "创建动态营销材料"
+  ],
+  "who_needs_it": [
+   "营销团队",
+   "内容创作者",
+   "设计师"
+  ]
+ },
  "Wangdev0/ebti": {
   "category": "数据处理",
   "fp": "f67b222de2",
@@ -802,6 +866,22 @@
   ],
   "who_needs_it": [
    "不习惯 Win11 的人"
+  ]
+ },
+ "ZSeven-W/op-studio": {
+  "category": "开发工具",
+  "fp": "6da2741a6f",
+  "intro": "OP Studio 是一款开源 AI 驱动编辑器，用于矢量设计、原型和可编辑 3D 场景。它支持多种语言和平台，方便用户进行设计和开发。",
+  "one_liner": "AI 驱动设计编辑器",
+  "uses": [
+   "设计 UI 原型",
+   "创建 3D 模型",
+   "自动化设计流程"
+  ],
+  "who_needs_it": [
+   "设计师",
+   "开发者",
+   "3D 爱好者"
   ]
  },
  "ZhuLinsen/daily_stock_analysis": {
@@ -973,6 +1053,38 @@
    "团队协作"
   ]
  },
+ "anthropics/sandbox-runtime": {
+  "category": "安全",
+  "fp": "369974ccc7",
+  "intro": "一个轻量级沙盒工具，用于在操作系统级别强制执行任意进程的文件系统和网络限制，无需容器。它使用原生操作系统沙盒原语和代理式网络过滤。",
+  "one_liner": "限制进程文件系统和网络访问",
+  "uses": [
+   "隔离AI代理",
+   "保护本地服务器",
+   "限制命令执行"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "安全研究员",
+   "运维"
+  ]
+ },
+ "anthropics/skills": {
+  "category": "开发工具",
+  "fp": "517a6cd8cb",
+  "intro": "anthropics/skills 是一个公共的 Claude 智能体技能库，提供一系列预构建的技能，帮助 Claude 在特定任务上提升性能。这些技能涵盖创意应用、技术任务和企业管理流程等多个领域。",
+  "one_liner": "Claude 智能体技能库",
+  "uses": [
+   "提升 Claude 性能",
+   "实现特定任务自动化",
+   "扩展 Claude 功能"
+  ],
+  "who_needs_it": [
+   "AI 研究者",
+   "开发者",
+   "企业用户"
+  ]
+ },
  "antirez/ds4": {
   "category": "开发工具",
   "fp": "18f8465e33",
@@ -1113,6 +1225,22 @@
    "系统管理员",
    "隐私关注者",
    "自由软件爱好者"
+  ]
+ },
+ "awslabs/aidlc-workflows": {
+  "category": "开发工具",
+  "fp": "d0d884bd8e",
+  "intro": "AI-Driven Life Cycle (AI-DLC) 是一个自适应工作流程转向规则，用于AI编码代理。它将AI编码助手转换为结构化、可验证的软件交付工作流程，支持多种平台和工具。",
+  "one_liner": "将AI编码助手转换为结构化工作流程",
+  "uses": [
+   "创建和管理AI编码工作流程",
+   "提高软件交付效率",
+   "支持多种AI工具和平台"
+  ],
+  "who_needs_it": [
+   "软件工程师",
+   "AI开发者",
+   "自动化工程师"
   ]
  },
  "beautifulrem/tdl-next": {
@@ -1424,6 +1552,21 @@
    "数据分析师"
   ]
  },
+ "dmtrKovalenko/fframes": {
+  "category": "开发工具",
+  "fp": "1dc492b776",
+  "intro": "fframes 是一个程序化视频渲染框架，专为 AI 代理设计，提供快速高效的视频渲染和实时预览。",
+  "one_liner": "高效视频渲染框架",
+  "uses": [
+   "AI 视频内容生成",
+   "快速迭代视频效果"
+  ],
+  "who_needs_it": [
+   "视频开发者",
+   "AI 研究者",
+   "创意设计师"
+  ]
+ },
  "earendil-works/pi": {
   "category": "AI效率",
   "fp": "c054e48f47",
@@ -1535,6 +1678,22 @@
    "系统架构师"
   ]
  },
+ "ethereum/go-ethereum": {
+  "category": "开发工具",
+  "fp": "a27df8c26e",
+  "intro": "Go Ethereum 是以太坊协议的 Go 语言实现，提供了一套完整的工具和库，用于开发以太坊相关的应用和智能合约。",
+  "one_liner": "以太坊协议 Go 实现",
+  "uses": [
+   "开发以太坊应用",
+   "运行智能合约",
+   "进行区块链开发"
+  ],
+  "who_needs_it": [
+   "区块链开发者",
+   "智能合约开发者",
+   "以太坊爱好者"
+  ]
+ },
  "eugenioenko/ttt": {
   "category": "开发工具",
   "fp": "7be8f19c27",
@@ -1583,6 +1742,22 @@
    "团队协作"
   ]
  },
+ "f/prompts.chat": {
+  "category": "AI效率",
+  "fp": "1a258030a1",
+  "intro": "prompts.chat 是一个开源的 AI 提示库，收集和分享社区中的优质提示，支持多种 AI 模型如 ChatGPT、Claude 和 Gemini。用户可以浏览、发现和收集提示，提高 AI 对话的效率和质量。",
+  "one_liner": "AI 模型提示库，提升对话效率",
+  "uses": [
+   "优化 AI 对话",
+   "收集社区提示",
+   "提升 AI 模型表现"
+  ],
+  "who_needs_it": [
+   "AI 爱好者",
+   "开发者",
+   "研究人员"
+  ]
+ },
  "fabio-rovai/open-ontologies": {
   "category": "数据处理",
   "fp": "21c7bb68ab",
@@ -1597,6 +1772,22 @@
    "数据科学家",
    "AI研究员",
    "企业数据管理"
+  ]
+ },
+ "farion1231/cc-switch": {
+  "category": "开发工具",
+  "fp": "773fb29c08",
+  "intro": "CC Switch 是一个跨平台的桌面 All-in-One 助手，用于 Claude Code、Codex、OpenCode、DeepSeek Harness 等。它允许您一键切换 API 提供商，并在一个地方管理 MCP、技能和提示，无需手动编辑 JSON/TOML/YAML 配置文件。",
+  "one_liner": "跨平台 AI 工具管理助手",
+  "uses": [
+   "管理多个 AI 模型",
+   "切换 API 提供商",
+   "配置和定制 AI 工具"
+  ],
+  "who_needs_it": [
+   "AI 爱好者",
+   "开发者",
+   "研究人员"
   ]
  },
  "fastrepl/anarlog": {
@@ -1770,6 +1961,22 @@
    "全栈开发者"
   ]
  },
+ "google-gemini/demolab": {
+  "category": "开发工具",
+  "fp": "e63242095d",
+  "intro": "Gemini DemoLab 是一个前端技能库，用于设计和构建出色的应用程序、网页界面和交互式演示。它提供了一系列创意和实验性技能，帮助开发者轻松实现复杂功能。",
+  "one_liner": "构建和复现 Gemini 模型演示",
+  "uses": [
+   "设计交互式演示",
+   "构建创意应用",
+   "开发网页界面"
+  ],
+  "who_needs_it": [
+   "前端开发",
+   "创意开发者",
+   "设计师"
+  ]
+ },
  "google-gemini/gemini-api-cli": {
   "category": "开发工具",
   "fp": "a4b4207eb9",
@@ -1894,17 +2101,19 @@
   ]
  },
  "guruswarupa/PearUI": {
-  "category": "其他",
-  "fp": "161cb8af82",
-  "intro": "在现有 Windows 上叠加 Mac 的顶部菜单栏、程序坞、搜索、控制中心，以及 Linux 的快捷键和窗口平铺。免费开源，可完全还原。",
-  "one_liner": "让 Windows 用起来像 Mac 和 Linux",
+  "category": "前端UI",
+  "fp": "3dfbd2be30",
+  "intro": "PearUI 是一个平静的、Mac风格的桌面环境，适用于Windows和Linux。它提供了一个精简的菜单栏、Dock、即时搜索、所有应用、控制中心、Stage Manager、Mission Control和插件，同时支持Linux的键盘快捷键和可定制性。",
+  "one_liner": "为Windows和Linux提供Mac风格的桌面",
   "uses": [
-   "换一套 Mac 风格桌面",
-   "用快捷键自动排列窗口"
+   "定制Windows和Linux桌面",
+   "提供Mac风格的用户界面",
+   "提高桌面使用效率"
   ],
   "who_needs_it": [
-   "Windows 用户",
-   "桌面美化"
+   "桌面用户",
+   "系统管理员",
+   "开发者"
   ]
  },
  "hacksider/Deep-Live-Cam": {
@@ -2047,6 +2256,21 @@
    "团队"
   ]
  },
+ "jazzenchen/agent-hud-open": {
+  "category": "开发工具",
+  "fp": "0daf231be8",
+  "intro": "Agent HUD 是一个用于 Claude Code、Codex 等 25 种编码代理的 HUD，提供实时监控和交互功能。",
+  "one_liner": "AI 代理工作台，实时监控",
+  "uses": [
+   "AI 代理任务管理",
+   "实时监控代理工作状态"
+  ],
+  "who_needs_it": [
+   "AI 开发者",
+   "程序员",
+   "数据科学家"
+  ]
+ },
  "jeecgboot/JeecgBoot": {
   "category": "开发工具",
   "fp": "8deace216c",
@@ -2095,6 +2319,21 @@
    "自动化测试"
   ]
  },
+ "karakeep-app/karakeep": {
+  "category": "开发工具",
+  "fp": "2f241ac53b",
+  "intro": "Karakeep 是一款可自托管的智能书签应用，支持链接、笔记和图片的收藏，具备 AI 自动标签和全文搜索功能。",
+  "one_liner": "智能书签管理，自动分类搜索",
+  "uses": [
+   "快速收藏网页和笔记",
+   "AI 自动分类和搜索"
+  ],
+  "who_needs_it": [
+   "内容创作者",
+   "研究人员",
+   "开发者"
+  ]
+ },
  "kedacore/keda": {
   "category": "运维部署",
   "fp": "1f7cc96828",
@@ -2124,6 +2363,22 @@
   "who_needs_it": [
    "后端开发",
    "安全专家",
+   "系统管理员"
+  ]
+ },
+ "khang99kl/ai-pentest": {
+  "category": "安全",
+  "fp": "f8ba9f3d06",
+  "intro": "AI渗透是一个面向授权资产的Web安全评估工具包，提供被动检查、SPA/JS AST端点枚举、参数fuzzing、OpenAPI测试、验证重放，并导出HTML/JSON/DOCX/SARIF/PDF报告。",
+  "one_liner": "提供Web安全评估工具包",
+  "uses": [
+   "进行Web安全评估",
+   "检测和修复安全漏洞",
+   "生成安全报告"
+  ],
+  "who_needs_it": [
+   "安全工程师",
+   "渗透测试员",
    "系统管理员"
   ]
  },
@@ -2157,6 +2412,22 @@
    "运维工程师",
    "DevOps 工程师",
    "系统管理员"
+  ]
+ },
+ "l0ng-ai/openidea": {
+  "category": "开发工具",
+  "fp": "1fd777dc68",
+  "intro": "OpenIDEA是一个用Rust重建的IDE，提供IntelliJ IDEA风格的关键映射、工具窗口和全局搜索功能。支持多种语言和平台。",
+  "one_liner": "Rust重写的IDE",
+  "uses": [
+   "跨平台代码编辑",
+   "集成调试工具",
+   "支持多种编程语言"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "程序员",
+   "开源贡献者"
   ]
  },
  "langgenius/dify": {
@@ -2265,6 +2536,22 @@
    "智能家居玩家"
   ]
  },
+ "melgarafael/DeskcommCRM": {
+  "category": "自托管",
+  "fp": "3a875d0e2c",
+  "intro": "DeskcommCRM 是一个开源的 AI 销售操作系统，自托管的 CRM，带有原生 AI 代理和 WhatsApp 集成。它是 Kommo、Octadesk 和 Intercom 的开放替代品，适用于任何通过聊天销售的业务。支持 MCP，多租户，符合 LGPD。",
+  "one_liner": "AI 销售系统，自托管 CRM，支持 WhatsApp",
+  "uses": [
+   "在您的服务器上运行 AI 销售系统",
+   "集成 WhatsApp 进行客户沟通",
+   "管理销售流程和客户数据"
+  ],
+  "who_needs_it": [
+   "销售团队",
+   "创业公司",
+   "需要自托管 CRM "
+  ]
+ },
  "meshery/meshery": {
   "category": "运维部署",
   "fp": "197e7f192a",
@@ -2313,6 +2600,22 @@
    "研究员"
   ]
  },
+ "microsoft/playwright": {
+  "category": "开发工具",
+  "fp": "0a1b30cfa6",
+  "intro": "Playwright 是一个用于 Web 测试和自动化的框架，支持 Chromium、Firefox 和 WebKit，提供统一的 API 进行端到端测试。",
+  "one_liner": "Web 自动化测试框架",
+  "uses": [
+   "自动化 Web 测试",
+   "编写端到端测试",
+   "集成到 CI/CD 流程"
+  ],
+  "who_needs_it": [
+   "测试工程师",
+   "开发者",
+   "自动化测试爱好者"
+  ]
+ },
  "mingzi206-gh/GemBridge": {
   "category": "AI效率",
   "fp": "e9af7223e1",
@@ -2329,18 +2632,18 @@
  },
  "mirabase/mirabase": {
   "category": "AI效率",
-  "fp": "b030156c3b",
-  "intro": "Mirabase 是一个开源的上下文系统，为 AI 代理提供精确的上下文。它将版本化文件、可搜索知识和长期记忆转换为每个任务的引用上下文包。",
-  "one_liner": "AI 代理精确上下文管理",
+  "fp": "16e51c901b",
+  "intro": "Mirabase 是一个开源的内存和上下文系统，用于AI代理。它将版本化文件、可搜索的知识和长期记忆编译成一个引用的、按token预算的上下文包，每个任务一个。支持 Claude Code、Codex、Cursor 和任何MCP客户端共享一个Space。",
+  "one_liner": "提升AI代理的上下文处理能力",
   "uses": [
-   "提升 AI 代理效率",
-   "管理项目上下文",
-   "优化 AI 代理性能"
+   "为AI代理提供更好的上下文",
+   "编译文件和记忆为上下文包",
+   "通过REST API或SDK访问"
   ],
   "who_needs_it": [
-   "AI 研究者",
+   "AI开发者",
    "数据科学家",
-   "机器学习工程师"
+   "研究人员"
   ]
  },
  "misakano7545/workbuddy2api-panel": {
@@ -2627,6 +2930,21 @@
    "插件开发者"
   ]
  },
+ "opengeos/RustGIS": {
+  "category": "开发工具",
+  "fp": "8e47603c2c",
+  "intro": "RustGIS 是一款快速、免费且开源的 GIS 工具，支持地图绘制、分析和数据共享，支持多平台运行。",
+  "one_liner": "纯 Rust 编写的开源 GIS 工具",
+  "uses": [
+   "地理数据分析和可视化",
+   "远程感应用户数据管理"
+  ],
+  "who_needs_it": [
+   "地理信息系统开发者",
+   "数据分析师",
+   "科研人员"
+  ]
+ },
  "openhackai/OpenHack": {
   "category": "安全",
   "fp": "3e9e0629b7",
@@ -2717,6 +3035,22 @@
    "想用AI代办的人"
   ]
  },
+ "pingdotgg/t3code": {
+  "category": "开发工具",
+  "fp": "fd92bf9485",
+  "intro": "T3 Code 是一个开源的控制平面，允许用户从任何设备（电脑或手机）控制 Claude Code、Codex 等编码智能体。它提供统一的界面，支持多种 AI 模型，并具备版本控制和远程访问功能。",
+  "one_liner": "跨设备控制 AI 编码智能体",
+  "uses": [
+   "跨设备控制智能体",
+   "管理多个 AI 模型",
+   "提高开发效率"
+  ],
+  "who_needs_it": [
+   "AI 开发者",
+   "前端开发",
+   "全栈开发者"
+  ]
+ },
  "podman-container-tools/podman": {
   "category": "命令行工具",
   "fp": "7d7c7a4dbf",
@@ -2763,6 +3097,22 @@
    "开发者",
    "测试工程师",
    "自动化"
+  ]
+ },
+ "pydantic/monty": {
+  "category": "开发工具",
+  "fp": "5f2ea883eb",
+  "intro": "一个用Rust编写的安全Python沙盒，用于运行AI生成的代码。它避免了基于容器的沙盒的延迟、复杂性和成本。",
+  "one_liner": "安全运行AI生成代码",
+  "uses": [
+   "运行AI代码",
+   "隔离测试环境",
+   "安全执行脚本"
+  ],
+  "who_needs_it": [
+   "AI开发者",
+   "研究人员",
+   "测试工程师"
   ]
  },
  "pydantic/pydantic": {
@@ -2972,6 +3322,21 @@
    "Mac 用户"
   ]
  },
+ "semaphoreui/semaphore": {
+  "category": "运维部署",
+  "fp": "0ab3d3d641",
+  "intro": "Semaphore UI 提供现代 UI 和强大 API，用于管理 Ansible、Terraform 等 DevOps 工具，简化部署流程。",
+  "one_liner": "现代 DevOps 工具 UI 界面",
+  "uses": [
+   "自动化部署任务",
+   "管理 DevOps 工具"
+  ],
+  "who_needs_it": [
+   "DevOps 工程师",
+   "系统管理员",
+   "运维团队"
+  ]
+ },
  "shadcn-ui/ui": {
   "category": "前端UI",
   "fp": "92cdc1aead",
@@ -3079,18 +3444,34 @@
  },
  "sickn33/agentic-awesome-skills": {
   "category": "AI效率",
-  "fp": "283b1851c7",
-  "intro": "Agentic Awesome Skills 提供超过 3,925 个可重用的 AI 代理技能，帮助 Claude Code、Codex、Cursor 和 Gemini CLI 实现自动化编码和任务处理。",
-  "one_liner": "AI 代理技能库提升编码效率",
+  "fp": "f16a9d9e62",
+  "intro": "Agentic Awesome Skills 是一个包含3,913+可重用AI代理技能的库，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、代理拥有的选择和计划预览功能。",
+  "one_liner": "为AI代理提供丰富的技能库",
   "uses": [
-   "自动化代码审查",
-   "数据库迁移规划",
-   "网站无障碍性审计"
+   "为AI代理安装和选择技能",
+   "通过CLI和插件管理技能",
+   "提高AI代理的工作效率"
   ],
   "who_needs_it": [
-   "AI 开发者",
+   "AI开发者",
    "自动化工程师",
-   "程序员"
+   "数据科学家"
+  ]
+ },
+ "siderolabs/talos": {
+  "category": "运维部署",
+  "fp": "ca540fc140",
+  "intro": "Talos Linux 是一个安全、不可变、极简的操作系统，适用于 Kubernetes、虚拟机和容器。它完全开源，生产就绪，并由 Sidero Labs 支持和开发。所有系统管理都通过 API 进行，没有 shell 或交互式控制台。",
+  "one_liner": "安全、不可变的 Kubernetes 操作系统",
+  "uses": [
+   "在 Kubernetes 上运行安全应用",
+   "管理容器和虚拟机",
+   "简化系统管理"
+  ],
+  "who_needs_it": [
+   "DevOps 工程师",
+   "Kubernetes",
+   "云原生开发者"
   ]
  },
  "sirkirby/unifi-mcp": {
@@ -3482,6 +3863,22 @@
    "内容创作者",
    "技术文档编写者",
    "教育工作者"
+  ]
+ },
+ "x119/OpenIHU": {
+  "category": "其他",
+  "fp": "4d2a575e02",
+  "intro": "OpenIHU是一个开源的非商业开发社区，为Volvo汽车的Sensus信息娱乐系统构建新应用。它旨在为旧系统提供替代应用和开发工具。",
+  "one_liner": "控制Volvo汽车",
+  "uses": [
+   "开发Sensus应用",
+   "替换旧应用",
+   "自定义汽车功能"
+  ],
+  "who_needs_it": [
+   "汽车开发者",
+   "开源爱好者",
+   "Volvo车主"
   ]
  },
  "xuliang2024/lowb": {
