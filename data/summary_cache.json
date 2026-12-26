@@ -1,4 +1,20 @@
 {
+ "0x0funky/agent-sprite-forge": {
+  "category": "开发工具",
+  "fp": "779be64d65",
+  "intro": "Agent Sprite Forge是Agent技能，可以将请求转换为2D游戏艺术，包括角色、动作、地图，甚至可以在浏览器中玩的游戏。支持Claude Code、Codex、Grok和Antigravity。",
+  "one_liner": "将请求转换为2D游戏艺术",
+  "uses": [
+   "生成游戏角色",
+   "创建游戏地图",
+   "开发浏览器游戏"
+  ],
+  "who_needs_it": [
+   "游戏开发者",
+   "AI爱好者",
+   "艺术家"
+  ]
+ },
  "0x4m4/hexstrike-ai": {
   "category": "安全",
   "fp": "ec8bf8d7b0",
@@ -310,6 +326,22 @@
    "寻求高效下载工具"
   ]
  },
+ "Gamer92000/echo-dot-assist": {
+  "category": "开发工具",
+  "fp": "7ac270bb05",
+  "intro": "echo-dot-assist可以将Amazon Echo Dot变成Home Assistant的本地语音卫星，保留Echo的麦克风处理和唤醒词引擎，用小型C守护进程替换Alexa，支持多房间音乐和蓝牙音箱，无需云服务。",
+  "one_liner": "将旧Echo Dot变成Home Assistant的本地语音卫星",
+  "uses": [
+   "本地语音控制Home Assistant",
+   "多房间音乐播放",
+   "蓝牙音箱代理"
+  ],
+  "who_needs_it": [
+   "智能家居爱好者",
+   "Home Assis",
+   "开发者"
+  ]
+ },
  "Graphify-Labs/graphify": {
   "category": "开发工具",
   "fp": "8e48530c1c",
@@ -571,6 +603,22 @@
    "仿真工程师"
   ]
  },
+ "NousResearch/hermes-agent": {
+  "category": "AI效率",
+  "fp": "6eb4d1ab3a",
+  "intro": "可自学习的AI代理，能从经验中创建技能，持续改进，支持多平台运行",
+  "one_liner": "自学习AI代理",
+  "uses": [
+   "自动化任务",
+   "持续学习",
+   "跨平台协作"
+  ],
+  "who_needs_it": [
+   "AI研究员",
+   "开发者",
+   "企业用户"
+  ]
+ },
  "OpenHands/OpenHands": {
   "category": "AI效率",
   "fp": "270caa459f",
@@ -807,6 +855,22 @@
   "who_needs_it": [
    "开发团队",
    "技术负责人"
+  ]
+ },
+ "TencentCloud/Octop": {
+  "category": "AI效率",
+  "fp": "428732ee42",
+  "intro": "Octop是一个自托管的多用户AI助手，支持多智能体架构，可以在本地环境中运行，提供隐私保护和高性能的AI服务。",
+  "one_liner": "自托管的多用户AI助手",
+  "uses": [
+   "团队协作",
+   "个人AI助手",
+   "多智能体管理"
+  ],
+  "who_needs_it": [
+   "团队用户",
+   "个人用户",
+   "企业用户"
   ]
  },
  "Thysrael/Horizon": {
@@ -1289,6 +1353,22 @@
    "运维团队"
   ]
  },
+ "bex-co/bex": {
+  "category": "自托管",
+  "fp": "73c849e2f1",
+  "intro": "bex 是开源的 Render 替代品，支持 AI。通过 Git 推送即可在自有基础设施上构建和部署应用；代理作为一等用户使用。",
+  "one_liner": "从 Git 自动部署应用",
+  "uses": [
+   "从 Git 自动部署应用",
+   "管理开发者和代理的权限",
+   "支持多种编程语言项目"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "运维",
+   "AI 爱好者"
+  ]
+ },
  "biomejs/biome": {
   "category": "开发工具",
   "fp": "0282cb7f74",
@@ -1321,6 +1401,22 @@
    "数字内容开发者"
   ]
  },
+ "bubugx/lumo": {
+  "category": "AI效率",
+  "fp": "93b6a9aa0a",
+  "intro": "Lumo是一个本地优先的AI工作台，支持Agent协作、插件扩展与私有部署，帮助用户在本地环境中高效管理和运行AI智能体。",
+  "one_liner": "本地优先的AI工作台，支持Agent协作",
+  "uses": [
+   "管理AI智能体项目",
+   "追踪AI工作进度",
+   "跨设备协作"
+  ],
+  "who_needs_it": [
+   "AI开发者",
+   "研究人员",
+   "企业用户"
+  ]
+ },
  "can1357/oh-my-pi": {
   "category": "开发工具",
   "fp": "f792059060",
@@ -1335,6 +1431,54 @@
    "程序员",
    "开发者",
    "技术团队"
+  ]
+ },
+ "ccch1mneyyy/dsh-Go": {
+  "category": "开发工具",
+  "fp": "96a58359e1",
+  "intro": "dsh-go是一个社区客户端，用于DeepSeek Harness和其他编码代理，支持Android、iOS、Windows、macOS和Linux。它允许用户在手机上原生聊天，并在同一界面中切换到Claude Code、Codex、Antigravity等代理。",
+  "one_liner": "在手机上运行AI代理，并遥控电脑",
+  "uses": [
+   "在手机上管理AI代理",
+   "远程控制电脑上的AI代理",
+   "多平台支持"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI爱好者",
+   "远程工作者"
+  ]
+ },
+ "ccch1mneyyy/dsh-TUI": {
+  "category": "开发工具",
+  "fp": "46553c2485",
+  "intro": "dsh-TUI是DSH官方推荐的高性能、低占用TUI插件，具有可爱的像素鲸鱼，支持流畅的鼠标交互，通过npm一键安装。它提供分割工作区、并排差异和代理团队等功能。",
+  "one_liner": "高性能低占用的DSH TUI插件，支持流畅鼠标交互",
+  "uses": [
+   "在终端中管理AI代理",
+   "查看并排差异",
+   "分割工作区"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI爱好者",
+   "远程工作者"
+  ]
+ },
+ "cheaper-inference/OmniRoute": {
+  "category": "AI效率",
+  "fp": "37b3ce725f",
+  "intro": "提供单一API访问541家AI提供商的免费模型，支持智能路由和缓存",
+  "one_liner": "聚合免费AI模型和API",
+  "uses": [
+   "访问免费AI模型",
+   "智能API路由",
+   "AI代理开发"
+  ],
+  "who_needs_it": [
+   "AI开发者",
+   "研究人员",
+   "初创团队"
   ]
  },
  "chen9965/shift": {
@@ -1803,6 +1947,22 @@
   "who_needs_it": [
    "常开会的人",
    "重视隐私"
+  ]
+ },
+ "future-agi/future-agi": {
+  "category": "AI效率",
+  "fp": "d3e85f6932",
+  "intro": "Future AGI是一个开源平台，用于评估、观察和改进LLM和AI智能体应用，支持自托管，采用Apache 2.0许可证。",
+  "one_liner": "AI智能体评估与改进平台",
+  "uses": [
+   "AI智能体评估",
+   "模拟用户交互",
+   "改进AI智能体"
+  ],
+  "who_needs_it": [
+   "AI开发者",
+   "研究人员",
+   "企业用户"
   ]
  },
  "garrytan/gstack": {
@@ -2568,6 +2728,22 @@
    "DevOps"
   ]
  },
+ "meta/astryx": {
+  "category": "开发工具",
+  "fp": "dd564b90fb",
+  "intro": "Meta开发的开源设计系统，支持React和StyleX，适合人和AI协作开发",
+  "one_liner": "可定制开源设计系统",
+  "uses": [
+   "构建Web应用",
+   "设计系统组件",
+   "AI辅助开发"
+  ],
+  "who_needs_it": [
+   "前端开发",
+   "UI设计师",
+   "产品团队"
+  ]
+ },
  "micro-editor/micro": {
   "category": "命令行工具",
   "fp": "c10408d4b1",
@@ -3051,6 +3227,22 @@
    "全栈开发者"
   ]
  },
+ "pingdotgg/t3os": {
+  "category": "自托管",
+  "fp": "78d6665d9e",
+  "intro": "t3os 是一个为 AI 代理设计的头less 操作系统，基于 Ubuntu 26.04。它专为代理优化，解决权限和资源问题。",
+  "one_liner": "为代理设计的操作系统",
+  "uses": [
+   "运行 AI 代理",
+   "优化资源使用",
+   "支持多种编程语言"
+  ],
+  "who_needs_it": [
+   "AI 爱好者",
+   "开发者",
+   "研究人员"
+  ]
+ },
  "podman-container-tools/podman": {
   "category": "命令行工具",
   "fp": "7d7c7a4dbf",
@@ -3176,6 +3368,22 @@
   "who_needs_it": [
    "AI开发者",
    "研究人员",
+   "企业用户"
+  ]
+ },
+ "rmyndharis/OpenWA": {
+  "category": "开发工具",
+  "fp": "f341c20be8",
+  "intro": "OpenWA是一个免费、开源、自托管的WhatsApp API网关，提供稳定的WhatsApp消息发送服务，支持REST API、webhooks和MCP服务器。",
+  "one_liner": "自托管的WhatsApp API网关",
+  "uses": [
+   "WhatsApp消息发送",
+   "AI智能体集成",
+   "自动化消息处理"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "自动化用户",
    "企业用户"
   ]
  },
@@ -3335,6 +3543,22 @@
    "DevOps 工程师",
    "系统管理员",
    "运维团队"
+  ]
+ },
+ "sergebulaev/linkedin-skills": {
+  "category": "AI效率",
+  "fp": "a184b5e0fd",
+  "intro": "用Claude技能自动写LinkedIn帖子、评论，无需编码，支持多平台内容创作",
+  "one_liner": "自动生成LinkedIn内容",
+  "uses": [
+   "自动写LinkedIn帖子",
+   "生成吸引关注的评论",
+   "跨平台内容营销"
+  ],
+  "who_needs_it": [
+   "市场营销",
+   "社交媒体运营",
+   "内容创作者"
   ]
  },
  "shadcn-ui/ui": {
@@ -3664,6 +3888,54 @@
    "AI 代理用户"
   ]
  },
+ "thesysdev/openui": {
+  "category": "开发工具",
+  "fp": "55404b3ba6",
+  "intro": "OpenUI是一个全栈、框架无关的生成式UI框架，围绕紧凑的流式语言构建。它支持React、Vue、Svelte、Angular、SwiftUI和Jetpack Compose等框架，并提供与Slack、Microsoft Teams等平台的集成。",
+  "one_liner": "生成式UI的开源标准",
+  "uses": [
+   "创建生成式UI应用",
+   "跨平台支持",
+   "流式UI生成"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "UI设计师",
+   "AI爱好者"
+  ]
+ },
+ "thisnick/agent-wechat": {
+  "category": "开发工具",
+  "fp": "782891e3f4",
+  "intro": "Agent WeChat是一个开源的微信客户端替代品，支持桌面端、命令行、HTTP API与AI智能体，无需运行官方微信即可使用。",
+  "one_liner": "开源微信客户端，支持AI智能体",
+  "uses": [
+   "桌面端微信使用",
+   "命令行操作微信",
+   "AI智能体集成微信"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "自动化用户",
+   "AI研究者"
+  ]
+ },
+ "thom-heinrich/piratecontextprotocol": {
+  "category": "其他",
+  "fp": "99999122ac",
+  "intro": "Pirate Context Protocol (PCP) 是一个开放协议，允许 AI 代理通过普通 HTTPS 链接使用应用程序。你决定每个链接允许代理读取或更改的内容。",
+  "one_liner": "用链接连接 LLM",
+  "uses": [
+   "连接 LLM 到控制的应用",
+   "无需插件或 SDK",
+   "通过链接授权代理"
+  ],
+  "who_needs_it": [
+   "AI 研究者",
+   "开发者",
+   "数据科学家"
+  ]
+ },
  "tianma-if/edgeever": {
   "category": "其他",
   "fp": "f7acb1f0df",
@@ -3940,6 +4212,22 @@
    "收藏党"
   ]
  },
+ "zalify/offdesk": {
+  "category": "其他",
+  "fp": "393e271bde",
+  "intro": "Offdesk 允许你在自己的计算机上运行 AI 代理，支持 Claude Code、Codex 和 Antigravity。",
+  "one_liner": "在自有计算机上运行 AI 代理",
+  "uses": [
+   "本地运行 AI 代理",
+   "支持多种 AI 模型",
+   "自托管解决方案"
+  ],
+  "who_needs_it": [
+   "AI 爱好者",
+   "开发者",
+   "研究人员"
+  ]
+ },
  "zeroclaw-labs/zeroclaw": {
   "category": "AI效率",
   "fp": "f33ad9d5dd",
@@ -3954,6 +4242,22 @@
    "AI爱好者",
    "开发者",
    "研究人员"
+  ]
+ },
+ "zerodha/kite-cli": {
+  "category": "命令行工具",
+  "fp": "c363fed807",
+  "intro": "Kite CLI 是 Zerodha Kite 的官方命令行界面和终端 UI，用于监控市场数据、分析图表、管理投资组合和下单。",
+  "one_liner": "Zerodha Kite 的命令行界面",
+  "uses": [
+   "监控实时市场数据",
+   "管理投资组合",
+   "从终端下单"
+  ],
+  "who_needs_it": [
+   "交易者",
+   "开发者",
+   "金融专业人士"
   ]
  },
  "zzet/gortex": {
