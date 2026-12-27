@@ -60,6 +60,22 @@
    "本地AI爱好者"
   ]
  },
+ "89luca89/distrobox": {
+  "category": "命令行工具",
+  "fp": "dda0be69b5",
+  "intro": "Distrobox 允许你在终端内使用任何 Linux 发行版，支持软件的向后和向前兼容性，让你自由选择最舒适的发行版。",
+  "one_liner": "在终端中使用任何 Linux 发行版",
+  "uses": [
+   "在终端中运行特定 Linux 发行版",
+   "测试不同 Linux 环境下的软件",
+   "创建隔离的开发环境"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "系统管理员",
+   "Linux 爱好者"
+  ]
+ },
  "Aenvo/MuseLink": {
   "category": "AI效率",
   "fp": "d729315c56",
@@ -184,6 +200,22 @@
    "电商卖家",
    "闲鱼用户",
    "自动化爱好者"
+  ]
+ },
+ "ClickHouse/ClickHouse": {
+  "category": "数据处理",
+  "fp": "582464bfa3",
+  "intro": "ClickHouse是一个高性能的列式数据库管理系统，用于快速处理和分析大规模数据集。",
+  "one_liner": "实时分析大数据",
+  "uses": [
+   "实时数据分析",
+   "大数据处理",
+   "数据报告生成"
+  ],
+  "who_needs_it": [
+   "数据分析师",
+   "大数据工程师",
+   "运维"
   ]
  },
  "CloakHQ/CloakBrowser": {
@@ -509,6 +541,22 @@
    "开发者"
   ]
  },
+ "KrisWuli006/k-graph-saas": {
+  "category": "自托管",
+  "fp": "979ac55367",
+  "intro": "K-Graph SaaS 是一个自托管的、多租户的知识图谱 SaaS 系统，从 PDF、Word 和网页中抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。",
+  "one_liner": "构建企业知识图谱和问答系统",
+  "uses": [
+   "企业知识管理",
+   "文档问答系统",
+   "知识图谱可视化"
+  ],
+  "who_needs_it": [
+   "企业用户",
+   "数据分析师",
+   "IT 专业人员"
+  ]
+ },
  "Leonxlnx/cinetic": {
   "category": "AI效率",
   "fp": "034a0e88e0",
@@ -538,6 +586,22 @@
    "远程工作者",
    "系统管理员",
    "运维工程师"
+  ]
+ },
+ "LodyAI/Lody": {
+  "category": "开发工具",
+  "fp": "f0f9781b64",
+  "intro": "Lody 是一个开源的工作区，用于在桌面和移动设备上与 Claude Code、Codex、Antigravity 和 ACP 编码代理协同工作。它支持并行 Git 工作树、本地优先同步和团队会话共享。",
+  "one_liner": "团队协作的编码代理工作区",
+  "uses": [
+   "与团队共享代理对话",
+   "连接已有的代理和机器",
+   "从任何表面分发工作"
+  ],
+  "who_needs_it": [
+   "团队开发",
+   "协作开发",
+   "编码代理用户"
   ]
  },
  "MengTo/Skills": {
@@ -778,6 +842,22 @@
    "开发者"
   ]
  },
+ "RxinnotRstar/Rxinns-video-museum": {
+  "category": "其他",
+  "fp": "f8b832951f",
+  "intro": "Rxinns 的视频博物馆收录互联网上的梗视频，如东北往事、岛市老八等，因各种原因难以在互联网上轻易见到。",
+  "one_liner": "收集网络梗视频",
+  "uses": [
+   "回顾网络文化",
+   "收集梗视频",
+   "纪念经典"
+  ],
+  "who_needs_it": [
+   "网络文化爱好者",
+   "视频收藏者",
+   "历史记录者"
+  ]
+ },
  "Significant-Gravitas/AutoGPT": {
   "category": "AI效率",
   "fp": "d55b639ef1",
@@ -996,6 +1076,22 @@
    "全栈开发者"
   ]
  },
+ "agegr/pi-web": {
+  "category": "开发工具",
+  "fp": "0a2c8b43bd",
+  "intro": "Pi Web 是 pi 编码代理的本地浏览器 UI，支持浏览、恢复对话，运行代理回合，配置模型和资源，并检查项目文件。",
+  "one_liner": "pi 编码代理的 Web UI",
+  "uses": [
+   "代码辅助",
+   "项目管理",
+   "团队协作"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "研究人员",
+   "团队协作"
+  ]
+ },
  "agnogad/ohmyrust": {
   "category": "开发工具",
   "fp": "41893ad8a2",
@@ -1023,6 +1119,22 @@
    "开发者",
    "团队管理",
    "质量保证"
+  ]
+ },
+ "alphaXiv/OpenResearch": {
+  "category": "AI效率",
+  "fp": "6ffb9b5ad4",
+  "intro": "OpenResearch 是一个本地优先的研究代理 harness 和工作区。它可以帮助你加速研究工作，如文献综述、假设发展、实验运行和研究成果生成。",
+  "one_liner": "让编码代理成为研究代理",
+  "uses": [
+   "运行研究代理进行文献综述",
+   "开发假设并运行实验",
+   "生成研究工件"
+  ],
+  "who_needs_it": [
+   "研究人员",
+   "开发者",
+   "科学家"
   ]
  },
  "angular/angular": {
@@ -1115,6 +1227,22 @@
    "开发者",
    "程序员",
    "团队协作"
+  ]
+ },
+ "anthropics/claude-code-action": {
+  "category": "AI效率",
+  "fp": "da39a3ee5e",
+  "intro": "Claude Code Action 是一个 GitHub 动作，用于回答问题和实现代码更改，支持多种认证方法，与 GitHub PR 和问题集成。",
+  "one_liner": "GitHub 代码助手",
+  "uses": [
+   "代码审查",
+   "实现功能",
+   "自动化任务"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "运维",
+   "测试"
   ]
  },
  "anthropics/sandbox-runtime": {
@@ -2214,6 +2342,22 @@
    "AI研究"
   ]
  },
+ "google/or-tools": {
+  "category": "开发工具",
+  "fp": "b4f8ff36e3",
+  "intro": "OR-Tools 是 Google 的优化工具套件，用于解决组合优化问题，包含约束编程、线性规划等工具，支持 C++、Python、C# 和 Java。",
+  "one_liner": "解决组合优化问题",
+  "uses": [
+   "优化生产计划",
+   "解决路径问题",
+   "资源分配"
+  ],
+  "who_needs_it": [
+   "数据科学家",
+   "算法工程师",
+   "研究人员"
+  ]
+ },
  "google/skills": {
   "category": "AI效率",
   "fp": "c60bde9a4a",
@@ -2667,6 +2811,22 @@
    "开发者"
   ]
  },
+ "margbug01/OpenBar": {
+  "category": "前端UI",
+  "fp": "76115843cd",
+  "intro": "OpenBar 是一个开源的桌面图表工具，适用于 Windows、macOS 和 Linux。它支持加密、CME 期货、外汇和股票，以及 Pine Script v5/v6、价格警报和条形重放功能。",
+  "one_liner": "开源的 TradingView 替代品",
+  "uses": [
+   "加密图表分析",
+   "期货和外汇交易",
+   "股票市场监控"
+  ],
+  "who_needs_it": [
+   "交易者",
+   "投资者",
+   "金融分析师"
+  ]
+ },
  "mattpocock/skills": {
   "category": "开发工具",
   "fp": "be3c361f31",
@@ -2774,6 +2934,22 @@
    "AI 开发者",
    "安全专家",
    "研究员"
+  ]
+ },
+ "microsoft/graphrag": {
+  "category": "AI效率",
+  "fp": "6396784fb9",
+  "intro": "GraphRAG 是一个模块化的基于图的检索增强生成 (RAG) 系统。它使用图来形成有针对性的上下文，以进行问答。",
+  "one_liner": "基于图的检索增强生成系统",
+  "uses": [
+   "从非结构化文本中提取数据",
+   "增强 LLM 的推理能力",
+   "处理私有数据"
+  ],
+  "who_needs_it": [
+   "数据科学家",
+   "AI 研究者",
+   "开发者"
   ]
  },
  "microsoft/playwright": {
@@ -3106,6 +3282,22 @@
    "插件开发者"
   ]
  },
+ "opendatalab/MinerU": {
+  "category": "数据处理",
+  "fp": "e7595528b2",
+  "intro": "MinerU 将 PDF 和 Office 文档转换为 AI 准备的 Markdown/JSON，支持 OCR 和文档图像处理，提取文本、表格、公式和图形。",
+  "one_liner": "文档解析工具",
+  "uses": [
+   "文档解析",
+   "AI 数据准备",
+   "OCR 处理"
+  ],
+  "who_needs_it": [
+   "数据分析师",
+   "AI 研究者",
+   "文档处理"
+  ]
+ },
  "opengeos/RustGIS": {
   "category": "开发工具",
   "fp": "8e47603c2c",
@@ -3275,6 +3467,22 @@
    "开发者"
   ]
  },
+ "promptfoo/promptfoo": {
+  "category": "AI效率",
+  "fp": "0512ee2c47",
+  "intro": "Promptfoo 是一个用于测试、评估和红队演练 LLM 应用的 CLI 和库。它支持 GPT、Claude、Gemini、DeepSeek 等多种模型，并提供命令行和 CI/CD 集成。",
+  "one_liner": "测试和评估 LLM 应用",
+  "uses": [
+   "LLM 应用测试",
+   "红队演练",
+   "模型性能评估"
+  ],
+  "who_needs_it": [
+   "AI 研究者",
+   "开发者",
+   "安全专家"
+  ]
+ },
  "puppeteer/puppeteer": {
   "category": "开发工具",
   "fp": "16f95c7278",
@@ -3371,6 +3579,38 @@
    "企业用户"
   ]
  },
+ "qybaihe/skyphone": {
+  "category": "AI效率",
+  "fp": "d586e1b9fb",
+  "intro": "Skyphone 是一个单二进制 Rust CLI 工具，通过 WebRTC 将你的 Android 手机屏幕流到 ChatGPT 的 Skydive 实时计算机使用引擎，并实时执行语音或文本命令。",
+  "one_liner": "通过语音控制 Android 手机",
+  "uses": [
+   "远程控制 Android 手机",
+   "与 ChatGPT 交互控制手机",
+   "通过语音命令操作手机"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI 爱好者",
+   "远程工作者"
+  ]
+ },
+ "reactive-resume/reactive-resume": {
+  "category": "开发工具",
+  "fp": "9213cb2411",
+  "intro": "Reactive Resume 是一个免费的开源简历构建器，用于撰写简历和求职信，检查工作，并跟踪求职申请。它完全安全、可定制、便携，并且永远免费。",
+  "one_liner": "隐私保护的个人简历构建器",
+  "uses": [
+   "创建和下载简历",
+   "与团队共享简历",
+   "自托管应用程序"
+  ],
+  "who_needs_it": [
+   "求职者",
+   "开发者",
+   "HR"
+  ]
+ },
  "rmyndharis/OpenWA": {
   "category": "开发工具",
   "fp": "f341c20be8",
@@ -3385,6 +3625,22 @@
    "开发者",
    "自动化用户",
    "企业用户"
+  ]
+ },
+ "rohitg00/ai-engineering-from-scratch": {
+  "category": "学习资源",
+  "fp": "0312389059",
+  "intro": "一个免费的开源课程，教你如何实现、测试和部署AI模型。适合初学者和进阶者。",
+  "one_liner": "从零开始学习AI工程",
+  "uses": [
+   "学习AI基础",
+   "实践模型开发",
+   "理解AI工具原理"
+  ],
+  "who_needs_it": [
+   "AI爱好者",
+   "学生",
+   "开发者"
   ]
  },
  "rust-lang/rust": {
@@ -3998,6 +4254,22 @@
    "研究者"
   ]
  },
+ "tt-a1i/archify": {
+  "category": "开发工具",
+  "fp": "55edeb4019",
+  "intro": "Archify可以将任何想法、计划或代码库转换为交互式图表，支持多种图表类型和AI代理技能。",
+  "one_liner": "将代码库转换为交互式图表",
+  "uses": [
+   "代码分析",
+   "架构可视化",
+   "项目规划"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "架构师",
+   "项目经理"
+  ]
+ },
  "twbs/bootstrap": {
   "category": "前端UI",
   "fp": "5c15b3a33b",
@@ -4027,6 +4299,22 @@
   "who_needs_it": [
    "数据工程师",
    "企业数据团队"
+  ]
+ },
+ "unslothai/unsloth": {
+  "category": "AI效率",
+  "fp": "9ff07f3467",
+  "intro": "Unsloth是一个桌面应用，支持在本地运行和训练多种大型语言模型和扩散模型。",
+  "one_liner": "本地运行和训练大型语言模型",
+  "uses": [
+   "本地模型训练",
+   "运行LLM",
+   "生成图像"
+  ],
+  "who_needs_it": [
+   "AI研究员",
+   "开发者",
+   "数据科学家"
   ]
  },
  "vercel-labs/skills": {
@@ -4210,6 +4498,22 @@
   "who_needs_it": [
    "普通用户",
    "收藏党"
+  ]
+ },
+ "yushui2022/Moltskin-Browser": {
+  "category": "前端UI",
+  "fp": "e52111866a",
+  "intro": "Moltskin 是一个基于修补 Chromium 的开源反检测指纹浏览器，提供隔离的配置文件、代理和本地运行时，适用于 AI 代理（Claude、GPT/Codex、Antigravity 和 MCP）。",
+  "one_liner": "开源反检测指纹浏览器",
+  "uses": [
+   "多账户浏览",
+   "AI 代理使用",
+   "反检测浏览"
+  ],
+  "who_needs_it": [
+   "AI 爱好者",
+   "开发者",
+   "隐私关注者"
   ]
  },
  "zalify/offdesk": {
