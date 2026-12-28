@@ -281,6 +281,22 @@
    "设计师"
   ]
  },
+ "DenisSergeevitch/ex-ussr-kinship-research": {
+  "category": "AI效率",
+  "fp": "e1d01c5f7e",
+  "intro": "这是一项 AI 技能，用于研究苏联时期的家族历史，通过分析教堂、民事、军事、驱逐和镇压记录，帮助用户追溯家族关系。",
+  "one_liner": "AI 帮助追溯苏联时期家族历史",
+  "uses": [
+   "查找家族成员信息",
+   "分析历史记录",
+   "生成家族树报告"
+  ],
+  "who_needs_it": [
+   "家族历史研究者",
+   "基因alogist",
+   "历史学者"
+  ]
+ },
  "DietrichGebert/ponytail": {
   "category": "AI效率",
   "fp": "0a977cb7f3",
@@ -417,6 +433,22 @@
   "who_needs_it": [
    "测试人员",
    "好奇尝鲜"
+  ]
+ },
+ "HeyPuter/everything": {
+  "category": "开发工具",
+  "fp": "202e4e60bc",
+  "intro": "Everything Project 旨在从零开始重建和开源世界软件，提供免费的开源替代品，如Office、Slack、Photoshop等。",
+  "one_liner": "开源软件替代品",
+  "uses": [
+   "开源办公软件",
+   "替代商业软件",
+   "自由软件开发"
+  ],
+  "who_needs_it": [
+   "开源爱好者",
+   "开发者",
+   "企业IT"
   ]
  },
  "HiveForensics-AI/knolo-core": {
@@ -667,6 +699,22 @@
    "仿真工程师"
   ]
  },
+ "NVIDIA/warp": {
+  "category": "开发工具",
+  "fp": "f16f0de475",
+  "intro": "Warp 是一个Python框架，用于GPU加速的模拟、机器学习和机器人技术，支持JIT编译和微分编程。",
+  "one_liner": "GPU加速模拟和机器学习",
+  "uses": [
+   "物理模拟",
+   "机器人开发",
+   "机器学习加速"
+  ],
+  "who_needs_it": [
+   "GPU加速开发者",
+   "机器学习工程师",
+   "机器人研究者"
+  ]
+ },
  "NousResearch/hermes-agent": {
   "category": "AI效率",
   "fp": "6eb4d1ab3a",
@@ -906,6 +954,22 @@
    "开发者"
   ]
  },
+ "TargetZero1/paperbat": {
+  "category": "文档转换",
+  "fp": "29d54609f6",
+  "intro": "Paperbat 是一个免费的离线 PDF 编辑器，使用纯 Rust 编写。它提供了丰富的 PDF 编辑功能，包括文本编辑、图像处理、文档导出等，无需依赖 Adobe Acrobat。",
+  "one_liner": "纯 Rust 编写的离线 PDF 编辑器",
+  "uses": [
+   "离线编辑 PDF 文件",
+   "导出 Word 和 Markdown 文档",
+   "PDF 文件安全处理"
+  ],
+  "who_needs_it": [
+   "文档编辑者",
+   "开发者",
+   "办公人员"
+  ]
+ },
  "TauricResearch/TradingAgents": {
   "category": "AI效率",
   "fp": "58cddc38c4",
@@ -955,18 +1019,18 @@
  },
  "Thysrael/Horizon": {
   "category": "AI效率",
-  "fp": "ec2d88a895",
-  "intro": "Horizon是一个AI驱动的新闻雷达，每天生成英文和中文简报。它聚合、过滤和去重信息，将值得阅读的内容带到你面前。",
-  "one_liner": "AI新闻雷达每日简报",
+  "fp": "18a080c031",
+  "intro": "Horizon 是一个AI驱动的新闻雷达，它能帮你收集、过滤和去重信息，只推送值得关注的新闻，并提供上下文和社区讨论。",
+  "one_liner": "AI新闻雷达，过滤信息噪音",
   "uses": [
-   "每日新闻摘要",
-   "个性化内容推荐",
-   "社区讨论"
+   "获取每日新闻简报",
+   "个性化新闻推荐",
+   "跨语言新闻阅读"
   ],
   "who_needs_it": [
    "新闻爱好者",
-   "研究人员",
-   "普通用户"
+   "AI研究者",
+   "信息过载者"
   ]
  },
  "Vincentwei1021/video-shotcraft": {
@@ -1153,6 +1217,22 @@
    "Web 应用开发者"
   ]
  },
+ "anhao/ai-pose-gallery-zh": {
+  "category": "AI效率",
+  "fp": "a1d3862feb",
+  "intro": "这是一个开源的 AI 角色参考工作台和 ComfyUI 插件，提供原创角色卡、姿势库、服装库和人像库，支持中文、英文和泰语界面。",
+  "one_liner": "AI 角色参考与合成工作台",
+  "uses": [
+   "角色设计",
+   "AI 绘画参考",
+   "创作台使用"
+  ],
+  "who_needs_it": [
+   "艺术家",
+   "设计师",
+   "AI 绘画爱好者"
+  ]
+ },
  "ankurmans/caldrin-search-oss": {
   "category": "数据处理",
   "fp": "b14900cdc9",
@@ -1211,6 +1291,22 @@
    "UI开发者",
    "Rust开发者",
    "跨平台应用开发者"
+  ]
+ },
+ "ant-design/ant-design": {
+  "category": "前端UI",
+  "fp": "14d0aa1dde",
+  "intro": "Ant Design 是一个企业级的 UI 设计语言和 React UI 库，用于构建现代化、美观的用户界面。它提供了一套丰富的组件和工具，帮助开发者快速创建高质量的前端应用。",
+  "one_liner": "提供企业级 UI 设计语言和 React UI 库",
+  "uses": [
+   "构建企业级应用",
+   "设计响应式网页",
+   "开发移动应用界面"
+  ],
+  "who_needs_it": [
+   "前端开发",
+   "UI 设计师",
+   "全栈开发者"
   ]
  },
  "anthropics/claude-code": {
@@ -1479,6 +1575,22 @@
    "安全研究员",
    "开发者",
    "运维团队"
+  ]
+ },
+ "bex-co/beancount-io": {
+  "category": "数据处理",
+  "fp": "ba78ac5617",
+  "intro": "Beancount.io 是一个使用纯文本进行双录记账的工具，提供美观的报告、手机应用、终端 CLI，以及支持 AI 代理进行记账。",
+  "one_liner": "使用纯文本进行双录记账",
+  "uses": [
+   "个人财务管理",
+   "生成财务报告",
+   "使用 AI 代理记账"
+  ],
+  "who_needs_it": [
+   "财务人员",
+   "个人用户",
+   "开发者"
   ]
  },
  "bex-co/bex": {
@@ -2062,6 +2174,22 @@
    "研究人员"
   ]
  },
+ "fastapi/fastapi": {
+  "category": "开发工具",
+  "fp": "4e8c2b8301",
+  "intro": "FastAPI 是一个现代、高性能的 Python Web 框架，用于构建 API。它基于标准 Python 类型提示，提供快速开发、减少错误、易于学习和使用的特点，适合生产环境。",
+  "one_liner": "高性能的 Python Web 框架",
+  "uses": [
+   "构建高性能 API",
+   "开发 Web 应用",
+   "快速原型设计"
+  ],
+  "who_needs_it": [
+   "Python 开发者",
+   "API 设计者",
+   "全栈开发者"
+  ]
+ },
  "fastrepl/anarlog": {
   "category": "AI效率",
   "fp": "61482e9f2c",
@@ -2075,6 +2203,22 @@
   "who_needs_it": [
    "常开会的人",
    "重视隐私"
+  ]
+ },
+ "flectar/mail": {
+  "category": "命令行工具",
+  "fp": "c4552fbf3a",
+  "intro": "Flectar Mail 是一个专为速度设计的邮件客户端，提供原生性能、即时启动和极低的内存占用。它支持邮件、日历和联系人管理，是一个轻量级的邮件解决方案。",
+  "one_liner": "快速高效的邮件客户端",
+  "uses": [
+   "快速查看和管理邮件",
+   "高效处理日历和联系人",
+   "跨平台使用"
+  ],
+  "who_needs_it": [
+   "邮件用户",
+   "开发者",
+   "办公人员"
   ]
  },
  "future-agi/future-agi": {
@@ -2169,6 +2313,22 @@
   "who_needs_it": [
    "自媒体",
    "运营人员"
+  ]
+ },
+ "gin-gonic/gin": {
+  "category": "开发工具",
+  "fp": "61965566fd",
+  "intro": "Gin 是一个用 Go 语言编写的高性能 HTTP web 框架，提供类似 Martini 的 API，但性能显著提升。它适用于构建 REST API、Web 应用和微服务，特别适合需要高并发处理的场景。",
+  "one_liner": "高性能的 Go 语言 HTTP web 框架",
+  "uses": [
+   "构建 REST API",
+   "开发微服务",
+   "创建高性能 Web 应用"
+  ],
+  "who_needs_it": [
+   "后端开发",
+   "Go 语言开发者",
+   "系统架构师"
   ]
  },
  "go-gitea/gitea": {
@@ -2452,6 +2612,22 @@
    "研究人员"
   ]
  },
+ "heygen-com/hyperframes": {
+  "category": "AI效率",
+  "fp": "d21a214c45",
+  "intro": "HyperFrames 是一个开源的 AI 视频编辑器，允许用户通过描述或上传素材来创建、编辑和重新制作视频。它支持 HTML 编写和视频渲染，特别适合 AI 编程代理使用。",
+  "one_liner": "AI 视频编辑器，轻松创建和编辑视频",
+  "uses": [
+   "创建和编辑视频",
+   "通过 HTML 描述视频内容",
+   "与 AI 编程代理协同工作"
+  ],
+  "who_needs_it": [
+   "视频编辑者",
+   "AI 爱好者",
+   "内容创作者"
+  ]
+ },
  "hi-harness/hi-harness": {
   "category": "AI效率",
   "fp": "aecbdf6cff",
@@ -2482,6 +2658,22 @@
    "后端开发",
    "API 开发者",
    "测试工程师"
+  ]
+ },
+ "huggingface/funes": {
+  "category": "AI效率",
+  "fp": "7cf6597012",
+  "intro": "funes 为 AI 编程代理提供持久、可搜索的记忆存储，帮助代理回忆过去的决策、推理和发现，从而提高工作效率。",
+  "one_liner": "AI 代理的持久记忆存储",
+  "uses": [
+   "跨代理共享记忆",
+   "发布记忆到 Hugging Face Hub",
+   "增强 AI 代理的决策能力"
+  ],
+  "who_needs_it": [
+   "AI 爱好者",
+   "开发者",
+   "研究人员"
   ]
  },
  "huggingface/transformers": {
@@ -2607,6 +2799,22 @@
    "IT 专业人员"
   ]
  },
+ "junegunn/fzf": {
+  "category": "命令行工具",
+  "fp": "c66353ca6b",
+  "intro": "fzf 是一个通用的命令行模糊查找工具和交互式终端工具包，可以用于选择文件、浏览命令历史、预览数据等。",
+  "one_liner": "命令行模糊查找工具",
+  "uses": [
+   "快速查找文件",
+   "浏览命令历史",
+   "交互式终端操作"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "系统管理员",
+   "终端用户"
+  ]
+ },
  "kalil0321/reverse-api-engineer": {
   "category": "开发工具",
   "fp": "be7178bc0b",
@@ -2672,18 +2880,18 @@
  },
  "khang99kl/ai-pentest": {
   "category": "安全",
-  "fp": "f8ba9f3d06",
-  "intro": "AI渗透是一个面向授权资产的Web安全评估工具包，提供被动检查、SPA/JS AST端点枚举、参数fuzzing、OpenAPI测试、验证重放，并导出HTML/JSON/DOCX/SARIF/PDF报告。",
-  "one_liner": "提供Web安全评估工具包",
+  "fp": "1516ead944",
+  "intro": "这是一个使用 AI 进行 Web 安全评估的工具包，提供被动检查、SPA/JS AST 端点枚举、参数 fuzzing 等功能，并生成多种格式的报告。",
+  "one_liner": "AI 进行 Web 安全评估",
   "uses": [
-   "进行Web安全评估",
-   "检测和修复安全漏洞",
+   "进行 Web 应用安全测试",
+   "检测安全漏洞",
    "生成安全报告"
   ],
   "who_needs_it": [
    "安全工程师",
-   "渗透测试员",
-   "系统管理员"
+   "开发人员",
+   "渗透测试员"
   ]
  },
  "krishnassh/gophertube": {
@@ -2809,6 +3017,22 @@
    "系统管理员",
    "运维工程师",
    "开发者"
+  ]
+ },
+ "lusor-ai/lusor": {
+  "category": "开发工具",
+  "fp": "f2080cfbae",
+  "intro": "Lusor 是一个移动设备自动化工具，可以在云端大规模部署真实iPhone和Android设备，用于测试和开发。",
+  "one_liner": "移动设备自动化工具",
+  "uses": [
+   "移动应用测试",
+   "自动化脚本执行",
+   "AI应用部署"
+  ],
+  "who_needs_it": [
+   "移动开发者",
+   "自动化测试",
+   "AI研究者"
   ]
  },
  "margbug01/OpenBar": {
@@ -3282,6 +3506,22 @@
    "插件开发者"
   ]
  },
+ "openai/whisper": {
+  "category": "开发工具",
+  "fp": "6e6b5341cc",
+  "intro": "Whisper 是一个通用的语音识别模型，支持多语言识别、翻译和语言识别，适用于各种语音处理任务。",
+  "one_liner": "强大的语音识别工具",
+  "uses": [
+   "语音转文字",
+   "多语言翻译",
+   "语音识别研究"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "语音识别爱好者",
+   "研究人员"
+  ]
+ },
  "opendatalab/MinerU": {
   "category": "数据处理",
   "fp": "e7595528b2",
@@ -3343,6 +3583,22 @@
    "前端开发",
    "全栈开发",
    "Node.js 用户"
+  ]
+ },
+ "paperclipai/paperclip": {
+  "category": "AI效率",
+  "fp": "3a71e3f3a4",
+  "intro": "Paperclip 是一个开源应用，用于管理工作中使用的 AI 代理。它可以帮助团队协调和管理 AI 代理，实现业务目标，并提供一个统一的仪表盘来跟踪工作进度和成本。",
+  "one_liner": "管理工作中 AI 代理的开源应用",
+  "uses": [
+   "管理 AI 代理团队",
+   "分配业务目标",
+   "跟踪工作进度"
+  ],
+  "who_needs_it": [
+   "AI 工程师",
+   "数据科学家",
+   "业务分析师"
   ]
  },
  "pascalorg/editor": {
@@ -3924,18 +4180,18 @@
  },
  "sickn33/agentic-awesome-skills": {
   "category": "AI效率",
-  "fp": "f16a9d9e62",
-  "intro": "Agentic Awesome Skills 是一个包含3,913+可重用AI代理技能的库，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、代理拥有的选择和计划预览功能。",
-  "one_liner": "为AI代理提供丰富的技能库",
+  "fp": "c24d7bb11c",
+  "intro": "Agentic Awesome Skills 提供大量可重用的 AI 代理技能，帮助开发者更高效地完成编程任务。每个技能都是一个可重复使用的模块，用于处理从代码审查到数据库迁移的各种任务。",
+  "one_liner": "AI技能库，提升编程效率",
   "uses": [
-   "为AI代理安装和选择技能",
-   "通过CLI和插件管理技能",
-   "提高AI代理的工作效率"
+   "提升代码审查效率",
+   "自动化数据库迁移",
+   "增强 AI 编程能力"
   ],
   "who_needs_it": [
-   "AI开发者",
-   "自动化工程师",
-   "数据科学家"
+   "开发者",
+   "AI 爱好者",
+   "编程爱好者"
   ]
  },
  "siderolabs/talos": {
