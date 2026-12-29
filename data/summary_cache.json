@@ -47,6 +47,22 @@
    "高效开发者"
   ]
  },
+ "2hjaito/davish": {
+  "category": "开发工具",
+  "fp": "d95a63bd68",
+  "intro": "Davish 是一个轻量级 SSH 客户端，提供类似操作系统的 UI，支持多平台。无需在服务器上安装任何软件，即可远程管理服务器。",
+  "one_liner": "服务器桌面化工具",
+  "uses": [
+   "远程服务器管理",
+   "开发环境访问",
+   "系统监控"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "系统管理员",
+   "远程工作"
+  ]
+ },
  "51bodila/all-uncensored-ai": {
   "category": "AI效率",
   "fp": "59e03a7755",
@@ -186,6 +202,22 @@
    "数据科学家"
   ]
  },
+ "BitterSecurity/Decepticon": {
+  "category": "安全",
+  "fp": "8c0f635c43",
+  "intro": "Decepticon 是一个自主的红队代理，用于网络安全测试。它通过 Docker 运行，支持多平台，提供交互式 CLI 和云服务选项。",
+  "one_liner": "自动化渗透测试工具",
+  "uses": [
+   "自动化漏洞扫描",
+   "红队安全测试",
+   "云平台部署"
+  ],
+  "who_needs_it": [
+   "安全专家",
+   "渗透测试",
+   "网络安全爱好者"
+  ]
+ },
  "Christ9038/Ydisks-Xianyu-Helper": {
   "category": "命令行工具",
   "fp": "3b21b2944d",
@@ -248,6 +280,22 @@
    "开发者",
    "AI 编码代理用户",
    "寻求高效编码工具"
+  ]
+ },
+ "Companion-Inc/feynman": {
+  "category": "AI效率",
+  "fp": "d2828ca088",
+  "intro": "Feynman 是一个开源的 AI 研究代理，支持文献综述、代码审查、实验设计等功能，帮助研究人员更高效地进行工作。",
+  "one_liner": "开源 AI 研究代理",
+  "uses": [
+   "文献综述",
+   "代码审查",
+   "实验设计"
+  ],
+  "who_needs_it": [
+   "研究人员",
+   "AI 开发者",
+   "学生"
   ]
  },
  "CybeDefend/cybedefend": {
@@ -421,6 +469,21 @@
    "金融科技爱好者"
   ]
  },
+ "Hacker-Valley-Media/Interceptor": {
+  "category": "AI效率",
+  "fp": "ddde87b2c8",
+  "intro": "Interceptor 是一个浏览器自动化工具，连接 AI 代理到你的浏览器、Mac 和 iPhone，支持结构化 UI 读取和操作，适合 AI 代理进行复杂任务。",
+  "one_liner": "AI 代理自动化浏览器和设备操作",
+  "uses": [
+   "自动化浏览器任务",
+   "连接 AI 代理到设备"
+  ],
+  "who_needs_it": [
+   "AI 代理开发者",
+   "自动化测试",
+   "研究人员"
+  ]
+ },
  "Henglie/Evihcra": {
   "category": "文档转换",
   "fp": "9f4ab0b5a6",
@@ -526,6 +589,22 @@
    "开发者",
    "AI研究员",
    "软件工程师"
+  ]
+ },
+ "Jakeschincariol/youtube-agent-skill": {
+  "category": "AI效率",
+  "fp": "c54e1b693f",
+  "intro": "这是一套AI技能，帮助运行YouTube频道。自动生成脚本、优化标题和缩略图、分析观众留存率，并提取短视频片段。无需注册或API密钥，免费使用。",
+  "one_liner": "提升YouTube频道内容创作效率",
+  "uses": [
+   "自动生成YouTube视频脚本",
+   "优化视频标题和缩略图",
+   "分析观众留存数据"
+  ],
+  "who_needs_it": [
+   "内容创作者",
+   "YouTube博主",
+   "营销人员"
   ]
  },
  "Jakubantalik/transitions.dev": {
@@ -636,6 +715,21 @@
    "编码代理用户"
   ]
  },
+ "Marker-Inc-Korea/AutoRAG": {
+  "category": "AI效率",
+  "fp": "a31aef2d31",
+  "intro": "AutoRAG 是一个本地搜索工具，通过在设备上微调小模型，让你的文件、邮件和聊天记录更精准地被 AI 搜索。支持多种文件格式和来源，无需 Docker 即可使用。",
+  "one_liner": "本地文件搜索，AI学习你的习惯",
+  "uses": [
+   "搜索 PDF、Office 文件和聊天记录",
+   "AI 代理学习和优化搜索结果"
+  ],
+  "who_needs_it": [
+   "AI 爱好者",
+   "开发者",
+   "研究人员"
+  ]
+ },
  "MengTo/Skills": {
   "category": "开发工具",
   "fp": "eaa79ff847",
@@ -729,6 +823,21 @@
    "AI研究员",
    "开发者",
    "企业用户"
+  ]
+ },
+ "OpenBMB/VoxCPM": {
+  "category": "AI效率",
+  "fp": "c1c9448f1a",
+  "intro": "VoxCPM 是一个无需分词器的文本到语音系统，通过扩散自回归架构直接生成连续语音表示，支持多语言语音生成、创意语音设计和真实语音克隆。",
+  "one_liner": "多语言语音生成，无需分词器",
+  "uses": [
+   "多语言语音合成",
+   "创意语音设计"
+  ],
+  "who_needs_it": [
+   "AI 爱好者",
+   "开发者",
+   "研究人员"
   ]
  },
  "OpenHands/OpenHands": {
@@ -1799,6 +1908,36 @@
    "机器人开发者"
   ]
  },
+ "crmne/zapfast": {
+  "category": "命令行工具",
+  "fp": "297ae16b16",
+  "intro": "ZapFast 是一个用 Rust 和 egui 编写的快速原生 WhatsApp 客户端，支持 Linux、macOS 和 Windows，无需浏览器引擎，启动速度快，资源占用低。",
+  "one_liner": "快速原生 WhatsApp 客户端",
+  "uses": [
+   "在桌面上快速使用 WhatsApp",
+   "离线消息管理"
+  ],
+  "who_needs_it": [
+   "WhatsApp 用",
+   "开发者",
+   "效率爱好者"
+  ]
+ },
+ "croffasia/itsaplan": {
+  "category": "开发工具",
+  "fp": "bea79b579b",
+  "intro": "It's a Plan 是一个开源的项目管理和问题跟踪工具，支持团队和 AI 代理协同工作，提供看板、时间线和文档功能，支持自托管或云服务。",
+  "one_liner": "开源项目管理工具，支持 AI 代理协作",
+  "uses": [
+   "团队项目管理",
+   "AI 代理自动化任务分配"
+  ],
+  "who_needs_it": [
+   "团队管理",
+   "开发者",
+   "AI 爱好者"
+  ]
+ },
  "dagucloud/dagu": {
   "category": "运维部署",
   "fp": "a466585c0b",
@@ -2720,6 +2859,22 @@
    "摄影爱好者",
    "NAS 用户",
    "家庭用户"
+  ]
+ },
+ "iptv-org/iptv": {
+  "category": "网络调试",
+  "fp": "60d266e178",
+  "intro": "这是一个收集全球公开IPTV频道的项目。提供多种播放列表和电子节目指南，支持多种播放器，方便用户观看直播电视。",
+  "one_liner": "聚合全球免费IPTV频道",
+  "uses": [
+   "观看直播电视频道",
+   "下载IPTV播放列表",
+   "获取电子节目指南"
+  ],
+  "who_needs_it": [
+   "电视爱好者",
+   "网络调试员",
+   "流媒体用户"
   ]
  },
  "istio/istio": {
@@ -3851,6 +4006,22 @@
    "远程工作者"
   ]
  },
+ "rahilp/second-brain-cloudflare": {
+  "category": "AI效率",
+  "fp": "7c3aa7e5eb",
+  "intro": "Second Brain Cloudflare 提供一个共享记忆层，支持多种 AI 工具，帮助用户在不同 AI 平台间无缝切换和共享信息。",
+  "one_liner": "AI 工具共享记忆",
+  "uses": [
+   "跨平台数据共享",
+   "AI 工具集成",
+   "知识管理"
+  ],
+  "who_needs_it": [
+   "AI 用户",
+   "知识工作者",
+   "研究人员"
+  ]
+ },
  "reactive-resume/reactive-resume": {
   "category": "开发工具",
   "fp": "9213cb2411",
@@ -3961,6 +4132,22 @@
    "智能家居爱好者",
    "健康监测需求者",
    "物联网开发者"
+  ]
+ },
+ "ruvnet/ruflo": {
+  "category": "开发工具",
+  "fp": "2db2cd973e",
+  "intro": "这是一个用于Claude Code和Codex的智能代理 harness。支持自适应记忆、自学习智能、联邦和向量RAG集成，方便构建对话式AI系统。",
+  "one_liner": "部署智能多玩家集群",
+  "uses": [
+   "部署智能代理集群",
+   "协调自主工作流程",
+   "构建对话式AI系统"
+  ],
+  "who_needs_it": [
+   "AI开发者",
+   "软件工程师",
+   "研究人员"
   ]
  },
  "sansan0/TrendRadar": {
@@ -4180,18 +4367,18 @@
  },
  "sickn33/agentic-awesome-skills": {
   "category": "AI效率",
-  "fp": "c24d7bb11c",
-  "intro": "Agentic Awesome Skills 提供大量可重用的 AI 代理技能，帮助开发者更高效地完成编程任务。每个技能都是一个可重复使用的模块，用于处理从代码审查到数据库迁移的各种任务。",
-  "one_liner": "AI技能库，提升编程效率",
+  "fp": "eb9df80d18",
+  "intro": "Agentic Awesome Skills 提供 4000 多个可重用的 AI 代理技能，支持多种 AI 平台，帮助开发者构建更强大的 AI 应用。",
+  "one_liner": "AI 代理技能库",
   "uses": [
-   "提升代码审查效率",
-   "自动化数据库迁移",
-   "增强 AI 编程能力"
+   "AI 代码审查",
+   "自动化工作流",
+   "技能扩展"
   ],
   "who_needs_it": [
-   "开发者",
-   "AI 爱好者",
-   "编程爱好者"
+   "AI 开发者",
+   "自动化专家",
+   "软件开发者"
   ]
  },
  "siderolabs/talos": {
