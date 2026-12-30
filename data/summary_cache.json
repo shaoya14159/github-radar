@@ -138,6 +138,22 @@
    "监控"
   ]
  },
+ "Alishahryar1/free-claude-code": {
+  "category": "其他",
+  "fp": "a682f23009",
+  "intro": "free-claude-code 是一个开源项目，允许用户通过终端、应用、IDE 或浏览器免费使用 Claude Code、Codex、Antigravity 等模型。它支持多种 harness 和模型，提供高效的 AI 代码生成体验。",
+  "one_liner": "免费使用 Claude 代码模型",
+  "uses": [
+   "免费使用 Claude 代码模型",
+   "多模型和多 harness 支持",
+   "浏览器和终端集成"
+  ],
+  "who_needs_it": [
+   "AI 开发者",
+   "程序员",
+   "学生"
+  ]
+ },
  "Anil-matcha/open-skydive": {
   "category": "命令行工具",
   "fp": "a61409ec23",
@@ -404,6 +420,22 @@
    "TypeScript",
    "后端开发",
    "全栈开发者"
+  ]
+ },
+ "EthanYoQ/Pagekin": {
+  "category": "其他",
+  "fp": "d04739d661",
+  "intro": "Pagekin 是一个免费的开源 AI 小说写作软件，支持长篇小说和网文写作，通过章节蓝图和人物时间线帮助作者规划和修改作品，支持本地模型配置。",
+  "one_liner": "AI 小说写作助手，支持本地模型",
+  "uses": [
+   "长篇小说写作",
+   "网文创作",
+   "AI 审稿"
+  ],
+  "who_needs_it": [
+   "作家",
+   "AI 爱好者",
+   "内容创作者"
   ]
  },
  "FortoGraphy/prism-download-manager": {
@@ -746,6 +778,22 @@
    "游戏开发者"
   ]
  },
+ "MiniMax-AI/minimax-code": {
+  "category": "开发工具",
+  "fp": "7bbcb8910d",
+  "intro": "MiniMax Code 是一个开源的编程助手，通过终端 TUI 和 CLI，支持与 OpenAI、Anthropic 和 Google Gemini 等平台的 API 集成，提供交互式编程体验。",
+  "one_liner": "AI 编程助手，支持终端和 CLI",
+  "uses": [
+   "交互式编程",
+   "CI/CD 管道集成",
+   "Node.js 和 Python 应用集成"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "AI 爱好者",
+   "自动化"
+  ]
+ },
  "NVIDIA/NOCA": {
   "category": "AI效率",
   "fp": "56a09f1e22",
@@ -997,6 +1045,22 @@
    "Windows用户",
    "桌面美化爱好者",
    "开发者"
+  ]
+ },
+ "RuoJi6/ARTEX": {
+  "category": "安全",
+  "fp": "eeb9472a58",
+  "intro": "ARTEX 是一个开源的 AI 自主渗透测试系统，使用 Go 语言后端和 Next.js 前端，支持本地部署和模型配置，提供资产同步和审批记录功能。",
+  "one_liner": "AI 自主渗透测试系统，支持本地部署",
+  "uses": [
+   "渗透测试",
+   "安全检测",
+   "资产同步"
+  ],
+  "who_needs_it": [
+   "安全专家",
+   "开发者",
+   "运维"
   ]
  },
  "RxinnotRstar/Rxinns-video-museum": {
@@ -1764,6 +1828,22 @@
    "AI开发者",
    "研究人员",
    "企业用户"
+  ]
+ },
+ "bytedance/deer-flow": {
+  "category": "其他",
+  "fp": "43c34c4ce2",
+  "intro": "DeerFlow 是一个开源的长时超级代理框架，通过沙盒、记忆、工具和子代理，可以处理需要几分钟到几小时的任务，支持可扩展技能和高效研究流程。",
+  "one_liner": "长时超级代理框架，支持多任务处理",
+  "uses": [
+   "深度研究",
+   "自动化任务",
+   "AI 代理管理"
+  ],
+  "who_needs_it": [
+   "研究者",
+   "AI 工程师",
+   "自动化爱好者"
   ]
  },
  "can1357/oh-my-pi": {
@@ -2735,6 +2815,22 @@
    "设计师"
   ]
  },
+ "harry0703/MangoDisk": {
+  "category": "数据处理",
+  "fp": "50f8024ec3",
+  "intro": "MangoDisk 是一个跨平台的磁盘清理和空间分析工具，支持 macOS、Windows 和 Linux。它提供应用卸载、启动管理、系统优化等功能，帮助用户有效管理磁盘空间。",
+  "one_liner": "安全清理磁盘空间并分析存储",
+  "uses": [
+   "清理系统、应用和浏览器的缓存",
+   "查找并删除重复文件",
+   "优化系统性能"
+  ],
+  "who_needs_it": [
+   "系统管理员",
+   "普通用户",
+   "开发者"
+  ]
+ },
  "henjicc/say-it": {
   "category": "AI效率",
   "fp": "49bbf2c3e4",
@@ -2861,6 +2957,22 @@
    "家庭用户"
   ]
  },
+ "infiniflow/ragflow": {
+  "category": "AI效率",
+  "fp": "70a54a1b96",
+  "intro": "RAGFlow 是一个检索增强生成引擎，帮助 AI 更好地理解上下文，适用于各种规模的企业。",
+  "one_liner": "增强 AI 上下文理解",
+  "uses": [
+   "提升 AI 搜索效率",
+   "增强 AI 生成质量",
+   "构建智能应用"
+  ],
+  "who_needs_it": [
+   "AI 开发者",
+   "数据科学家",
+   "企业开发者"
+  ]
+ },
  "iptv-org/iptv": {
   "category": "网络调试",
   "fp": "60d266e178",
@@ -2936,6 +3048,22 @@
    "Java开发者",
    "企业应用开发者",
    "AI应用开发者"
+  ]
+ },
+ "jesseduffield/lazygit": {
+  "category": "开发工具",
+  "fp": "9afb71948a",
+  "intro": "lazygit 是一个用 Go 编写的简单终端 Git 命令 UI。它提供了一个图形界面，让用户可以更方便地使用 Git，而无需直接在终端输入命令。",
+  "one_liner": "终端 Git 命令的简单 UI",
+  "uses": [
+   "简化 Git 操作",
+   "解决合并冲突",
+   "查看提交历史"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "Git 用户",
+   "团队协作"
   ]
  },
  "juanfont/headscale": {
@@ -3800,6 +3928,22 @@
    "PHP 进阶开发者"
   ]
  },
+ "physicsdolphin/nv-uefi-unlocker": {
+  "category": "开发工具",
+  "fp": "e3c87772b3",
+  "intro": "nv-uefi-unlocker 是一个 UEFI 预驱动工具，用于解锁 Windows 和 Linux Hackintosh 系统中的 NVIDIA GPU 性能。它通过修复驱动加载前的显卡问题，提升 AI 计算性能，无需刷写 VBIOS。",
+  "one_liner": "解锁 NVIDIA 显卡 Tensor 性能限制",
+  "uses": [
+   "提升 Hackintosh 系统中 NVIDIA 显卡的 AI 性能",
+   "解锁 Tensor 计算性能限制",
+   "无需刷写 VBIOS 即可提升性能"
+  ],
+  "who_needs_it": [
+   "Hackintosh",
+   "AI 开发者",
+   "桌面性能爱好者"
+  ]
+ },
  "pibotspace/PiBot": {
   "category": "AI效率",
   "fp": "8446a142ea",
@@ -4349,6 +4493,22 @@
    "小开发团队"
   ]
  },
+ "shinyobjectz/raea": {
+  "category": "AI效率",
+  "fp": "f9210b3c6e",
+  "intro": "Render Anything Engine 让你的 AI 生成视频、动效图形和游戏。在本地 GPU 上渲染，支持 macOS、Linux 和 Windows。",
+  "one_liner": "AI 生成视频和游戏",
+  "uses": [
+   "快速制作广告视频",
+   "生成 3D 动画",
+   "AI 辅助游戏开发"
+  ],
+  "who_needs_it": [
+   "内容创作者",
+   "游戏开发者",
+   "AI 爱好者"
+  ]
+ },
  "shy3130/tick-stock-panel": {
   "category": "开发工具",
   "fp": "1f90e7ae5b",
@@ -4366,19 +4526,19 @@
   ]
  },
  "sickn33/agentic-awesome-skills": {
-  "category": "AI效率",
-  "fp": "eb9df80d18",
-  "intro": "Agentic Awesome Skills 提供 4000 多个可重用的 AI 代理技能，支持多种 AI 平台，帮助开发者构建更强大的 AI 应用。",
-  "one_liner": "AI 代理技能库",
+  "category": "其他",
+  "fp": "e8e169efba",
+  "intro": "Agentic Awesome Skills (AAS) 是一个包含 4,039+ 可安装技能的库，用于 AI 编码代理。它帮助代理完成各种任务，如代码审查、数据库迁移等，提高 AI 工作效率。",
+  "one_liner": "提供可复用的 AI 代理技能",
   "uses": [
-   "AI 代码审查",
-   "自动化工作流",
-   "技能扩展"
+   "为 AI 代理提供可复用的技能",
+   "简化 AI 编码任务",
+   "提高 AI 工作流程效率"
   ],
   "who_needs_it": [
    "AI 开发者",
-   "自动化专家",
-   "软件开发者"
+   "软件工程师",
+   "数据科学家"
   ]
  },
  "siderolabs/talos": {
@@ -4540,6 +4700,38 @@
    "数据安全需求者"
   ]
  },
+ "t8y2/dbx": {
+  "category": "开发工具",
+  "fp": "07d501e84e",
+  "intro": "DBX 是一个跨平台数据库客户端，支持 100+ 数据库，提供桌面端、Docker、CLI 和内置 AI 助手。",
+  "one_liner": "轻量级数据库管理工具",
+  "uses": [
+   "数据库管理",
+   "数据迁移",
+   "AI 数据分析"
+  ],
+  "who_needs_it": [
+   "数据库管理员",
+   "数据分析师",
+   "开发者"
+  ]
+ },
+ "t8y2/motty": {
+  "category": "开发工具",
+  "fp": "30bb88a608",
+  "intro": "Motty 是一个 Go 桌面应用，集成了 SSH、SFTP、端口转发、VNC/RDP 和 AI 助手，支持 Docker 部署。",
+  "one_liner": "一站式 SSH 和 AI 助手",
+  "uses": [
+   "远程服务器管理",
+   "集成 AI 辅助",
+   "高效开发工作流"
+  ],
+  "who_needs_it": [
+   "后端开发",
+   "系统管理员",
+   "NAS 玩家"
+  ]
+ },
  "tailscale/tailscale": {
   "category": "网络调试",
   "fp": "2981e711c5",
@@ -4620,19 +4812,19 @@
   ]
  },
  "thom-heinrich/piratecontextprotocol": {
-  "category": "其他",
-  "fp": "99999122ac",
-  "intro": "Pirate Context Protocol (PCP) 是一个开放协议，允许 AI 代理通过普通 HTTPS 链接使用应用程序。你决定每个链接允许代理读取或更改的内容。",
-  "one_liner": "用链接连接 LLM",
+  "category": "AI效率",
+  "fp": "da009e925a",
+  "intro": "Pirate Context Protocol (PCP) 是一个开放协议，让 AI 代理通过 HTTPS 链接使用各种应用，无需注册。",
+  "one_liner": "连接 AI 与各种应用",
   "uses": [
-   "连接 LLM 到控制的应用",
-   "无需插件或 SDK",
-   "通过链接授权代理"
+   "远程控制设备",
+   "集成 AI 工作流",
+   "扩展 AI 功能"
   ],
   "who_needs_it": [
    "AI 研究者",
    "开发者",
-   "数据科学家"
+   "自动化爱好者"
   ]
  },
  "tianma-if/edgeever": {
