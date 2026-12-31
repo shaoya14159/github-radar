@@ -107,6 +107,22 @@
    "开发者"
   ]
  },
+ "AffPapa/Kaban": {
+  "category": "前端UI",
+  "fp": "f7a048e5f3",
+  "intro": "Kaban 是一个基于 WebKit 的 Mac 浏览器，每个窗口都是一个独立的配置文件，包含自己的 cookie、代理和密码。",
+  "one_liner": "浏览器与工作区分离",
+  "uses": [
+   "多账户浏览",
+   "隐私保护",
+   "工作区管理"
+  ],
+  "who_needs_it": [
+   "Mac 用户",
+   "隐私关注者",
+   "多任务工作者"
+  ]
+ },
  "AienTech/dossier": {
   "category": "开发工具",
   "fp": "4d8c01dbb8",
@@ -700,6 +716,22 @@
    "IT 专业人员"
   ]
  },
+ "LeoBernazzoli/co-op": {
+  "category": "开发工具",
+  "fp": "2e9c90ca55",
+  "intro": "免费开源插件，用于 Claude Code 和其他代码代理，帮助团队在协作中避免冲突。",
+  "one_liner": "防止代码代理合并冲突",
+  "uses": [
+   "团队协作开发",
+   "代码代理协调",
+   "防止冲突合并"
+  ],
+  "who_needs_it": [
+   "团队开发者",
+   "协作程序员",
+   "AI 编码代理用户"
+  ]
+ },
  "Leonxlnx/cinetic": {
   "category": "AI效率",
   "fp": "034a0e88e0",
@@ -1129,18 +1161,18 @@
  },
  "TargetZero1/paperbat": {
   "category": "文档转换",
-  "fp": "29d54609f6",
-  "intro": "Paperbat 是一个免费的离线 PDF 编辑器，使用纯 Rust 编写。它提供了丰富的 PDF 编辑功能，包括文本编辑、图像处理、文档导出等，无需依赖 Adobe Acrobat。",
-  "one_liner": "纯 Rust 编写的离线 PDF 编辑器",
+  "fp": "9297c710ce",
+  "intro": "7.23 MB 的桌面应用，支持 46 个命令行指令和 44 个工具的沙盒 MCP 服务器，保护隐私。",
+  "one_liner": "纯 Rust 构建的离线 PDF 编辑器",
   "uses": [
-   "离线编辑 PDF 文件",
-   "导出 Word 和 Markdown 文档",
-   "PDF 文件安全处理"
+   "离线 PDF 编辑",
+   "无账户使用",
+   "隐私保护"
   ],
   "who_needs_it": [
    "文档编辑者",
-   "开发者",
-   "办公人员"
+   "隐私关注者",
+   "离线工作者"
   ]
  },
  "TauricResearch/TradingAgents": {
@@ -1988,6 +2020,38 @@
    "机器人开发者"
   ]
  },
+ "coreyhaines31/marketingskills": {
+  "category": "其他",
+  "fp": "9b4d064a6b",
+  "intro": "Marketing Skills for AI Agents 提供一系列 AI 代理技能，专注于营销任务，如转化优化、文案写作、SEO 和增长工程。适用于 Claude Code 和 OpenAI Codex。",
+  "one_liner": "AI 代理营销技能集合",
+  "uses": [
+   "营销自动化",
+   "AI 代理编程",
+   "增长策略"
+  ],
+  "who_needs_it": [
+   "营销人员",
+   "创始人",
+   "技术营销者"
+  ]
+ },
+ "crispens/fanqiecli": {
+  "category": "命令行工具",
+  "fp": "0c438f4fb7",
+  "intro": "Fanqiecli 是一个单文件命令行工具，用于下载和在线阅读中文小说，支持批量导出和 AI 协作。",
+  "one_liner": "网文下载与阅读",
+  "uses": [
+   "下载中文小说",
+   "在线阅读",
+   "AI 辅助分析小说"
+  ],
+  "who_needs_it": [
+   "小说爱好者",
+   "AI 研究者",
+   "开发者"
+  ]
+ },
  "crmne/zapfast": {
   "category": "命令行工具",
   "fp": "297ae16b16",
@@ -2016,6 +2080,22 @@
    "团队管理",
    "开发者",
    "AI 爱好者"
+  ]
+ },
+ "cursor/plugins": {
+  "category": "开发工具",
+  "fp": "3007c37189",
+  "intro": "Cursor 插件提供官方插件，用于扩展开发者工具和 SaaS 产品的功能。每个插件都是独立的目录，有自己的 manifest 文件。",
+  "one_liner": "扩展开发者工具和 SaaS 产品的功能",
+  "uses": [
+   "增强 IDE 功能",
+   "集成第三方服务",
+   "提高开发效率"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "软件工程师",
+   "技术团队"
   ]
  },
  "dagucloud/dagu": {
@@ -2422,6 +2502,22 @@
   "who_needs_it": [
    "常开会的人",
    "重视隐私"
+  ]
+ },
+ "firecrawl/firecrawl": {
+  "category": "数据处理",
+  "fp": "78be487a73",
+  "intro": "Firecrawl 是一个知识基础设施，使 AI 代理能够连接到网络和 Alexandria 知识库，从而获取和处理信息。",
+  "one_liner": "连接 AI 代理到网络和知识库",
+  "uses": [
+   "网页数据抓取",
+   "AI 代理知识扩展",
+   "实时数据分析"
+  ],
+  "who_needs_it": [
+   "数据科学家",
+   "AI 开发者",
+   "研究人员"
   ]
  },
  "flectar/mail": {
@@ -2895,6 +2991,22 @@
    "测试工程师"
   ]
  },
+ "huanfeng/WindInput": {
+  "category": "前端UI",
+  "fp": "1c5e86b032",
+  "intro": "WindInput 是一个轻量、快速、可定制的开源中文输入法，支持五笔和码表输入方案，专为 Windows、macOS 和 Linux 设计。",
+  "one_liner": "可定制中文输入法",
+  "uses": [
+   "高效中文输入",
+   "多种输入方案支持",
+   "跨平台使用"
+  ],
+  "who_needs_it": [
+   "中文输入用户",
+   "开发者",
+   "学生"
+  ]
+ },
  "huggingface/funes": {
   "category": "AI效率",
   "fp": "7cf6597012",
@@ -3082,6 +3194,22 @@
    "IT 专业人员"
   ]
  },
+ "jub0t/Concat": {
+  "category": "其他",
+  "fp": "292b283dcf",
+  "intro": "CapCut 的开源替代品，支持多种语言，无广告，支持离线编辑和模型上下文协议。",
+  "one_liner": "免费开源跨平台视频编辑器",
+  "uses": [
+   "视频剪辑",
+   "无广告编辑",
+   "离线制作"
+  ],
+  "who_needs_it": [
+   "视频创作者",
+   "内容制作者",
+   "设计师"
+  ]
+ },
  "junegunn/fzf": {
   "category": "命令行工具",
   "fp": "c66353ca6b",
@@ -3177,6 +3305,22 @@
    "渗透测试员"
   ]
  },
+ "koala73/worldmonitor": {
+  "category": "其他",
+  "fp": "8a40949162",
+  "intro": "World Monitor 是一个开源的实时全球情报仪表板，提供 REST API 和 MCP 服务器，涵盖地缘政治、冲突、航运要道、市场和国家风险。",
+  "one_liner": "实时全球情报监控",
+  "uses": [
+   "实时监控全球事件",
+   "地缘政治分析",
+   "市场风险评估"
+  ],
+  "who_needs_it": [
+   "分析师",
+   "研究人员",
+   "投资者"
+  ]
+ },
  "krishnassh/gophertube": {
   "category": "命令行工具",
   "fp": "846e421727",
@@ -3211,18 +3355,18 @@
  },
  "l0ng-ai/openidea": {
   "category": "开发工具",
-  "fp": "1fd777dc68",
-  "intro": "OpenIDEA是一个用Rust重建的IDE，提供IntelliJ IDEA风格的关键映射、工具窗口和全局搜索功能。支持多种语言和平台。",
-  "one_liner": "Rust重写的IDE",
+  "fp": "f3d9d36386",
+  "intro": "用 Rust 重建的 IDE，支持代码智能、调试器、Git、数据库和 HTTP 客户端，适用于 60 多种语言。",
+  "one_liner": "跨平台并行运行代码代理IDE",
   "uses": [
-   "跨平台代码编辑",
-   "集成调试工具",
-   "支持多种编程语言"
+   "多语言代码开发",
+   "并行运行代理",
+   "跨平台使用"
   ],
   "who_needs_it": [
    "开发者",
    "程序员",
-   "开源贡献者"
+   "团队协作"
   ]
  },
  "langgenius/dify": {
@@ -3929,19 +4073,19 @@
   ]
  },
  "physicsdolphin/nv-uefi-unlocker": {
-  "category": "开发工具",
-  "fp": "e3c87772b3",
-  "intro": "nv-uefi-unlocker 是一个 UEFI 预驱动工具，用于解锁 Windows 和 Linux Hackintosh 系统中的 NVIDIA GPU 性能。它通过修复驱动加载前的显卡问题，提升 AI 计算性能，无需刷写 VBIOS。",
-  "one_liner": "解锁 NVIDIA 显卡 Tensor 性能限制",
+  "category": "运维部署",
+  "fp": "86bec5add8",
+  "intro": "nv-uefi-unlocker 是一个 UEFI 预驱动 NVIDIA GPU 解锁工具，用于 Windows Linux Hackintosh 和其他 EFI 启动系统，提升 GPU 性能。",
+  "one_liner": "解锁 NVIDIA GPU 性能限制",
   "uses": [
-   "提升 Hackintosh 系统中 NVIDIA 显卡的 AI 性能",
-   "解锁 Tensor 计算性能限制",
-   "无需刷写 VBIOS 即可提升性能"
+   "提升 AI 计算性能",
+   "解锁 GPU 功能",
+   "优化 Hackintosh 系统"
   ],
   "who_needs_it": [
-   "Hackintosh",
-   "AI 开发者",
-   "桌面性能爱好者"
+   "开发者",
+   "系统管理员",
+   "硬件爱好者"
   ]
  },
  "pibotspace/PiBot": {
@@ -4212,6 +4356,22 @@
    "AI爱好者",
    "学生",
    "开发者"
+  ]
+ },
+ "runkids/skillshare": {
+  "category": "开发工具",
+  "fp": "0abd5e9ed2",
+  "intro": "Skillshare 是一个命令行工具，用于同步 AI 工具中的技能、代理、MCP 连接和插件，简化团队共享。",
+  "one_liner": "同步 AI 工具设置",
+  "uses": [
+   "跨工具同步 AI 资源",
+   "团队协作共享配置",
+   "版本控制个人设置"
+  ],
+  "who_needs_it": [
+   "AI 开发者",
+   "团队协作",
+   "技术爱好者"
   ]
  },
  "rust-lang/rust": {
@@ -4573,6 +4733,22 @@
    "运维"
   ]
  },
+ "skyhook-io/radar": {
+  "category": "运维部署",
+  "fp": "5c170ff5ba",
+  "intro": "Radar 是一个开源的 Kubernetes UI，内置 MCP 服务器，用于监控和管理 Kubernetes 集群，提供实时服务和事件时间线。",
+  "one_liner": "Kubernetes 监控",
+  "uses": [
+   "Kubernetes 监控",
+   "问题排查",
+   "集群审计"
+  ],
+  "who_needs_it": [
+   "运维工程师",
+   "DevOps",
+   "系统管理员"
+  ]
+ },
  "solidjs/solid": {
   "category": "前端UI",
   "fp": "2b303fab6d",
@@ -4666,6 +4842,22 @@
    "后端开发",
    "移动开发者",
    "AI 研究者"
+  ]
+ },
+ "superplanehq/superplane": {
+  "category": "开发工具",
+  "fp": "b1061f8ee5",
+  "intro": "SuperPlane 是一个开源的自动化工作流引擎，用于构建您的软件工厂，通过定义代理的计划、构建和验证来简化工作流程。",
+  "one_liner": "自动化软件工厂",
+  "uses": [
+   "自动化软件开发",
+   "工作流管理",
+   "代码代理协调"
+  ],
+  "who_needs_it": [
+   "开发团队",
+   "DevOps",
+   "软件工程师"
   ]
  },
  "sveltejs/svelte": {
@@ -4796,19 +4988,19 @@
   ]
  },
  "thisnick/agent-wechat": {
-  "category": "开发工具",
-  "fp": "782891e3f4",
-  "intro": "Agent WeChat是一个开源的微信客户端替代品，支持桌面端、命令行、HTTP API与AI智能体，无需运行官方微信即可使用。",
-  "one_liner": "开源微信客户端，支持AI智能体",
+  "category": "命令行工具",
+  "fp": "6b2d38c5df",
+  "intro": "Agent WeChat 是一个开源的微信客户端替代品，支持桌面端、命令行和 HTTP API，可以与 AI 智能体集成，无需运行官方微信。",
+  "one_liner": "开源微信客户端替代品，支持桌面端和 AI 自动化",
   "uses": [
-   "桌面端微信使用",
-   "命令行操作微信",
-   "AI智能体集成微信"
+   "桌面微信使用",
+   "命令行微信管理",
+   "AI 自动化任务"
   ],
   "who_needs_it": [
    "开发者",
    "自动化用户",
-   "AI研究者"
+   "AI 爱好者"
   ]
  },
  "thom-heinrich/piratecontextprotocol": {
@@ -4856,6 +5048,22 @@
   "who_needs_it": [
    "开发者",
    "研究人员",
+   "学生"
+  ]
+ },
+ "togg53192-cmd/jailbreaks": {
+  "category": "AI效率",
+  "fp": "4bc145a005",
+  "intro": "收集系统提示、角色锁定、工作空间策略和代理操作规范，用于前沿、开放重量和免费隐蔽模型。用于研究和教育目的。",
+  "one_liner": "AI 模型行为突破技巧",
+  "uses": [
+   "研究AI行为",
+   "编写突破性提示",
+   "学习模型操作"
+  ],
+  "who_needs_it": [
+   "AI研究员",
+   "开发者",
    "学生"
   ]
  },
@@ -4950,6 +5158,22 @@
    "AI研究员",
    "开发者",
    "数据科学家"
+  ]
+ },
+ "usememos/memos": {
+  "category": "学习资源",
+  "fp": "75c7151256",
+  "intro": "Memos 是一个开源的自托管笔记应用，将你的日常想法按时间线整理，数据完全由你掌控。",
+  "one_liner": "自托管笔记应用",
+  "uses": [
+   "个人日常记录",
+   "项目文档管理",
+   "团队知识共享"
+  ],
+  "who_needs_it": [
+   "学生",
+   "研究人员",
+   "自由职业者"
   ]
  },
  "vercel-labs/skills": {
@@ -5197,6 +5421,22 @@
    "交易者",
    "开发者",
    "金融专业人士"
+  ]
+ },
+ "zerx-lab/FluxDown": {
+  "category": "命令行工具",
+  "fp": "e992b391c0",
+  "intro": "FluxDown 是一个用 Rust 编写的多协议下载管理器，支持 HTTP、FTP、BitTorrent 和流媒体，提供智能多线程加速。",
+  "one_liner": "多协议下载加速",
+  "uses": [
+   "高速下载文件",
+   "管理多种下载协议",
+   "浏览器无缝集成"
+  ],
+  "who_needs_it": [
+   "下载爱好者",
+   "技术用户",
+   "网络用户"
   ]
  },
  "zzet/gortex": {
