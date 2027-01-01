@@ -687,6 +687,22 @@
    "企业用户"
   ]
  },
+ "KeygraphHQ/shannon": {
+  "category": "AI效率",
+  "fp": "c05ed5a2c6",
+  "intro": "Shannon 是一个AI渗透测试工具，用于分析Web应用和API的源代码，识别攻击路径，并在生产环境部署前执行真实漏洞利用来证明漏洞。",
+  "one_liner": "自动分析代码发现并利用Web应用漏洞",
+  "uses": [
+   "自动进行安全测试",
+   "在CI/CD流程中集成",
+   "检测API和Web应用漏洞"
+  ],
+  "who_needs_it": [
+   "安全研究员",
+   "开发人员",
+   "运维团队"
+  ]
+ },
  "Kilo-Org/kilocode": {
   "category": "开发工具",
   "fp": "ad53f4726f",
@@ -714,6 +730,22 @@
    "企业用户",
    "数据分析师",
    "IT 专业人员"
+  ]
+ },
+ "LadybirdBrowser/ladybird": {
+  "category": "前端UI",
+  "fp": "5bc87e85c8",
+  "intro": "Ladybird 是一款使用新型独立引擎的浏览器，基于 Web 标准，采用多进程架构，注重隐私和安全性。",
+  "one_liner": "独立浏览器引擎",
+  "uses": [
+   "日常网页浏览",
+   "隐私保护浏览",
+   "测试 Web 标准"
+  ],
+  "who_needs_it": [
+   "前端开发者",
+   "隐私关注者",
+   "普通用户"
   ]
  },
  "LeoBernazzoli/co-op": {
@@ -777,6 +809,22 @@
    "团队开发",
    "协作开发",
    "编码代理用户"
+  ]
+ },
+ "MakazhanAlpamys/Soup": {
+  "category": "AI效率",
+  "fp": "e55a43ea79",
+  "intro": "Soup 是一款命令行工具，能通过 YAML 文件快速微调大型语言模型，无需 SSH 或复杂配置，适合在个人 GPU 上训练模型。",
+  "one_liner": "快速微调大模型",
+  "uses": [
+   "在本地 GPU 微调 LLM",
+   "简化模型训练流程",
+   "无需复杂配置即可使用"
+  ],
+  "who_needs_it": [
+   "AI 爱好者",
+   "数据科学家",
+   "开发者"
   ]
  },
  "Marker-Inc-Korea/AutoRAG": {
@@ -903,6 +951,22 @@
    "AI研究员",
    "开发者",
    "企业用户"
+  ]
+ },
+ "OpenBMB/MiniCPM-o": {
+  "category": "AI效率",
+  "fp": "2602af9d35",
+  "intro": "MiniCPM-o 是一个开源的全双工多模态AI模型，基于35B-A3B MoE架构，可以边听边说、边思考边行动，支持视频、音频和语音的实时处理。",
+  "one_liner": "全双工多模态AI模型，支持听、说、思考和行动",
+  "uses": [
+   "多模态交互",
+   "AI助手开发",
+   "实时语音和视频处理"
+  ],
+  "who_needs_it": [
+   "AI研究员",
+   "开发者",
+   "产品经理"
   ]
  },
  "OpenBMB/VoxCPM": {
@@ -1125,6 +1189,22 @@
    "AI 研究者",
    "内容创作者",
    "企业运营"
+  ]
+ },
+ "Silo-Server/silo-server": {
+  "category": "自托管",
+  "fp": "d59a6e07bc",
+  "intro": "Silo 是一款自托管媒体流媒体服务器，支持多种媒体格式，具有 React 网页界面和 Docker 部署，兼容 Jellyfin API。",
+  "one_liner": "自托管媒体流媒体服务器",
+  "uses": [
+   "家庭媒体中心",
+   "个人媒体库管理",
+   "流媒体服务"
+  ],
+  "who_needs_it": [
+   "NAS 玩家",
+   "媒体爱好者",
+   "开发者"
   ]
  },
  "SnailSploit/Claude-Red": {
@@ -2036,6 +2116,22 @@
    "技术营销者"
   ]
  },
+ "corpdock-ai/corpdock": {
+  "category": "自托管",
+  "fp": "049b33e115",
+  "intro": "CorpDock 是一个面向中小企业的轻量级开源企业级AI Agent工作台，支持飞书、钉钉、企业微信三端融合，提供多模型支持和可插拔接口，帮助企业实现私有化AI办公。",
+  "one_liner": "为中小企业提供轻量级开源AI Agent工作台",
+  "uses": [
+   "企业内部AI应用",
+   "数据安全管理",
+   "提升办公效率"
+  ],
+  "who_needs_it": [
+   "中小企业",
+   "企业IT部门",
+   "数据安全专家"
+  ]
+ },
  "crispens/fanqiecli": {
   "category": "命令行工具",
   "fp": "0c438f4fb7",
@@ -2473,6 +2569,22 @@
    "研究人员"
   ]
  },
+ "farrashaykar/not-just-x": {
+  "category": "开发工具",
+  "fp": "a14d4ef1dc",
+  "intro": "not-just-x 是一个防止AI文本生成冗余的工具，支持英语、印尼语、简体中文等多种语言，通过检测和重写机器生成文本的习惯，使文本更自然流畅。",
+  "one_liner": "防止AI文本生成冗余，提升文本质量",
+  "uses": [
+   "优化AI生成文本",
+   "提升代码注释质量",
+   "改进文档撰写"
+  ],
+  "who_needs_it": [
+   "AI文本生成开发者",
+   "内容创作者",
+   "软件工程师"
+  ]
+ },
  "fastapi/fastapi": {
   "category": "开发工具",
   "fp": "4e8c2b8301",
@@ -2833,6 +2945,22 @@
    "研究人员"
   ]
  },
+ "google/osv-scanner": {
+  "category": "安全",
+  "fp": "71497d1f29",
+  "intro": "OSV-Scanner 是一个用Go编写的漏洞扫描器，使用OSV数据库的数据，支持多种语言和包管理器，提供漏洞检测和修复建议。",
+  "one_liner": "使用OSV数据库扫描项目依赖漏洞",
+  "uses": [
+   "依赖项漏洞扫描",
+   "安全审计",
+   "指导漏洞修复"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "安全团队",
+   "运维工程师"
+  ]
+ },
  "google/skills": {
   "category": "AI效率",
   "fp": "c60bde9a4a",
@@ -2927,6 +3055,22 @@
    "开发者"
   ]
  },
+ "hatchet-dev/hatchet": {
+  "category": "开发工具",
+  "fp": "2e5d85754c",
+  "intro": "Hatchet 是一个用于编排后台任务、AI代理和持久化工作流的引擎，支持Python、TypeScript、Go和Ruby，提供队列、自动重试、持久化、实时监控等功能。",
+  "one_liner": "编排后台任务和AI代理的工作流",
+  "uses": [
+   "自动化任务管理",
+   "AI代理编排",
+   "持久化工作流"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "运维工程师",
+   "系统管理员"
+  ]
+ },
  "henjicc/say-it": {
   "category": "AI效率",
   "fp": "49bbf2c3e4",
@@ -2941,6 +3085,22 @@
    "内容创作者",
    "开发者",
    "研究人员"
+  ]
+ },
+ "henrygd/beszel": {
+  "category": "运维部署",
+  "fp": "5d2bf529ba",
+  "intro": "Beszel 是一个轻量级的服务器监控工具，提供历史数据、Docker统计和警报功能，适合家庭实验室和中小型部署环境。",
+  "one_liner": "轻量级服务器监控工具，支持历史数据和警报",
+  "uses": [
+   "监控服务器性能",
+   "查看历史数据",
+   "设置警报通知"
+  ],
+  "who_needs_it": [
+   "运维工程师",
+   "系统管理员",
+   "DIY爱好者"
   ]
  },
  "heygen-com/hyperframes": {
@@ -3021,6 +3181,22 @@
    "AI 爱好者",
    "开发者",
    "研究人员"
+  ]
+ },
+ "huggingface/speech-to-speech": {
+  "category": "开发工具",
+  "fp": "4cab09275a",
+  "intro": "Speech To Speech 是一个基于开源模型的低延迟语音代理工具，完全在本地运行，无需API密钥或云服务。它支持多种语音模型和协议，适合构建自定义语音助手。",
+  "one_liner": "构建低延迟的本地语音代理",
+  "uses": [
+   "开发语音助手",
+   "构建智能机器人",
+   "实现本地语音交互"
+  ],
+  "who_needs_it": [
+   "语音技术爱好者",
+   "AI研究者",
+   "开发者"
   ]
  },
  "huggingface/transformers": {
@@ -4686,17 +4862,17 @@
   ]
  },
  "sickn33/agentic-awesome-skills": {
-  "category": "其他",
-  "fp": "e8e169efba",
-  "intro": "Agentic Awesome Skills (AAS) 是一个包含 4,039+ 可安装技能的库，用于 AI 编码代理。它帮助代理完成各种任务，如代码审查、数据库迁移等，提高 AI 工作效率。",
-  "one_liner": "提供可复用的 AI 代理技能",
+  "category": "开发工具",
+  "fp": "55c845db71",
+  "intro": "Agentic Awesome Skills 是一个包含4000多个可安装AI技能的库，帮助AI编码代理完成各种任务，如代码审查、数据库迁移等。它支持Codex、ChatGPT等平台，并提供本地和远程技能管理功能。",
+  "one_liner": "提供大量可重用AI技能提升开发效率",
   "uses": [
-   "为 AI 代理提供可复用的技能",
-   "简化 AI 编码任务",
-   "提高 AI 工作流程效率"
+   "开发AI代理应用",
+   "提升代码审查效率",
+   "自动化数据库迁移"
   ],
   "who_needs_it": [
-   "AI 开发者",
+   "AI开发者",
    "软件工程师",
    "数据科学家"
   ]
@@ -4763,6 +4939,22 @@
    "前端开发者",
    "JavaScript",
    "UI设计师"
+  ]
+ },
+ "soxoj/maigret": {
+  "category": "网络调试",
+  "fp": "940b91066e",
+  "intro": "Maigret 是一个命令行工具，通过用户名从30,000个网站收集个人资料，无需API密钥，提供账户枚举和身份调查功能。",
+  "one_liner": "通过用户名收集大量网站上的个人资料",
+  "uses": [
+   "收集用户信息",
+   "进行网络调查",
+   "身份背景检查"
+  ],
+  "who_needs_it": [
+   "网络安全专家",
+   "调查人员",
+   "数据分析师"
   ]
  },
  "spf13/cobra": {
