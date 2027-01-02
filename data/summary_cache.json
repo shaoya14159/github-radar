@@ -1,18 +1,18 @@
 {
  "0x0funky/agent-sprite-forge": {
   "category": "开发工具",
-  "fp": "779be64d65",
-  "intro": "Agent Sprite Forge是Agent技能，可以将请求转换为2D游戏艺术，包括角色、动作、地图，甚至可以在浏览器中玩的游戏。支持Claude Code、Codex、Grok和Antigravity。",
-  "one_liner": "将请求转换为2D游戏艺术",
+  "fp": "98c73cf1fb",
+  "intro": "Agent Sprite Forge 是一个AI工具，能根据需求生成2D游戏资源，如角色、动画、地图等，支持多种风格，可直接在浏览器中玩游戏。",
+  "one_liner": "AI生成2D游戏资源",
   "uses": [
-   "生成游戏角色",
-   "创建游戏地图",
+   "生成游戏角色和动画",
+   "创建游戏地图和特效",
    "开发浏览器游戏"
   ],
   "who_needs_it": [
    "游戏开发者",
    "AI爱好者",
-   "艺术家"
+   "创意设计师"
   ]
  },
  "0x4m4/hexstrike-ai": {
@@ -139,6 +139,22 @@
    "HR 专业人士"
   ]
  },
+ "AlexsJones/llmfit": {
+  "category": "AI效率",
+  "fp": "2a9691f8b1",
+  "intro": "llmfit帮助你在硬件上找到适合运行的开源大语言模型，自动检测硬件配置并推荐模型。",
+  "one_liner": "硬件适配LLM模型",
+  "uses": [
+   "快速找到适配硬件的LLM模型",
+   "在本地运行LLM模型",
+   "评估硬件支持LLM的能力"
+  ],
+  "who_needs_it": [
+   "AI开发者",
+   "研究人员",
+   "技术爱好者"
+  ]
+ },
  "AlexxIT/go2rtc": {
   "category": "自托管",
   "fp": "c6ef4c5b8f",
@@ -204,17 +220,17 @@
  },
  "BaaRai/ARTEX": {
   "category": "安全",
-  "fp": "7295c0e904",
-  "intro": "ARTEX 是一个自托管的 AI 自动化渗透测试平台，支持多种攻击工具和证据追踪。它通过 LLM 驱动，提供详细的测试结果和审计追踪。",
-  "one_liner": "AI 自动化渗透测试系统，自托管且模型无关",
+  "fp": "e1cb816661",
+  "intro": "ARTEX是一个自托管的渗透测试平台，支持自主测试，提供可重放的证明包和隔离沙箱。",
+  "one_liner": "自托管渗透测试平台",
   "uses": [
-   "渗透测试",
-   "安全评估",
-   "漏洞挖掘"
+   "自主安全测试",
+   "生成测试报告",
+   "管理测试范围"
   ],
   "who_needs_it": [
-   "安全研究员",
-   "渗透测试员",
+   "安全专家",
+   "渗透测试人员",
    "运维团队"
   ]
  },
@@ -345,6 +361,22 @@
    "安全团队"
   ]
  },
+ "DavidHDev/react-bits": {
+  "category": "前端UI",
+  "fp": "187436db14",
+  "intro": "React Bits提供大量动画和交互式React组件，用于构建引人注目的网页产品，支持AI代理使用。",
+  "one_liner": "动画交互React组件库",
+  "uses": [
+   "构建动画网页",
+   "增强用户交互体验",
+   "AI代理辅助设计"
+  ],
+  "who_needs_it": [
+   "前端开发者",
+   "UI设计师",
+   "产品经理"
+  ]
+ },
  "DayuanJiang/PecoFence": {
   "category": "开发工具",
   "fp": "46bf7cd431",
@@ -455,19 +487,19 @@
   ]
  },
  "FortoGraphy/prism-download-manager": {
-  "category": "数据处理",
-  "fp": "0dfa33dcb2",
-  "intro": "Prism 是一个免费、开源的下载管理器，支持 Windows、macOS 和 Linux，提供高达 32 个并行连接，支持浏览器集成、视频和 MP3 下载、种子下载和崩溃安全恢复。",
-  "one_liner": "跨平台开源下载管理器，支持视频和 MP3 下载",
+  "category": "命令行工具",
+  "fp": "21c1d72c89",
+  "intro": "Prism 是一款免费开源的下载管理器，支持 Windows、macOS、Linux 和 Android，具有浏览器集成、视频和 MP3 下载、种子下载等功能，能在崩溃后恢复下载。",
+  "one_liner": "高速下载工具，支持多连接和浏览器集成",
   "uses": [
-   "加速文件下载",
-   "浏览器集成下载",
-   "支持种子下载"
+   "快速下载大文件",
+   "浏览器内下载管理",
+   "种子文件下载"
   ],
   "who_needs_it": [
    "下载爱好者",
-   "跨平台用户",
-   "寻求高效下载工具"
+   "网络用户",
+   "开发者"
   ]
  },
  "Gamer92000/echo-dot-assist": {
@@ -530,6 +562,22 @@
    "AI 代理开发者",
    "自动化测试",
    "研究人员"
+  ]
+ },
+ "HarnessRouter/harnessrouter": {
+  "category": "AI效率",
+  "fp": "74bbf5e42c",
+  "intro": "HarnessRouter 是一个自托管的统一接口，用于管理各种 AI 代理工具，如 Codex、Claude Code 等，通过 API 实现任务处理和结果检索。",
+  "one_liner": "统一接口管理 AI 代理工具",
+  "uses": [
+   "集成多个 AI 代理",
+   "统一管理 AI 任务",
+   "优化 AI 成本和延迟"
+  ],
+  "who_needs_it": [
+   "AI 开发者",
+   "研究人员",
+   "企业用户"
   ]
  },
  "Henglie/Evihcra": {
@@ -888,6 +936,22 @@
    "AI研究员",
    "安全专家",
    "开发者"
+  ]
+ },
+ "NVIDIA/SkillEvaluator": {
+  "category": "开发工具",
+  "fp": "e7c73849a9",
+  "intro": "SkillEvaluator用于评估AI代理的技能和插件，检查质量、安全性和兼容性，提升AI代理性能。",
+  "one_liner": "评估AI技能和插件",
+  "uses": [
+   "评估AI技能质量",
+   "检测技能兼容性",
+   "自动化技能安全检查"
+  ],
+  "who_needs_it": [
+   "AI开发者",
+   "研究人员",
+   "企业技术团队"
   ]
  },
  "NVIDIA/garak": {
@@ -1286,6 +1350,22 @@
    "技术负责人"
   ]
  },
+ "Tencent/WeKnora": {
+  "category": "AI效率",
+  "fp": "0cb7dedab8",
+  "intro": "WeKnora 是一个开源的 LLM 知识平台，将文档转换为可查询的 RAG、自主推理代理和自维护 Wiki，支持多种文档格式和知识管理。",
+  "one_liner": "开源 LLM 知识平台",
+  "uses": [
+   "知识管理",
+   "文档检索",
+   "AI 推理"
+  ],
+  "who_needs_it": [
+   "研究人员",
+   "企业用户",
+   "开发者"
+  ]
+ },
  "TencentCloud/Octop": {
   "category": "AI效率",
   "fp": "428732ee42",
@@ -1672,6 +1752,22 @@
    "AI开发",
    "高性能计算",
    "模型优化"
+  ]
+ },
+ "antithesishq/bombadil": {
+  "category": "其他",
+  "fp": "3f8c129831",
+  "intro": "Bombadil 是一个基于属性的Web和终端UI测试工具，能自动探索和验证正确性属性，帮助早期发现更难的bug。",
+  "one_liner": "自动化UI测试",
+  "uses": [
+   "测试Web界面",
+   "验证UI正确性",
+   "提高软件可靠性"
+  ],
+  "who_needs_it": [
+   "前端开发者",
+   "测试工程师",
+   "软件质量保证"
   ]
  },
  "apache/kafka": {
@@ -2711,6 +2807,22 @@
    "开发者"
   ]
  },
+ "genspark-ai/genoffice": {
+  "category": "开发工具",
+  "fp": "03f6463fa2",
+  "intro": "GenOffice 是一个免费开源的AI办公套件，包含文档、表格、幻灯片编辑器，支持AI代理编辑.docx/.xlsx/.pptx文件，支持多平台。",
+  "one_liner": "AI办公套件",
+  "uses": [
+   "AI辅助文档编辑",
+   "本地表格处理",
+   "AI幻灯片制作"
+  ],
+  "who_needs_it": [
+   "办公人员",
+   "内容创作者",
+   "AI爱好者"
+  ]
+ },
  "getarcaneapp/arcane": {
   "category": "开发工具",
   "fp": "c5285455c6",
@@ -3229,6 +3341,22 @@
    "运维"
   ]
  },
+ "iagoesteevezz/toysRust": {
+  "category": "开发工具",
+  "fp": "b4e0afa26c",
+  "intro": "ToysRust 是一个用 Rust 编写的轻量级 Windows 工具集，替代 Microsoft PowerToys，提供 42 种实用工具，内存占用极低。",
+  "one_liner": "轻量级 Windows 工具集",
+  "uses": [
+   "系统优化",
+   "快捷启动",
+   "键盘映射"
+  ],
+  "who_needs_it": [
+   "Windows 用户",
+   "开发者",
+   "系统管理员"
+  ]
+ },
  "immich-app/immich": {
   "category": "数据处理",
   "fp": "a05f6b4e1d",
@@ -3400,6 +3528,22 @@
    "开发者",
    "系统管理员",
    "终端用户"
+  ]
+ },
+ "kajisho5/ffmpeg-skill": {
+  "category": "AI效率",
+  "fp": "520462ba72",
+  "intro": "ffmpeg-skill允许AI代理通过命令行进行视频编辑，支持字幕、垂直翻转、静音等功能，无需云服务。",
+  "one_liner": "AI视频编辑工具",
+  "uses": [
+   "AI代理视频编辑",
+   "本地视频处理",
+   "自动化视频字幕生成"
+  ],
+  "who_needs_it": [
+   "AI开发者",
+   "内容创作者",
+   "研究人员"
   ]
  },
  "kalil0321/reverse-api-engineer": {
@@ -4094,6 +4238,22 @@
    "研究人员"
   ]
  },
+ "openai/codex": {
+  "category": "开发工具",
+  "fp": "4605c2bf19",
+  "intro": "Codex CLI 是OpenAI开发的编码代理，能在本地终端运行，帮助开发者编写代码，支持多种编程语言和IDE集成。",
+  "one_liner": "终端编码助手",
+  "uses": [
+   "终端代码生成",
+   "本地编码辅助",
+   "IDE集成开发"
+  ],
+  "who_needs_it": [
+   "程序员",
+   "开发者",
+   "AI编码爱好者"
+  ]
+ },
  "openai/plugins": {
   "category": "AI效率",
   "fp": "f2fe637f60",
@@ -4630,6 +4790,22 @@
    "研究人员"
   ]
  },
+ "s1dashu/quiet-md": {
+  "category": "开发工具",
+  "fp": "71311c477f",
+  "intro": "Quiet 是一款用 Rust 编写的本地笔记工具，支持 macOS、Windows 和 Linux，笔记以纯文件形式存储，支持 AI 代理读写。",
+  "one_liner": "本地笔记工具，支持 AI 交互",
+  "uses": [
+   "本地笔记管理",
+   "AI 交互笔记",
+   "无网络同步笔记"
+  ],
+  "who_needs_it": [
+   "开发者",
+   "研究人员",
+   "学生"
+  ]
+ },
  "sansan0/TrendRadar": {
   "category": "数据处理",
   "fp": "f8c1861e21",
@@ -4863,18 +5039,18 @@
  },
  "sickn33/agentic-awesome-skills": {
   "category": "开发工具",
-  "fp": "55c845db71",
-  "intro": "Agentic Awesome Skills 是一个包含4000多个可安装AI技能的库，帮助AI编码代理完成各种任务，如代码审查、数据库迁移等。它支持Codex、ChatGPT等平台，并提供本地和远程技能管理功能。",
-  "one_liner": "提供大量可重用AI技能提升开发效率",
+  "fp": "e8f9cd10e3",
+  "intro": "Agentic Awesome Skills 提供超过4000个可重用的AI代理技能，支持Claude Code、Codex、Cursor和Gemini CLI，方便开发者集成AI功能。",
+  "one_liner": "AI代理技能库",
   "uses": [
-   "开发AI代理应用",
-   "提升代码审查效率",
-   "自动化数据库迁移"
+   "AI编码辅助",
+   "自动化工作流程",
+   "技能库管理"
   ],
   "who_needs_it": [
    "AI开发者",
-   "软件工程师",
-   "数据科学家"
+   "程序员",
+   "自动化爱好者"
   ]
  },
  "siderolabs/talos": {
